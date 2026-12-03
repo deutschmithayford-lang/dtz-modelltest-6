@@ -132,6 +132,20 @@
     return '<div class="video"><video src="' + esc(url) + '" controls preload="metadata"></video></div>';
   }
 
+  // Eigener Bestätigungsdialog (confirm() ist in eingebetteten Ansichten oft gesperrt)
+  function ask(msg, okLabel, cb) {
+    var d = document.createElement("div");
+    d.className = "modal";
+    d.innerHTML = '<div class="card" role="dialog" aria-modal="true"><p>' + esc(msg) + '</p><div class="row" style="justify-content:flex-end"><button class="btn ghost" data-x="0">Abbrechen</button><button class="btn orange" data-x="1">' + esc(okLabel) + "</button></div></div>";
+    document.body.appendChild(d);
+    d.querySelector('[data-x="1"]').focus();
+    d.addEventListener("click", function (e) {
+      var x = e.target.getAttribute("data-x");
+      if (x === null && e.target !== d) return;
+      d.remove(); if (x === "1") cb();
+    });
+  }
+
   // ---------- Timer ----------
   var timerId = null;
   function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
@@ -144,27 +158,27 @@
     var wrong = Object.keys(S.wrong).length;
     var html = '<section class="hero"><div><h1>Sicher durch die Sachkundeprüfung</h1>' +
       "<p>Lernen, üben und unter Prüfungsbedingungen testen – für die IHK-Sachkundeprüfung nach § 34a GewO im Bewachungsgewerbe.</p>" +
-      '<div class="row"><a class="btn orange" href="#/tests">Zu den 50 Tests</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="#/lernen">Trainingsseiten</a></div></div>' +
+      '<div class="row"><a class="btn orange" href="#tests">Zu den 50 Tests</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="#lernen">Trainingsseiten</a></div></div>' +
       '<div class="stats"><div class="stat"><b>' + ALL.length + "</b>Fragen im Pool</div>" +
       '<div class="stat"><b>' + done + "/" + CFG.tests + "</b>Tests bearbeitet</div>" +
       '<div class="stat"><b>' + passed + "</b>Tests bestanden</div>" +
       '<div class="stat"><b>' + pct(seen, ALL.length) + " %</b>Fragen gesehen</div></div></section>";
 
     html += "<h2>So lernst du mit der App</h2><div class=\"grid g3\">" +
-      card("1. Lernen", "Lies die Trainingsseite eines Sachgebiets und wiederhole die Fachbegriffe mit den Lernkarten.", "#/lernen", "Trainingsseiten") +
-      card("2. Üben", "Beantworte Fragen eines Sachgebiets. Nach jeder Antwort siehst du sofort die Lösung mit Erklärung.", "#/lernen", "Sachgebiet wählen") +
-      card("3. Testen", "50 Modelltests mit Zeitlimit und Auswertung. Bestanden ab 50 % der Punkte.", "#/tests", "Test starten") +
-      card("4. Fehler wiederholen", "Falsch beantwortete Fragen landen in deiner Fehlerliste" + (wrong ? " (aktuell " + wrong + ")" : "") + ".", "#/fehler", "Fehler üben") +
+      card("1. Lernen", "Lies die Trainingsseite eines Sachgebiets und wiederhole die Fachbegriffe mit den Lernkarten.", "#lernen", "Trainingsseiten") +
+      card("2. Üben", "Beantworte Fragen eines Sachgebiets. Nach jeder Antwort siehst du sofort die Lösung mit Erklärung.", "#lernen", "Sachgebiet wählen") +
+      card("3. Testen", "50 Modelltests mit Zeitlimit und Auswertung. Bestanden ab 50 % der Punkte.", "#tests", "Test starten") +
+      card("4. Fehler wiederholen", "Falsch beantwortete Fragen landen in deiner Fehlerliste" + (wrong ? " (aktuell " + wrong + ")" : "") + ".", "#fehler", "Fehler üben") +
       "</div>";
 
     html += "<h2>Die 7 Sachgebiete</h2>" + areaCards();
     html += '<h2>Prüfungssimulation</h2><div class="card row"><div style="flex:1;min-width:240px"><h3>Volle Prüfung: ' + CFG.simQuestions + " Fragen · " + CFG.simMinutes + " Minuten</h3>" +
       '<p class="muted small">Zufällige Auswahl aus allen Sachgebieten. Mehrere IHKs geben für den schriftlichen Teil 120 Minuten an. Die Fragenzahl unterscheidet sich je nach IHK (72 oder 82). Informiere dich bei deiner IHK.</p></div>' +
-      '<a class="btn orange" href="#/simulation">Simulation starten</a></div>';
+      '<a class="btn orange" href="#simulation">Simulation starten</a></div>';
     html += '<p class="small muted" style="margin-top:18px">Dein Fortschritt wird nur in diesem Browser gespeichert. <button class="btn sm ghost" id="reset">Fortschritt zurücksetzen</button></p>';
     view(html, "home");
     on("#reset", "click", function () {
-      if (confirm("Wirklich den gesamten Lernfortschritt löschen?")) { S = { tests: {}, wrong: {}, stats: {}, runs: {}, read: {} }; save(); pageHome(); }
+      ask("Wirklich den gesamten Lernfortschritt löschen?", "Löschen", function () { S = { tests: {}, wrong: {}, stats: {}, runs: {}, read: {} }; save(); pageHome(); });
     });
   }
   function card(title, text, href, label) {
@@ -179,29 +193,29 @@
       var p = areaProgress(a);
       return '<div class="card area-card"><div class="head"><div class="num">' + a.area + '</div><div><h3>' + esc(SHORT[a.area] || a.title) + '</h3><div class="small muted">' + esc(a.title) + "</div></div></div>" +
         '<div class="small muted">' + a.questions.length + " Fragen · " + p + ' % sicher beantwortet</div><div class="bar ' + (p >= 80 ? "ok" : "") + '"><span style="width:' + p + '%"></span></div>' +
-        '<div class="actions"><a class="btn sm" href="#/lernen/' + a.area + '">Lernen</a><a class="btn sm orange" href="#/ueben/' + a.area + '">Üben</a><a class="btn sm ghost" href="#/karten/' + a.area + '">Lernkarten</a>' + (a.video ? '<a class="btn sm ghost" href="#/video/' + a.area + '">▶ Video</a>' : "") + "</div></div>";
+        '<div class="actions"><a class="btn sm" href="#lernen-' + a.area + '">Lernen</a><a class="btn sm orange" href="#ueben-' + a.area + '">Üben</a><a class="btn sm ghost" href="#karten-' + a.area + '">Lernkarten</a>' + (a.video ? '<a class="btn sm ghost" href="#video-' + a.area + '">▶ Video</a>' : "") + "</div></div>";
     }).join("") + "</div>";
   }
 
   function pageLearnIndex() {
     view("<h1>Trainingsseiten</h1><p class=\"muted\">Wähle ein Sachgebiet. Jede Trainingsseite hat einen Lerntext, Fachbegriffe, Lernkarten und Übungsfragen mit Sofort-Feedback.</p>" +
       areaCards() +
-      '<h2>Gemischtes Training</h2><div class="card row"><div style="flex:1">Fragen aus allen Sachgebieten, mit Lösung nach jeder Antwort.</div><a class="btn orange" href="#/ueben/alle">' + CFG.practiceSize + " gemischte Fragen</a></div>", "lernen");
+      '<h2>Gemischtes Training</h2><div class="card row"><div style="flex:1">Fragen aus allen Sachgebieten, mit Lösung nach jeder Antwort.</div><a class="btn orange" href="#ueben-alle">' + CFG.practiceSize + " gemischte Fragen</a></div>", "lernen");
   }
 
   function pageLearn(n) {
     var a = areaOf(n); if (!a) return notFound();
     var L = a.learn || { sections: [], keyterms: [] };
     S.read[n] = true; save();
-    var html = '<div class="row no-print"><a href="#/lernen" class="small">← Alle Sachgebiete</a></div>' +
+    var html = '<div class="row no-print"><a href="#lernen" class="small">← Alle Sachgebiete</a></div>' +
       '<h1>Sachgebiet ' + a.area + ": " + esc(SHORT[a.area] || a.title) + "</h1>" +
       '<p class="muted">' + esc(a.title) + "</p>" +
       '<div class="learn-layout"><aside class="card toc no-print"><strong>Inhalt</strong>' +
-      (L.sections || []).map(function (s, i) { return '<a href="#/lernen/' + n + '" data-jump="s' + i + '">' + esc(s.heading) + "</a>"; }).join("") +
-      '<a href="#/lernen/' + n + '" data-jump="terms">Fachbegriffe</a>' +
-      '<div style="margin-top:10px;display:grid;gap:6px"><a class="btn sm orange" href="#/ueben/' + n + '">Jetzt üben</a><a class="btn sm ghost" href="#/karten/' + n + '">Lernkarten</a>' + (a.video ? '<a class="btn sm ghost" href="#/video/' + n + '">Videoerklärung</a>' : "") + "</div></aside><div>";
+      (L.sections || []).map(function (s, i) { return '<a href="#lernen-' + n + '" data-jump="s' + i + '">' + esc(s.heading) + "</a>"; }).join("") +
+      '<a href="#lernen-' + n + '" data-jump="terms">Fachbegriffe</a>' +
+      '<div style="margin-top:10px;display:grid;gap:6px"><a class="btn sm orange" href="#ueben-' + n + '">Jetzt üben</a><a class="btn sm ghost" href="#karten-' + n + '">Lernkarten</a>' + (a.video ? '<a class="btn sm ghost" href="#video-' + n + '">Videoerklärung</a>' : "") + "</div></aside><div>";
     if (L.intro) html += '<div class="card section"><p>' + esc(L.intro) + "</p></div>";
-    if (a.video) html += '<div class="card section videobox no-print"><div class="row"><div style="flex:1;min-width:220px"><h3>▶ Videoerklärung</h3><div class="small muted">' + esc(a.video.title) + " · ca. " + a.video.duration_min + " Min. · " + a.video.scenes.length + ' Szenen</div></div><a class="btn sm orange" href="#/video/' + n + '">' + (VIDEO_URLS[n] ? "Video ansehen" : "Videoskript öffnen") + "</a></div></div>";
+    if (a.video) html += '<div class="card section videobox no-print"><div class="row"><div style="flex:1;min-width:220px"><h3>▶ Videoerklärung</h3><div class="small muted">' + esc(a.video.title) + " · ca. " + a.video.duration_min + " Min. · " + a.video.scenes.length + ' Szenen</div></div><a class="btn sm orange" href="#video-' + n + '">' + (VIDEO_URLS[n] ? "Video ansehen" : "Videoskript öffnen") + "</a></div></div>";
     (L.sections || []).forEach(function (s, i) {
       html += '<div class="card section" id="s' + i + '"><h3>' + esc(s.heading) + "</h3>" + paras(s.text) +
         (s.bullets && s.bullets.length ? "<ul>" + s.bullets.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul>" : "") +
@@ -209,7 +223,7 @@
     });
     html += '<div class="card section" id="terms"><h3>Fachbegriffe</h3><div class="terms">' +
       (L.keyterms || []).map(function (t) { return '<div class="term"><b>' + esc(t.term) + "</b><br><span class=\"small\">" + esc(t.def) + "</span></div>"; }).join("") + "</div></div>";
-    html += '<div class="row no-print"><a class="btn orange" href="#/ueben/' + n + '">Übungsfragen zu diesem Sachgebiet</a><button class="btn ghost" onclick="window.print()">Drucken</button></div></div></div>';
+    html += '<div class="row no-print"><a class="btn orange" href="#ueben-' + n + '">Übungsfragen zu diesem Sachgebiet</a><button class="btn ghost" onclick="window.print()">Drucken</button></div></div></div>';
     view(html, "lernen");
     on("[data-jump]", "click", function (e) { e.preventDefault(); var el = document.getElementById(this.getAttribute("data-jump")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); });
   }
@@ -218,7 +232,7 @@
     var a = areaOf(n); if (!a || !a.video) return notFound();
     var v = a.video, url = VIDEO_URLS[n];
     var full = v.scenes.map(function (sc) { return sc.narration; }).join("\n\n");
-    var html = '<a href="#/lernen/' + n + '" class="small no-print">← Zur Trainingsseite</a><h1>Videoerklärung: ' + esc(SHORT[n]) + "</h1>" +
+    var html = '<a href="#lernen-' + n + '" class="small no-print">← Zur Trainingsseite</a><h1>Videoerklärung: ' + esc(SHORT[n]) + "</h1>" +
       '<p class="muted">' + esc(v.title) + " · ca. " + v.duration_min + " Minuten · " + v.scenes.length + " Szenen</p>" +
       (url ? embed(url) : '<div class="notice small no-print" style="margin-bottom:14px">Das Video zu diesem Sachgebiet ist in Vorbereitung. Hier findest du schon das komplette Skript: Szenen, Einblendungen und Sprechertext. Du kannst es auch zum Lernen lesen.</div>') +
       '<div class="row no-print" style="margin:12px 0"><button class="btn" id="copy">Sprechertext kopieren (ElevenLabs)</button><button class="btn ghost" id="speak">▶ Vorlesen</button><button class="btn ghost" onclick="window.print()">Skript drucken</button><span class="small muted" id="copymsg"></span></div>' +
@@ -226,7 +240,7 @@
         return '<div class="review-item"><div class="meta"><span class="pill or">Szene ' + sc.nr + "</span> <strong>" + esc(sc.title) + "</strong></div>" +
           '<div class="small muted" style="margin:4px 0 8px"><strong>Bild / Einblendung:</strong> ' + esc(sc.visual) + "</div>" + paras(sc.narration) + "</div>";
       }).join("") + "</div>" +
-      '<div class="row no-print" style="margin-top:14px"><a class="btn orange" href="#/ueben/' + n + '">Jetzt üben</a><a class="btn ghost" href="#/lernen/' + n + '">Trainingsseite</a></div>';
+      '<div class="row no-print" style="margin-top:14px"><a class="btn orange" href="#ueben-' + n + '">Jetzt üben</a><a class="btn ghost" href="#lernen-' + n + '">Trainingsseite</a></div>';
     view(html, "lernen");
     on("#copy", "click", function () {
       var msg = document.getElementById("copymsg");
@@ -249,7 +263,7 @@
     function draw() {
       if (!terms.length) { view('<p class="empty">Keine Lernkarten vorhanden.</p>', "lernen"); return; }
       var t = terms[i];
-      view('<a href="#/lernen/' + n + '" class="small">← Zur Trainingsseite</a><h1>Lernkarten: ' + esc(SHORT[n]) + "</h1>" +
+      view('<a href="#lernen-' + n + '" class="small">← Zur Trainingsseite</a><h1>Lernkarten: ' + esc(SHORT[n]) + "</h1>" +
         '<p class="muted">Tippe auf die Karte, um sie umzudrehen. Karte ' + (i + 1) + " von " + terms.length + ".</p>" +
         '<div class="flash" id="fc"><div class="flash-inner"><div class="flash-face flash-front">' + esc(t.term) + '</div><div class="flash-face flash-back">' + esc(t.def) + "</div></div></div>" +
         '<div class="row" style="justify-content:center;margin-top:16px"><button class="btn ghost" id="prev"' + (i === 0 ? " disabled" : "") + '>← Zurück</button><button class="btn" id="flip">Umdrehen</button><button class="btn orange" id="next">' + (i === terms.length - 1 ? "Neu mischen" : "Weiter →") + "</button></div>", "lernen");
@@ -269,7 +283,7 @@
     else if (key === "fehler") { pool = Object.keys(S.wrong).map(function (id) { return Q[id]; }).filter(Boolean); title = "Fehlertraining"; }
     else { var a = areaOf(+key); if (!a) return notFound(); pool = a.questions; title = "Üben: " + SHORT[a.area]; }
     if (!pool.length) {
-      view('<div class="card empty"><h2>Keine Fragen vorhanden</h2><p class="muted">Deine Fehlerliste ist leer. Super!</p><a class="btn" href="#/lernen">Zum Training</a></div>', key === "fehler" ? "fehler" : "lernen");
+      view('<div class="card empty"><h2>Keine Fragen vorhanden</h2><p class="muted">Deine Fehlerliste ist leer. Super!</p><a class="btn" href="#lernen">Zum Training</a></div>', key === "fehler" ? "fehler" : "lernen");
       return;
     }
     // Fragen mit wenigen richtigen Antworten zuerst, dann zufällig
@@ -283,7 +297,7 @@
     function draw() {
       var it = list[idx], q = it.q;
       var ok = checked ? sameSet(sel, q.correct) : null;
-      var html = '<div class="exam-head"><a href="' + (key === "fehler" ? "#/fehler" : key === "alle" ? "#/lernen" : "#/lernen/" + key) + '" class="small">← Zurück</a><div class="spacer"></div>' +
+      var html = '<div class="exam-head"><a href="' + (key === "fehler" ? "#fehler" : key === "alle" ? "#lernen" : "#lernen-" + key) + '" class="small">← Zurück</a><div class="spacer"></div>' +
         '<span class="pill">' + esc(title) + '</span><span class="pill ok">' + right + " richtig</span></div>" +
         '<div class="bar" style="margin-bottom:12px"><span style="width:' + pct(idx + (checked ? 1 : 0), list.length) + '%"></span></div>' +
         '<div class="card qcard"><div class="meta"><strong>Frage ' + (idx + 1) + " / " + list.length + '</strong><span class="pill">Sachgebiet ' + q.area + "</span>" + hint(q) + "</div>" +
@@ -307,8 +321,8 @@
         '<div class="ring" style="--p:' + p + ";--c:" + (p >= 50 ? "var(--ok)" : "var(--bad)") + ';margin:14px auto"><div>' + p + " %</div></div>" +
         "<p>" + right + " von " + list.length + " Fragen richtig.</p>" +
         '<div class="row" style="justify-content:center"><button class="btn orange" id="again">Neue Runde</button>' +
-        (Object.keys(S.wrong).length ? '<a class="btn" href="#/ueben/fehler">Fehler wiederholen</a>' : "") +
-        '<a class="btn ghost" href="#/lernen">Trainingsseiten</a></div></div>', key === "fehler" ? "fehler" : "lernen");
+        (Object.keys(S.wrong).length ? '<a class="btn" href="#ueben-fehler">Fehler wiederholen</a>' : "") +
+        '<a class="btn ghost" href="#lernen">Trainingsseiten</a></div></div>', key === "fehler" ? "fehler" : "lernen");
       on("#again", "click", function () { pagePractice(key); });
     }
     draw();
@@ -317,9 +331,9 @@
   function pageWrong() {
     var ids = Object.keys(S.wrong).filter(function (id) { return Q[id]; });
     var html = "<h1>Fehlerliste</h1><p class=\"muted\">Hier sammeln sich Fragen, die du falsch beantwortet hast. Eine Frage verschwindet, wenn du sie zweimal richtig beantwortet hast.</p>";
-    if (!ids.length) html += '<div class="card empty"><h2>Keine offenen Fehler</h2><p class="muted">Bearbeite Tests oder Übungen – falsche Antworten erscheinen hier.</p><a class="btn" href="#/tests">Zu den Tests</a></div>';
+    if (!ids.length) html += '<div class="card empty"><h2>Keine offenen Fehler</h2><p class="muted">Bearbeite Tests oder Übungen – falsche Antworten erscheinen hier.</p><a class="btn" href="#tests">Zu den Tests</a></div>';
     else {
-      html += '<div class="row" style="margin-bottom:12px"><a class="btn orange" href="#/ueben/fehler">' + Math.min(ids.length, CFG.practiceSize) + " Fehlerfragen üben</a><span class=\"muted\">" + ids.length + " Fragen in der Liste</span></div>";
+      html += '<div class="row" style="margin-bottom:12px"><a class="btn orange" href="#ueben-fehler">' + Math.min(ids.length, CFG.practiceSize) + " Fehlerfragen üben</a><span class=\"muted\">" + ids.length + " Fragen in der Liste</span></div>";
       html += '<div class="card">' + ids.map(function (id) {
         var q = Q[id];
         return '<div class="review-item"><div class="meta"><span class="pill">Sachgebiet ' + q.area + "</span> " + hint(q) + '</div><div class="qtext" style="font-size:1rem">' + esc(q.q) + "</div>" +
@@ -341,7 +355,7 @@
         var r = S.tests[n + 1], run = S.runs["t" + (n + 1)];
         var cls = run ? "running" : r ? (r.passed ? "passed" : "failed") : "";
         var status = run ? '<span class="pill or">läuft</span>' : r ? '<span class="pill ' + (r.passed ? "ok" : "bad") + '">Bestwert ' + r.best + " %</span>" : '<span class="pill">offen</span>';
-        html += '<a class="tile ' + cls + '" href="#/test/' + (n + 1) + '"><b>Test ' + (n + 1) + '</b><span class="small muted">' + TESTS[n].length + " Fragen · " + testMinutes(TESTS[n].length) + " Min.</span>" + status + "</a>";
+        html += '<a class="tile ' + cls + '" href="#test-' + (n + 1) + '"><b>Test ' + (n + 1) + '</b><span class="small muted">' + TESTS[n].length + " Fragen · " + testMinutes(TESTS[n].length) + " Min.</span>" + status + "</a>";
       }
       html += "</div>";
     }
@@ -364,14 +378,14 @@
 
     if (!run) {
       if (kind === "sim") items = buildSim();
-      var intro = '<a href="' + (kind === "test" ? "#/tests" : "#/") + '" class="small">← Zurück</a><div class="card" style="margin-top:10px"><h1>' + label + "</h1>" +
+      var intro = '<a href="' + (kind === "test" ? "#tests" : "#") + '" class="small">← Zurück</a><div class="card" style="margin-top:10px"><h1>' + label + "</h1>" +
         "<ul><li><strong>" + items.length + " Fragen</strong> aus allen 7 Sachgebieten</li><li><strong>" + minutes + " Minuten</strong> Bearbeitungszeit</li>" +
         "<li>Bestanden ab <strong>" + Math.round(CFG.passRate * 100) + " %</strong> der Punkte</li>" +
         "<li>Bei jeder Frage steht, ob <strong>1 oder 2 Antworten</strong> richtig sind.</li><li>Du kannst Fragen markieren und später zurückkehren.</li>" +
         "<li>Die Lösungen siehst du erst nach der Abgabe.</li></ul>" +
         (S.tests[n] && kind === "test" ? '<p class="muted">Letztes Ergebnis: ' + S.tests[n].last + " % · Bestwert: " + S.tests[n].best + " % · Versuche: " + S.tests[n].attempts + "</p>" : "") +
         '<div class="row"><button class="btn orange" id="start">Test starten</button>' +
-        (kind === "test" && S.tests[n] && S.tests[n].review ? '<a class="btn ghost" href="#/ergebnis/' + n + '">Letzte Auswertung</a>' : "") + "</div></div>";
+        (kind === "test" && S.tests[n] && S.tests[n].review ? '<a class="btn ghost" href="#ergebnis-' + n + '">Letzte Auswertung</a>' : "") + "</div></div>";
       view(intro, kind === "test" ? "tests" : "home");
       on("#start", "click", function () {
         S.runs[runKey] = { items: items, answers: {}, flags: {}, end: Date.now() + minutes * 60000, cur: 0 };
@@ -428,8 +442,8 @@
       on("#submit", "click", function () {
         var open = total - Object.keys(run.answers).filter(function (k) { return run.answers[k].length; }).length;
         var fl = Object.keys(run.flags).length;
-        var msg = "Test jetzt abgeben?" + (open ? "\n\n" + open + " Frage(n) sind noch unbeantwortet." : "") + (fl ? "\n" + fl + " Frage(n) sind markiert." : "");
-        if (confirm(msg)) submit(false);
+        var msg = "Test jetzt abgeben?" + (open ? " " + open + " Frage(n) sind noch unbeantwortet." : "") + (fl ? " " + fl + " Frage(n) sind markiert." : "");
+        ask(msg, "Abgeben", function () { submit(false); });
       });
       timerId = setInterval(function () {
         var r = remaining(), el = document.getElementById("timer");
@@ -450,15 +464,15 @@
         S.tests[n] = { best: Math.max(old.best, p), last: p, attempts: old.attempts + 1, passed: old.passed || res.passed, review: res };
       } else S.simResult = res;
       delete S.runs[runKey]; save();
-      location.hash = kind === "test" ? "#/ergebnis/" + n : "#/ergebnis/sim";
+      location.hash = kind === "test" ? "#ergebnis-" + n : "#ergebnis-sim";
     }
     draw();
   }
 
   function pageResult(key) {
     var res, label, retry;
-    if (key === "sim") { res = S.simResult; label = "Prüfungssimulation"; retry = "#/simulation"; }
-    else { var n = +key; res = S.tests[n] && S.tests[n].review; label = "Test " + n; retry = "#/test/" + n; }
+    if (key === "sim") { res = S.simResult; label = "Prüfungssimulation"; retry = "#simulation"; }
+    else { var n = +key; res = S.tests[n] && S.tests[n].review; label = "Test " + n; retry = "#test-" + n; }
     if (!res) return notFound();
     var total = res.items.length, passed = res.passed;
     var byArea = {};
@@ -467,13 +481,13 @@
       var b = byArea[q.area] || (byArea[q.area] = { r: 0, t: 0 }); b.t++;
       if (sameSet(res.answers[it.id] || [], q.correct)) b.r++;
     });
-    var html = '<a href="' + (key === "sim" ? "#/" : "#/tests") + '" class="small">← Zurück</a><div class="card" style="margin-top:10px"><div class="score">' +
+    var html = '<a href="' + (key === "sim" ? "#" : "#tests") + '" class="small">← Zurück</a><div class="card" style="margin-top:10px"><div class="score">' +
       '<div class="ring" style="--p:' + res.pct + ";--c:" + (passed ? "var(--ok)" : "var(--bad)") + '"><div>' + res.pct + " %</div></div>" +
       "<div><h1>" + esc(label) + ": " + (passed ? "Bestanden ✔" : "Nicht bestanden") + "</h1>" +
       "<p>" + res.right + " von " + total + " Fragen richtig · Bestehensgrenze: " + Math.ceil(total * CFG.passRate) + " richtige Fragen" + (res.timeout ? " · <strong>Zeit abgelaufen</strong>" : "") + "</p>" +
       '<div class="row no-print"><a class="btn orange" href="' + retry + '">Erneut versuchen</a>' +
-      (key !== "sim" && +key < CFG.tests ? '<a class="btn" href="#/test/' + (+key + 1) + '">Nächster Test →</a>' : "") +
-      '<a class="btn ghost" href="#/ueben/fehler">Fehler üben</a><button class="btn ghost" onclick="window.print()">Drucken</button></div></div></div></div>';
+      (key !== "sim" && +key < CFG.tests ? '<a class="btn" href="#test-' + (+key + 1) + '">Nächster Test →</a>' : "") +
+      '<a class="btn ghost" href="#ueben-fehler">Fehler üben</a><button class="btn ghost" onclick="window.print()">Drucken</button></div></div></div></div>';
     html += '<h2>Ergebnis nach Sachgebieten</h2><div class="card">' + Object.keys(byArea).sort().map(function (a) {
       var b = byArea[a], p = pct(b.r, b.t);
       return '<div style="margin:8px 0"><div class="row small"><strong>' + a + ". " + esc(SHORT[a]) + '</strong><div class="spacer"></div>' + b.r + "/" + b.t + " (" + p + ' %)</div><div class="bar ' + (p >= 50 ? "ok" : "") + '"><span style="width:' + p + '%"></span></div></div>';
@@ -493,13 +507,13 @@
   }
 
   function notFound() {
-    view('<div class="card empty"><h1>Seite nicht gefunden</h1><a class="btn" href="#/">Zur Startseite</a></div>', "");
+    view('<div class="card empty"><h1>Seite nicht gefunden</h1><a class="btn" href="#">Zur Startseite</a></div>', "");
   }
 
   // ---------- Router ----------
   function route() {
     if (!ALL.length) { view('<div class="card empty"><h1>Fragenpool fehlt</h1><p>Die Datei data/bank.js wurde nicht geladen.</p></div>', ""); return; }
-    var parts = location.hash.replace(/^#\/?/, "").split("/");
+    var parts = location.hash.replace(/^#\/?/, "").split(/[\/-]/);
     var p = parts[0], arg = parts[1];
     switch (p) {
       case "": return pageHome();
