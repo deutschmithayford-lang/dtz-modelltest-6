@@ -1,0 +1,845 @@
+{
+  "area": 7,
+  "title": "Grundzüge der Sicherheitstechnik",
+  "learn": {
+    "intro": "Sicherheitstechnik unterstützt Sicherheitskräfte beim Schutz von Personen und Sachwerten. Man unterscheidet mechanische Sicherungen, die Täter aufhalten, und elektronische Anlagen, die Gefahren melden. Dazu kommen Grundlagen des Brandschutzes und das richtige Absetzen eines Notrufs.",
+    "sections": [
+      {
+        "heading": "Mechanische und elektronische Sicherung",
+        "text": "Mechanische Sicherungen wie einbruchhemmende Türen und Fenster (Widerstandsklassen RC), Gitter, Rollgitter oder Schlösser leisten Widerstand und verzögern das Eindringen. Elektronische Anlagen wie Einbruchmelde- oder Videoanlagen halten Täter nicht auf, sondern erkennen und melden eine Gefahr.\n\nBeide ergänzen sich: Die Mechanik verschafft Zeit, die Elektronik sorgt dafür, dass in dieser Zeit Hilfe alarmiert wird. Die mechanische Sicherung bildet die Grundlage.",
+        "bullets": [
+          "Mechanik: Widerstand, Zeitgewinn",
+          "Elektronik: Erkennen und Melden",
+          "Beide ergänzen sich, Mechanik ist die Basis"
+        ],
+        "law": ""
+      },
+      {
+        "heading": "Gefahrenmeldeanlagen",
+        "text": "Gefahrenmeldeanlagen (GMA) ist der Oberbegriff. Dazu gehören die Einbruchmeldeanlage (EMA), die unbefugtes Eindringen meldet, die Überfallmeldeanlage (ÜMA), die bei einem Überfall auf Personen meist von Hand ausgelöst wird, und die Brandmeldeanlage (BMA). Überfallalarme werden in der Regel still übertragen, damit der Täter nicht provoziert wird.\n\nEine EMA ist scharf, wenn Meldungen der Einbruchmelder zum Alarm führen, und unscharf, wenn sie nicht ausgewertet werden (z. B. während der Arbeitszeit). Zwangsläufigkeit bedeutet: Die Anlage lässt sich nur scharf schalten, wenn alle Melder in Ruhe sind, und der scharfe Bereich kann nicht versehentlich betreten werden.\n\nAlarme werden oft an eine Notruf- und Serviceleitstelle (NSL) übertragen. Sie ist ständig besetzt, bewertet Meldungen und leitet Maßnahmen ein. Ein Falschalarm ist ein Alarm ohne echte Gefahr, z. B. durch Bedienfehler oder Defekt. Ein Täuschungsalarm ist eine Form davon: Ein Melder reagiert auf eine gefahrähnliche Kenngröße, z. B. Wasserdampf statt Rauch. Dennoch ist jeder Alarm zunächst als echt zu behandeln; man handelt nach Dienstanweisung und achtet auf Eigensicherung.",
+        "bullets": [
+          "EMA: Einbruch; ÜMA: Überfall (stiller Alarm); BMA: Brand",
+          "Scharf: Melder lösen Alarm aus",
+          "Zwangsläufigkeit verhindert Bedienfehler",
+          "NSL: ständig besetzt, bewertet Alarme",
+          "Täuschungsalarm ist eine Form des Falschalarms",
+          "Jeden Alarm ernst nehmen, Dienstanweisung befolgen"
+        ],
+        "law": "DGUV Vorschrift 23"
+      },
+      {
+        "heading": "Einbruchmelder",
+        "text": "Ein Magnetkontakt überwacht, ob Türen oder Fenster geöffnet werden (Öffnungsüberwachung). Eine Verschlussüberwachung, z. B. ein Riegelkontakt, meldet, ob eine Tür abgeschlossen ist. Glasbruchmelder melden das Zerstören von Scheiben.\n\nDiese Melder dienen der Außenhautüberwachung: Schon der Versuch einzudringen wird gemeldet. Bewegungsmelder im Inneren dienen der Raumüberwachung bzw. Fallenüberwachung: Sie werden an Stellen angebracht, die ein Täter wahrscheinlich passieren muss, z. B. Flure und Treppen. Der Passiv-Infrarot-Melder (PIR) erkennt Änderungen der Wärmestrahlung durch sich bewegende Personen.",
+        "bullets": [
+          "Magnetkontakt: Öffnungsüberwachung",
+          "Riegelkontakt: Verschlussüberwachung",
+          "Außenhaut: Magnetkontakt, Glasbruchmelder",
+          "Fallenüberwachung: Bewegungsmelder an Laufwegen",
+          "PIR reagiert auf bewegte Wärmestrahlung"
+        ],
+        "law": ""
+      },
+      {
+        "heading": "Brandmelder und Brandmeldeanlage",
+        "text": "Automatische Brandmelder reagieren selbstständig auf Brandkenngrößen. Rauchmelder erkennen Brände früh, z. B. Schwelbrände. Wärmemelder reagieren auf hohe Temperatur oder schnellen Temperaturanstieg und eignen sich für Bereiche mit Dampf oder Staub, z. B. Küchen. Flammenmelder erkennen die Strahlung offener Flammen.\n\nHandfeuermelder (meist rot) werden von Personen von Hand ausgelöst. An Gebäuden mit Brandmeldeanlage gibt es oft ein Feuerwehrschlüsseldepot (FSD): Es enthält einen Objektschlüssel, damit die Feuerwehr bei Alarm ohne Gewalt ins Gebäude gelangt.",
+        "bullets": [
+          "Rauchmelder: frühe Erkennung",
+          "Wärmemelder: Küchen, staubige Bereiche",
+          "Flammenmelder: Strahlung offener Flammen",
+          "Handfeuermelder: manuelle Auslösung",
+          "FSD: Schlüssel für die Feuerwehr"
+        ],
+        "law": ""
+      },
+      {
+        "heading": "Videotechnik",
+        "text": "Videoanlagen dienen der Beobachtung, Abschreckung und Beweissicherung. Sie verarbeiten personenbezogene Daten und unterliegen daher dem Datenschutz. Die Überwachung öffentlich zugänglicher Räume muss frühzeitig erkennbar gemacht werden, z. B. durch Hinweisschilder mit dem Verantwortlichen. Aufnahmen sind zu löschen, sobald sie für den Zweck nicht mehr erforderlich sind.\n\nIn Bereichen der Intimsphäre wie Umkleiden oder Toiletten ist Videoüberwachung unzulässig. Aufnahmen dürfen nicht privat weitergegeben werden.",
+        "bullets": [
+          "Hinweis auf Videoüberwachung erkennbar machen",
+          "Zweckbindung und Löschpflicht",
+          "Keine Kameras in Umkleiden oder Toiletten"
+        ],
+        "law": "§ 4 BDSG, Art. 5 DSGVO"
+      },
+      {
+        "heading": "Zutrittskontrolle, Wächterkontrolle und Schließanlagen",
+        "text": "Zutrittskontrollanlagen prüfen die Berechtigung über Wissen (PIN), Besitz (Karte, Transponder, Schlüssel) oder biometrische Merkmale (Fingerabdruck, Gesicht, Iris). Vereinzelungsanlagen wie Drehkreuze oder Personenschleusen sorgen dafür, dass pro Berechtigung nur eine Person durchgeht.\n\nEin Wächterkontrollsystem dokumentiert, ob und wann Kontrollpunkte beim Rundgang erreicht wurden.\n\nIn einer Schließanlage öffnet der Generalhauptschlüssel alle Schlösser, Hauptschlüssel eine Gruppe und Einzelschlüssel nur ihr Schloss. Der Verlust eines Schlüssels ist sofort zu melden und zu dokumentieren.",
+        "bullets": [
+          "Wissen, Besitz, Biometrie",
+          "Vereinzelung verhindert Mitlaufen",
+          "Wächterkontrolle weist Rundgänge nach",
+          "Generalhauptschlüssel schließt alles",
+          "Schlüsselverlust sofort melden"
+        ],
+        "law": ""
+      },
+      {
+        "heading": "Verbrennung und Brandklassen",
+        "text": "Für eine Verbrennung müssen gleichzeitig ein brennbarer Stoff, Sauerstoff und Zündenergie (Wärme) vorhanden sein (Verbrennungsdreieck). Fehlt eines davon, erlischt das Feuer. Darauf beruhen Löschverfahren wie Ersticken und Kühlen.\n\nNach DIN EN 2 gibt es fünf Brandklassen: A feste, glutbildende Stoffe (Holz, Papier, Textilien), B flüssige oder flüssig werdende Stoffe (Benzin, Öl, Wachs), C Gase (Erdgas, Propan), D Metalle (Magnesium, Aluminium) und F Speiseöle und -fette.\n\nFettbrände dürfen nie mit Wasser gelöscht werden, weil es zur Fettexplosion kommt; richtig sind ein Deckel oder ein Fettbrandlöscher. Bei Gasbränden wird zuerst, wenn gefahrlos möglich, die Gaszufuhr abgesperrt.",
+        "bullets": [
+          "Verbrennungsdreieck: Stoff, Sauerstoff, Zündenergie",
+          "A fest, B flüssig, C Gas, D Metall, F Speisefett",
+          "Fettbrand: nie Wasser",
+          "Gasbrand: Gaszufuhr absperren"
+        ],
+        "law": "DIN EN 2"
+      },
+      {
+        "heading": "Feuerlöscher richtig einsetzen",
+        "text": "Feuerlöscher sind für bestimmte Brandklassen geeignet; die Angabe steht auf dem Gerät. CO2-Löscher eignen sich für Brandklasse B und löschen rückstandsfrei, z. B. bei elektronischen Geräten. In kleinen Räumen besteht Erstickungsgefahr. Für Glutbrände (A) und Metallbrände (D) sind sie nicht geeignet.\n\nRegeln: Feuer in Windrichtung angreifen, Flächenbrände von vorn ablöschen, Tropf- und Fließbrände von oben nach unten löschen, mehrere Löscher gleichzeitig statt nacheinander einsetzen und auf Rückzündung achten. Benutzte Feuerlöscher nicht wieder aufhängen, sondern neu befüllen lassen.",
+        "bullets": [
+          "Brandklasse auf dem Löscher beachten",
+          "CO2: Klasse B, Erstickungsgefahr in engen Räumen",
+          "In Windrichtung löschen",
+          "Tropfbrände von oben nach unten",
+          "Benutzte Löscher neu befüllen lassen"
+        ],
+        "law": ""
+      },
+      {
+        "heading": "Brandschutzordnung, Fluchtwege und Notruf",
+        "text": "Die Brandschutzordnung nach DIN 14096 besteht aus Teil A (Aushang für alle Personen im Gebäude), Teil B (für Personen ohne besondere Brandschutzaufgaben) und Teil C (für Personen mit besonderen Brandschutzaufgaben).\n\nFlucht- und Rettungswege sowie Notausgänge müssen frei bleiben und sich von innen jederzeit leicht öffnen lassen. Brandschutztüren dürfen nicht verkeilt werden. Rettungszeichen sind grün-weiß, Brandschutzzeichen rot-weiß.\n\nNotrufnummern: 112 für Feuerwehr und Rettungsdienst, 110 für die Polizei. Beim Notruf helfen die W-Fragen: Wo ist es passiert? Was ist passiert? Wie viele Betroffene? Welche Verletzungen? Warten auf Rückfragen!",
+        "bullets": [
+          "DIN 14096: Teil A, B, C",
+          "Fluchtwege frei, Notausgänge von innen zu öffnen",
+          "Rettungszeichen grün, Brandschutzzeichen rot",
+          "112 Feuerwehr/Rettungsdienst, 110 Polizei",
+          "W-Fragen, auf Rückfragen warten"
+        ],
+        "law": "DIN 14096, ASR A2.3"
+      }
+    ],
+    "keyterms": [
+      {
+        "term": "Gefahrenmeldeanlage (GMA)",
+        "def": "Oberbegriff für Anlagen, die Gefahren erkennen und melden, z. B. EMA, ÜMA, BMA."
+      },
+      {
+        "term": "EMA",
+        "def": "Einbruchmeldeanlage; meldet unbefugtes Eindringen."
+      },
+      {
+        "term": "ÜMA",
+        "def": "Überfallmeldeanlage; wird bei einem Überfall meist von Hand ausgelöst, oft als stiller Alarm."
+      },
+      {
+        "term": "BMA",
+        "def": "Brandmeldeanlage; erkennt und meldet Brände."
+      },
+      {
+        "term": "Scharf / unscharf",
+        "def": "Scharf: Einbruchmeldungen führen zum Alarm. Unscharf: Sie werden nicht als Alarm ausgewertet."
+      },
+      {
+        "term": "Zwangsläufigkeit",
+        "def": "Schutz vor Bedienfehlern: Scharfschalten nur bei Ruhe aller Melder, kein versehentliches Betreten."
+      },
+      {
+        "term": "Täuschungsalarm",
+        "def": "Falschalarm, bei dem ein Melder auf eine gefahrähnliche Kenngröße reagiert, z. B. Dampf."
+      },
+      {
+        "term": "NSL",
+        "def": "Notruf- und Serviceleitstelle; ständig besetzte Stelle, die Alarme empfängt und Maßnahmen einleitet."
+      },
+      {
+        "term": "Magnetkontakt",
+        "def": "Melder zur Öffnungsüberwachung von Türen und Fenstern."
+      },
+      {
+        "term": "PIR-Melder",
+        "def": "Passiv-Infrarot-Bewegungsmelder; reagiert auf bewegte Wärmestrahlung."
+      },
+      {
+        "term": "Fallenüberwachung",
+        "def": "Melder an Stellen, die ein Täter wahrscheinlich passieren muss."
+      },
+      {
+        "term": "Vereinzelungsanlage",
+        "def": "Drehkreuz oder Schleuse, die nur eine Person pro Berechtigung durchlässt."
+      },
+      {
+        "term": "Wächterkontrollsystem",
+        "def": "System, das das Erreichen von Kontrollpunkten beim Rundgang dokumentiert."
+      },
+      {
+        "term": "Generalhauptschlüssel",
+        "def": "Schlüssel, der alle Schlösser einer Schließanlage öffnet."
+      },
+      {
+        "term": "Feuerwehrschlüsseldepot (FSD)",
+        "def": "Depot mit Objektschlüssel für den gewaltfreien Zugang der Feuerwehr."
+      },
+      {
+        "term": "Verbrennungsdreieck",
+        "def": "Brennbarer Stoff, Sauerstoff und Zündenergie müssen für ein Feuer gleichzeitig vorhanden sein."
+      },
+      {
+        "term": "Brandklassen",
+        "def": "Einteilung nach DIN EN 2: A fest, B flüssig, C Gas, D Metall, F Speisefett."
+      },
+      {
+        "term": "Brandschutzordnung",
+        "def": "Regeln zum Brandschutz nach DIN 14096 in den Teilen A, B und C."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "A7-001",
+      "type": "multi",
+      "q": "Welche Aussagen zu mechanischer und elektronischer Sicherungstechnik treffen zu?",
+      "options": [
+        "Eine Einbruchmeldeanlage leistet mehr mechanischen Widerstand als eine Sicherheitstür.",
+        "Mechanische Sicherungen leisten Widerstand und verzögern das Eindringen.",
+        "Mit einer Einbruchmeldeanlage werden mechanische Sicherungen überflüssig.",
+        "Elektronische Gefahrenmeldeanlagen erkennen und melden eine Gefahr, sie halten Täter aber nicht auf."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Mechanik soll Täter aufhalten, Elektronik soll melden. Beide ergänzen sich; die mechanische Sicherung bildet die Grundlage.",
+      "ref": ""
+    },
+    {
+      "id": "A7-002",
+      "type": "multi",
+      "q": "Welche der folgenden Einrichtungen gehören zur mechanischen Sicherungstechnik?",
+      "options": [
+        "Gitter und Rollgitter",
+        "Einbruchhemmende Türen und Fenster",
+        "Passiv-Infrarot-Bewegungsmelder",
+        "Videokameras"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explain": "Mechanische Sicherungen wie einbruchhemmende Bauteile (Widerstandsklassen RC) oder Gitter erschweren das Eindringen. Melder und Kameras sind elektronische Technik.",
+      "ref": ""
+    },
+    {
+      "id": "A7-003",
+      "type": "single",
+      "q": "Wofür steht die Abkürzung ÜMA?",
+      "options": [
+        "Überlaufmessanlage",
+        "Überfallmeldeanlage",
+        "Überdruckmeldeanlage",
+        "Übersichtsmonitoranlage"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Eine Überfallmeldeanlage dient dazu, bei einem Überfall Hilfe herbeizurufen.",
+      "ref": ""
+    },
+    {
+      "id": "A7-004",
+      "type": "single",
+      "q": "Worin unterscheiden sich Einbruchmeldeanlage (EMA) und Überfallmeldeanlage (ÜMA)?",
+      "options": [
+        "Die EMA arbeitet nur tagsüber, die ÜMA nur nachts.",
+        "Die ÜMA meldet Brände, die EMA Einbrüche.",
+        "Beide Anlagen sind identisch.",
+        "Die EMA meldet unbefugtes Eindringen, die ÜMA wird bei einem Überfall auf Personen meist von Hand ausgelöst."
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Die EMA überwacht Gebäude oder Räume auf Eindringen, meist im unbesetzten Zustand. Die ÜMA schützt anwesende Personen und wird z. B. über Taster oder Fußleisten ausgelöst.",
+      "ref": ""
+    },
+    {
+      "id": "A7-005",
+      "type": "single",
+      "q": "Warum wird ein Überfallalarm in der Regel als stiller Alarm übertragen?",
+      "options": [
+        "Um Strom zu sparen",
+        "Weil Sirenen grundsätzlich verboten sind",
+        "Damit der Täter nicht provoziert wird und anwesende Personen nicht zusätzlich gefährdet werden",
+        "Damit der Täter möglichst schnell flieht"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Ein hörbarer Alarm könnte den Täter in Panik versetzen und zu Gewalt gegen Anwesende führen. Der stille Alarm geht direkt an eine hilfeleistende Stelle.",
+      "ref": ""
+    },
+    {
+      "id": "A7-006",
+      "type": "single",
+      "q": "Was überwacht ein Magnetkontakt an einem Fenster?",
+      "options": [
+        "Ob im Raum Rauch entsteht",
+        "Ob das Fenster geöffnet wird (Öffnungsüberwachung)",
+        "Ob sich Personen im Raum bewegen",
+        "Ob die Glasscheibe zerbricht"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Ein Magnetkontakt besteht aus einem Magneten am Flügel und einem Schaltkontakt am Rahmen. Beim Öffnen ändert sich der Schaltzustand und es wird gemeldet.",
+      "ref": ""
+    },
+    {
+      "id": "A7-007",
+      "type": "single",
+      "q": "Was meldet eine Verschlussüberwachung, zum Beispiel durch einen Riegelkontakt?",
+      "options": [
+        "Ob eine Tür nur angelehnt oder offen steht",
+        "Wie hoch die Temperatur an der Tür ist",
+        "Ob eine Tür verschlossen ist, also der Riegel ausgefahren ist",
+        "Ob eine Scheibe in der Tür beschädigt ist"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Die Verschlussüberwachung prüft den Riegel des Schlosses. So kann die Anlage erkennen, ob eine Tür tatsächlich abgeschlossen ist.",
+      "ref": ""
+    },
+    {
+      "id": "A7-008",
+      "type": "single",
+      "q": "Worauf reagiert ein Passiv-Infrarot-Bewegungsmelder (PIR)?",
+      "options": [
+        "Auf Veränderungen der Wärmestrahlung durch sich bewegende Personen",
+        "Auf Veränderungen eines Magnetfeldes an der Tür",
+        "Auf Rauchpartikel in der Luft",
+        "Auf laute Geräusche im Raum"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Der PIR-Melder sendet selbst nichts aus (passiv). Er erkennt, wenn sich eine Wärmequelle wie ein Mensch durch seinen Erfassungsbereich bewegt.",
+      "ref": ""
+    },
+    {
+      "id": "A7-009",
+      "type": "multi",
+      "q": "Welche Melder werden typischerweise zur Außenhautüberwachung eines Gebäudes eingesetzt?",
+      "options": [
+        "Rauchmelder an der Decke",
+        "Glasbruchmelder an Fensterscheiben",
+        "Bewegungsmelder im Innenflur",
+        "Magnetkontakte an Fenstern und Türen"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Die Außenhautüberwachung meldet schon den Versuch, in das Gebäude einzudringen. Bewegungsmelder im Inneren dienen der Raum- bzw. Fallenüberwachung, Rauchmelder dem Brandschutz.",
+      "ref": ""
+    },
+    {
+      "id": "A7-010",
+      "type": "single",
+      "q": "Was versteht man bei einer Einbruchmeldeanlage unter Fallenüberwachung?",
+      "options": [
+        "Melder werden an Stellen installiert, die ein Täter sehr wahrscheinlich passieren muss, z. B. Flure oder Treppen.",
+        "Brandmelder werden in allen Räumen angebracht.",
+        "Nur der Außenzaun des Geländes wird überwacht.",
+        "Im Objekt werden Fallen für Tiere aufgestellt."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Mit der Fallenüberwachung werden mit wenigen Meldern wichtige Wege im Gebäude gesichert.",
+      "ref": ""
+    },
+    {
+      "id": "A7-011",
+      "type": "single",
+      "q": "Was bedeutet es, wenn eine Einbruchmeldeanlage \"scharf\" geschaltet ist?",
+      "options": [
+        "Die Anlage meldet nur noch Brände.",
+        "Die Anlage befindet sich in der Wartung.",
+        "Die Melder lösen beim Ansprechen einen Alarm aus.",
+        "Die Anlage ist vollständig ausgeschaltet."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Im scharfen Zustand führt jede Meldung eines Einbruchmelders zum Alarm. Im unscharfen Zustand (z. B. während der Arbeitszeit) werden Einbruchmeldungen nicht als Alarm ausgewertet.",
+      "ref": ""
+    },
+    {
+      "id": "A7-012",
+      "type": "single",
+      "q": "Was bedeutet \"Zwangsläufigkeit\" bei einer Einbruchmeldeanlage?",
+      "options": [
+        "Die Anlage lässt sich nur scharf schalten, wenn alle Melder in Ruhe sind, und ein versehentliches Betreten des scharfen Bereichs wird verhindert.",
+        "Jeder Alarm muss zwingend an die Feuerwehr gehen.",
+        "Die Zugangstür muss im scharfen Zustand immer offen bleiben.",
+        "Die Anlage schaltet sich nachts automatisch scharf."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Zwangsläufigkeit verhindert Bedienfehler: Ist z. B. ein Fenster offen, kann nicht scharf geschaltet werden, und die Tür kann im scharfen Zustand nicht normal geöffnet werden.",
+      "ref": ""
+    },
+    {
+      "id": "A7-013",
+      "type": "single",
+      "q": "Ein Rauchmelder löst aus, weil in der Teeküche Wasserdampf aus dem Wasserkocher aufsteigt. Wie nennt man diesen Alarm?",
+      "options": [
+        "Überfallalarm",
+        "Echtalarm",
+        "Täuschungsalarm",
+        "Sabotagealarm"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Beim Täuschungsalarm reagiert ein Melder auf eine Kenngröße, die der Gefahr ähnelt (hier Dampf statt Rauch). Er ist eine Form des Falschalarms.",
+      "ref": ""
+    },
+    {
+      "id": "A7-014",
+      "type": "multi",
+      "q": "Welche der folgenden Ursachen führen zu einem Falschalarm?",
+      "options": [
+        "Ein Täter versucht, ein Fenster aufzuhebeln.",
+        "Ein Mitarbeiter öffnet eine Tür, obwohl die Anlage scharf geschaltet ist.",
+        "Ein Melder ist technisch defekt.",
+        "In einem Lager ist tatsächlich ein Brand ausgebrochen."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "explain": "Ein Falschalarm ist ein Alarm, ohne dass eine echte Gefahr besteht, z. B. durch Bedienfehler oder Defekte. Ein Einbruchversuch oder Brand löst dagegen einen echten Alarm aus.",
+      "ref": ""
+    },
+    {
+      "id": "A7-015",
+      "type": "multi",
+      "q": "Während eines Revierdienstes meldet die Einbruchmeldeanlage eines Kundenobjekts Alarm. Was ist richtig?",
+      "options": [
+        "Auf Eigensicherung achten, das Objekt nicht allein ungesichert betreten und Polizei bzw. Leitstelle informieren",
+        "Sofort allein in das Gebäude stürmen, um den Täter zu stellen",
+        "Den Alarm ohne Prüfung quittieren, da es meist Fehlalarme sind",
+        "Nach Dienstanweisung bzw. Alarmplan vorgehen"
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Jeder Alarm ist zunächst als echt anzusehen. Das Vorgehen richtet sich nach der Dienstanweisung; die eigene Sicherheit hat Vorrang.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A7-016",
+      "type": "single",
+      "q": "Was ist eine Notruf- und Serviceleitstelle (NSL)?",
+      "options": [
+        "Eine Liste mit den Notfallschlüsseln eines Objekts",
+        "Ein Raum, in dem Feuerlöscher geprüft werden",
+        "Eine Behörde, die Bewachungsunternehmen zulässt",
+        "Eine ständig besetzte Stelle, die Alarme empfängt, bewertet und Maßnahmen einleitet"
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "In der NSL laufen Meldungen von Gefahrenmeldeanlagen auf. Das Personal verständigt nach festgelegten Plänen z. B. Interventionskräfte, Polizei oder Feuerwehr.",
+      "ref": ""
+    },
+    {
+      "id": "A7-017",
+      "type": "multi",
+      "q": "Welche der folgenden Melder sind automatische Brandmelder?",
+      "options": [
+        "Wärmemelder",
+        "Magnetkontakt",
+        "Rauchmelder",
+        "Handfeuermelder"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Automatische Brandmelder reagieren selbstständig auf Brandkenngrößen wie Rauch, Wärme oder Flammen. Der Handfeuermelder wird von Menschen ausgelöst, der Magnetkontakt ist ein Einbruchmelder.",
+      "ref": ""
+    },
+    {
+      "id": "A7-018",
+      "type": "single",
+      "q": "Was trifft auf einen Handfeuermelder zu?",
+      "options": [
+        "Er wird von einer Person von Hand ausgelöst, wenn sie einen Brand entdeckt.",
+        "Er dient zur Auslösung eines Überfallalarms.",
+        "Er meldet das Zerbrechen einer Scheibe.",
+        "Er löst automatisch aus, sobald Rauch entsteht."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Handfeuermelder (meist rot) befinden sich z. B. in Fluren und an Ausgängen. Nach Einschlagen oder Eindrücken der Scheibe und Drücken des Knopfes wird Brandalarm ausgelöst.",
+      "ref": ""
+    },
+    {
+      "id": "A7-019",
+      "type": "single",
+      "q": "In welchem Bereich ist ein Wärmemelder besser geeignet als ein Rauchmelder?",
+      "options": [
+        "In einem Schlafraum",
+        "In einem Büro mit Teppichboden",
+        "In einer Küche, in der oft Dampf und Kochdunst entstehen",
+        "In einem Treppenhaus"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Rauchmelder würden in der Küche häufig Täuschungsalarme auslösen. Wärmemelder reagieren auf hohe Temperaturen oder einen schnellen Temperaturanstieg.",
+      "ref": ""
+    },
+    {
+      "id": "A7-020",
+      "type": "single",
+      "q": "Worauf reagiert ein Flammenmelder?",
+      "options": [
+        "Auf die Strahlung offener Flammen (z. B. Ultraviolett- oder Infrarotstrahlung)",
+        "Auf Bewegungen von Personen",
+        "Auf einen langsamen Anstieg der Raumtemperatur",
+        "Auf Rauchpartikel in der Luft"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Flammenmelder erkennen die typische Strahlung von Flammen. Sie eignen sich für Bereiche, in denen schnell offene Brände ohne viel Rauch entstehen können.",
+      "ref": ""
+    },
+    {
+      "id": "A7-021",
+      "type": "single",
+      "q": "Welchen Vorteil hat ein Rauchmelder?",
+      "options": [
+        "Er ist völlig unempfindlich gegenüber Staub und Dampf.",
+        "Er erkennt Brände schon früh in der Entstehungsphase, z. B. Schwelbrände.",
+        "Er reagiert nur auf große offene Flammen.",
+        "Er löscht den Brand selbstständig."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Bei vielen Bränden entsteht zuerst Rauch. Rauchmelder ermöglichen deshalb eine frühe Alarmierung.",
+      "ref": ""
+    },
+    {
+      "id": "A7-022",
+      "type": "multi",
+      "q": "Was ist beim Betrieb einer Videoüberwachung in öffentlich zugänglichen Räumen zu beachten?",
+      "options": [
+        "Die Videoüberwachung und der Verantwortliche müssen frühzeitig erkennbar gemacht werden, z. B. durch ein Hinweisschild.",
+        "Kameras in Umkleidekabinen sind zur Diebstahlvorbeugung erlaubt.",
+        "Aufnahmen dürfen privat an Bekannte weitergegeben werden.",
+        "Aufnahmen sind zu löschen, sobald sie für den Zweck nicht mehr erforderlich sind."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Videoüberwachung ist Datenverarbeitung. Sie muss transparent sein, darf die Intimsphäre nicht verletzen, und Aufnahmen sind unverzüglich zu löschen, wenn sie nicht mehr gebraucht werden.",
+      "ref": "§ 4 BDSG, Art. 5 DSGVO"
+    },
+    {
+      "id": "A7-023",
+      "type": "single",
+      "q": "Welches Identifikationsmerkmal einer Zutrittskontrollanlage ist ein biometrisches Merkmal?",
+      "options": [
+        "PIN-Code",
+        "Ausweiskarte",
+        "Schlüssel",
+        "Fingerabdruck"
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Biometrische Merkmale sind körperliche Eigenschaften wie Fingerabdruck, Gesicht oder Iris. PIN ist Wissen, Karte und Schlüssel sind Besitz.",
+      "ref": ""
+    },
+    {
+      "id": "A7-024",
+      "type": "multi",
+      "q": "Zutrittskontrolle kann über Wissen, Besitz oder biometrische Merkmale erfolgen. Welche Beispiele gehören zum Merkmal \"Besitz\"?",
+      "options": [
+        "Mechanischer Schlüssel",
+        "Transponder oder Ausweiskarte",
+        "PIN-Code",
+        "Iris-Erkennung"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explain": "Besitz bedeutet, dass man einen Gegenstand vorweisen muss. Eine PIN gehört zum Wissen, die Iris zu den biometrischen Merkmalen.",
+      "ref": ""
+    },
+    {
+      "id": "A7-025",
+      "type": "single",
+      "q": "Welchen Zweck hat eine Vereinzelungsanlage, z. B. ein Drehkreuz oder eine Personenschleuse?",
+      "options": [
+        "Sie sorgt für die Belüftung des Eingangsbereichs.",
+        "Sie dient als Brandschutztür.",
+        "Sie zeichnet Videobilder auf.",
+        "Sie stellt sicher, dass pro Berechtigung nur eine Person passiert, und verhindert das Mitlaufen Unbefugter."
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Ohne Vereinzelung könnten Unbefugte direkt hinter einer berechtigten Person mitgehen. Vereinzelungsanlagen verhindern das.",
+      "ref": ""
+    },
+    {
+      "id": "A7-026",
+      "type": "single",
+      "q": "Wozu dient ein Wächterkontrollsystem?",
+      "options": [
+        "Es erkennt Bewegungen von Einbrechern.",
+        "Es dokumentiert, ob und wann beim Kontrollgang festgelegte Kontrollpunkte erreicht wurden.",
+        "Es löst bei Brand automatisch Alarm aus.",
+        "Es erfasst die Pausenzeiten der Mitarbeiter im Büro."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Am Kontrollpunkt wird z. B. ein Chip oder Code erfasst. So lassen sich Rundgänge nachweisen, und Unregelmäßigkeiten fallen auf.",
+      "ref": ""
+    },
+    {
+      "id": "A7-027",
+      "type": "single",
+      "q": "Was kann man mit dem Generalhauptschlüssel einer Schließanlage öffnen?",
+      "options": [
+        "Nur eine einzelne Tür",
+        "Nur die Türen eines Stockwerks",
+        "Nur den Tresor",
+        "Alle Schlösser der gesamten Schließanlage"
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "In einer Generalhauptschlüsselanlage schließt der Generalhauptschlüssel alle Zylinder. Hauptschlüssel schließen jeweils eine Gruppe, Einzelschlüssel nur ihr eigenes Schloss.",
+      "ref": ""
+    },
+    {
+      "id": "A7-028",
+      "type": "multi",
+      "q": "Ein Sicherheitsmitarbeiter stellt fest, dass er einen Objektschlüssel verloren hat. Was muss er tun?",
+      "options": [
+        "Den Verlust im Wachbuch oder Bericht dokumentieren",
+        "Den Verlust verschweigen und weiter suchen",
+        "Selbst einen Nachschlüssel anfertigen lassen",
+        "Den Verlust sofort dem Vorgesetzten bzw. nach Dienstanweisung melden"
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Ein verlorener Schlüssel ist ein erhebliches Sicherheitsrisiko. Nur bei sofortiger Meldung kann der Auftraggeber reagieren, z. B. Zylinder austauschen oder Bereiche sperren.",
+      "ref": ""
+    },
+    {
+      "id": "A7-029",
+      "type": "single",
+      "q": "Wozu dient ein Feuerwehrschlüsseldepot (FSD) an einem Gebäude mit Brandmeldeanlage?",
+      "options": [
+        "Es dient als Tresor für Bargeld.",
+        "Es bewahrt die Schlüssel des Wachpersonals während der Pause auf.",
+        "Es enthält einen Objektschlüssel, damit die Feuerwehr bei Alarm ohne Gewalt in das Gebäude gelangt.",
+        "Darin werden Ersatzteile für Feuerlöscher gelagert."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Das FSD wird bei Auslösung der Brandmeldeanlage entriegelt und kann von der Feuerwehr geöffnet werden. So wird Zeit gespart und keine Tür beschädigt.",
+      "ref": ""
+    },
+    {
+      "id": "A7-030",
+      "type": "single",
+      "q": "Welche drei Voraussetzungen müssen nach dem Verbrennungsdreieck für eine Verbrennung gleichzeitig vorhanden sein?",
+      "options": [
+        "Rauch, Hitze und Licht",
+        "Wasser, Luft und Erde",
+        "Brennstoff, Kohlendioxid und Stickstoff",
+        "Brennbarer Stoff, Sauerstoff und Zündenergie (Wärme)"
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Fehlt eine Voraussetzung, kann kein Feuer entstehen oder es erlischt. Darauf beruhen Löschverfahren wie Ersticken (Sauerstoff entziehen) und Kühlen.",
+      "ref": ""
+    },
+    {
+      "id": "A7-031",
+      "type": "multi",
+      "q": "Welche Zuordnungen von Brandklasse und Beispiel sind richtig?",
+      "options": [
+        "Brandklasse D – brennbare Metalle, z. B. Magnesium",
+        "Brandklasse B – flüssige oder flüssig werdende Stoffe, z. B. Benzin",
+        "Brandklasse A – Speiseöle und -fette",
+        "Brandklasse C – feste glutbildende Stoffe, z. B. Holz"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explain": "A: feste glutbildende Stoffe, B: Flüssigkeiten und flüssig werdende Stoffe, C: Gase, D: Metalle, F: Speiseöle und -fette.",
+      "ref": "DIN EN 2"
+    },
+    {
+      "id": "A7-032",
+      "type": "single",
+      "q": "Für welche Brände steht die Brandklasse F?",
+      "options": [
+        "Brände von Speiseölen und -fetten in Küchengeräten",
+        "Brände von Gasen",
+        "Brände von Holz und Papier",
+        "Brände von Metallen"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Brandklasse F wurde für Fettbrände, z. B. in Fritteusen, eingeführt. Dafür gibt es spezielle Fettbrandlöscher.",
+      "ref": "DIN EN 2"
+    },
+    {
+      "id": "A7-033",
+      "type": "multi",
+      "q": "In einer Küche brennt Öl in einem Topf. Welche Maßnahmen sind richtig?",
+      "options": [
+        "Den brennenden Topf ins Freie tragen",
+        "Einen Fettbrandlöscher (Brandklasse F) einsetzen",
+        "Den Brand mit Wasser löschen",
+        "Den Brand mit einem passenden Deckel ersticken"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Wasser verdampft im heißen Fett schlagartig und reißt brennendes Fett mit (Fettexplosion). Das Tragen des Topfes ist wegen Verbrennungs- und Ausbreitungsgefahr ebenfalls falsch.",
+      "ref": ""
+    },
+    {
+      "id": "A7-034",
+      "type": "single",
+      "q": "An einer Gasleitung brennt ausströmendes Gas. Was ist die wichtigste Maßnahme, wenn sie gefahrlos möglich ist?",
+      "options": [
+        "Die Flamme mit einer Decke abdecken",
+        "Die Flamme ausblasen",
+        "Die Gaszufuhr absperren",
+        "Die Flamme mit Wasser löschen"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Wird nur die Flamme gelöscht, strömt weiter Gas aus und es kann sich ein explosionsfähiges Gemisch bilden. Deshalb muss die Gaszufuhr unterbrochen werden.",
+      "ref": ""
+    },
+    {
+      "id": "A7-035",
+      "type": "multi",
+      "q": "Welche Regeln gelten beim Einsatz eines Feuerlöschers?",
+      "options": [
+        "Den benutzten Feuerlöscher sofort wieder an seinen Platz hängen",
+        "Tropf- und Fließbrände von oben nach unten löschen",
+        "Das Feuer gegen den Wind angreifen",
+        "Das Feuer in Windrichtung angreifen"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Mit dem Wind wird man nicht von Rauch und Hitze getroffen. Benutzte Feuerlöscher müssen neu befüllt bzw. geprüft werden, bevor sie wieder bereitstehen.",
+      "ref": ""
+    },
+    {
+      "id": "A7-036",
+      "type": "multi",
+      "q": "Welche Aussagen zu Kohlendioxid-Feuerlöschern (CO2) treffen zu?",
+      "options": [
+        "Sie sind besonders gut für Glutbrände von Holz geeignet.",
+        "Sie eignen sich für Brände der Klasse B und löschen rückstandsfrei, z. B. bei elektronischen Geräten.",
+        "Sie sind besonders gut für Metallbrände der Klasse D geeignet.",
+        "In kleinen, geschlossenen Räumen besteht Erstickungsgefahr."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "CO2 verdrängt den Sauerstoff, daher Vorsicht in engen Räumen. Für Glutbrände (Klasse A) und Metallbrände (Klasse D) ist CO2 nicht geeignet.",
+      "ref": ""
+    },
+    {
+      "id": "A7-037",
+      "type": "multi",
+      "q": "Welche Aussagen zur Brandschutzordnung nach DIN 14096 treffen zu?",
+      "options": [
+        "Teil A darf nur von der Geschäftsführung gelesen werden.",
+        "Teil C richtet sich an Personen mit besonderen Brandschutzaufgaben.",
+        "Teil B richtet sich ausschließlich an die Feuerwehr.",
+        "Teil A ist ein Aushang und richtet sich an alle Personen im Gebäude."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Teil A: Aushang für alle; Teil B: Personen ohne besondere Brandschutzaufgaben (z. B. Beschäftigte); Teil C: Personen mit besonderen Brandschutzaufgaben (z. B. Brandschutzhelfer).",
+      "ref": "DIN 14096"
+    },
+    {
+      "id": "A7-038",
+      "type": "multi",
+      "q": "Was gilt für Flucht- und Rettungswege sowie Notausgänge?",
+      "options": [
+        "Brandschutztüren dürfen mit einem Keil offen gehalten werden.",
+        "Fluchtwege dürfen vorübergehend als Lagerfläche genutzt werden.",
+        "Rettungszeichen für Fluchtwege sind grün-weiß.",
+        "Notausgänge müssen frei gehalten werden und sich von innen jederzeit leicht öffnen lassen."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Im Notfall muss jede Sekunde genutzt werden können. Verstellte Wege oder verkeilte Brandschutztüren gefährden Leben; Rettungszeichen sind grün, Brandschutzzeichen rot.",
+      "ref": "ASR A2.3"
+    },
+    {
+      "id": "A7-039",
+      "type": "single",
+      "q": "Unter welcher Notrufnummer erreichen Sie in Deutschland Feuerwehr und Rettungsdienst?",
+      "options": [
+        "116 117",
+        "112",
+        "115",
+        "110"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Die 112 ist der Notruf für Feuerwehr und Rettungsdienst, die 110 der Polizeinotruf. Die 116 117 ist der ärztliche Bereitschaftsdienst, die 115 die Behördennummer.",
+      "ref": ""
+    },
+    {
+      "id": "A7-040",
+      "type": "multi",
+      "q": "Was gehört zu einem richtig abgesetzten Notruf?",
+      "options": [
+        "Auf Rückfragen warten und nicht selbst zuerst auflegen",
+        "Nur die eigene Telefonnummer nennen und nichts weiter",
+        "Nach der Ortsangabe sofort auflegen, um die Leitung freizugeben",
+        "Angeben, wo das Ereignis passiert ist"
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Die W-Fragen lauten: Wo? Was? Wie viele Betroffene? Welche Verletzungen? Warten auf Rückfragen! Die Leitstelle beendet das Gespräch.",
+      "ref": ""
+    }
+  ]
+}

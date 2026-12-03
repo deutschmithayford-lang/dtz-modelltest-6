@@ -1,0 +1,830 @@
+{
+  "area": 5,
+  "title": "Unfallverhütungsvorschrift Wach- und Sicherungsdienste",
+  "learn": {
+    "intro": "Die Unfallverhütungsvorschrift „Wach- und Sicherungsdienste“ (DGUV Vorschrift 23) soll Beschäftigte im Bewachungsgewerbe vor Unfällen und Gesundheitsgefahren schützen. Sie gilt zusammen mit den allgemeinen Grundsätzen der Prävention (DGUV Vorschrift 1) und dem Arbeitsschutzgesetz. Pflichten haben sowohl der Unternehmer als auch die Beschäftigten (Versicherte).",
+    "sections": [
+      {
+        "heading": "Gesetzliche Unfallversicherung und Geltungsbereich",
+        "text": "Unfallverhütungsvorschriften werden von den Trägern der gesetzlichen Unfallversicherung erlassen (§ 15 SGB VII). Für Unternehmen der Wach- und Sicherungsdienste ist die Verwaltungs-Berufsgenossenschaft (VBG) zuständig. Die Beiträge zur gesetzlichen Unfallversicherung zahlt allein der Arbeitgeber.\n\nDie DGUV Vorschrift 23 gilt für Wach- und Sicherungstätigkeiten. Sie verpflichtet den Unternehmer und die Versicherten. Ergänzend gelten die DGUV Vorschrift 1 „Grundsätze der Prävention“ und das Arbeitsschutzgesetz.",
+        "bullets": [
+          "DGUV Vorschrift 23 = UVV „Wach- und Sicherungsdienste“",
+          "Zuständige Berufsgenossenschaft: VBG",
+          "UVV werden von den Unfallversicherungsträgern erlassen",
+          "Beiträge zahlt allein der Arbeitgeber",
+          "Pflichten für Unternehmer und Versicherte"
+        ],
+        "law": "§§ 15, 150 SGB VII; DGUV Vorschrift 23; DGUV Vorschrift 1"
+      },
+      {
+        "heading": "Pflichten des Unternehmers",
+        "text": "Der Unternehmer ist für die Sicherheit und Gesundheit seiner Beschäftigten verantwortlich. Vor der Übernahme eines Wachauftrags muss er die Gefährdungen im Objekt ermitteln (Gefährdungsbeurteilung) und die nötigen Schutzmaßnahmen festlegen.\n\nEr muss für die Wach- und Sicherungstätigkeit eine Dienstanweisung erlassen. Darin wird das Verhalten im Dienst und bei besonderen Vorkommnissen geregelt. Er darf nur Personen einsetzen, die für die Aufgabe geeignet und befähigt sind.\n\nDie Beschäftigten müssen über Gefahren und Schutzmaßnahmen unterwiesen werden: vor Aufnahme der Tätigkeit und danach mindestens einmal jährlich. Die Unterweisung ist zu dokumentieren.",
+        "bullets": [
+          "Gefährdungsbeurteilung vor Übernahme des Auftrags",
+          "Dienstanweisung erlassen",
+          "Nur geeignete und befähigte Personen einsetzen",
+          "Unterweisung vor Tätigkeitsbeginn und mindestens jährlich",
+          "Unterweisung dokumentieren"
+        ],
+        "law": "DGUV Vorschrift 23; § 4 DGUV Vorschrift 1; § 5 ArbSchG"
+      },
+      {
+        "heading": "Pflichten der Versicherten",
+        "text": "Die Beschäftigten müssen die Weisungen des Unternehmers zu Sicherheit und Gesundheitsschutz befolgen und die Dienstanweisung einhalten. Sie müssen Schutzeinrichtungen und persönliche Schutzausrüstung bestimmungsgemäß benutzen.\n\nMängel an Ausrüstung, Fahrzeugen oder im Objekt müssen sie unverzüglich beseitigen, wenn das zu ihrer Aufgabe gehört und sie dazu befähigt sind, sonst dem Vorgesetzten melden.\n\nIm Dienst dürfen keine alkoholischen Getränke oder andere berauschende Mittel eingenommen werden. Man darf sich auch nicht vor dem Dienst durch Alkohol, Drogen oder Medikamente in einen Zustand versetzen, durch den man sich oder andere gefährdet. Wer erkennbar nicht in der Lage ist, sicher zu arbeiten, darf nicht eingesetzt werden.",
+        "bullets": [
+          "Weisungen und Dienstanweisung befolgen",
+          "Schutzausrüstung benutzen",
+          "Mängel melden",
+          "Kein Alkohol, keine berauschenden Mittel",
+          "Vorsicht bei Medikamenten, die die Reaktion beeinträchtigen"
+        ],
+        "law": "§§ 7, 15, 16 DGUV Vorschrift 1; DGUV Vorschrift 23"
+      },
+      {
+        "heading": "Einsatz von Hunden",
+        "text": "Diensthunde dürfen nur eingesetzt werden, wenn sie für die Aufgabe geeignet sind und ihre Eignung geprüft wurde. Der Hundeführer muss für diese Aufgabe befähigt sein und den Hund sicher beherrschen. Hund und Hundeführer arbeiten als eingespieltes Team; ein Diensthund darf nicht von beliebigen Personen geführt werden.\n\nEin Hund, der krank ist oder nicht sicher gehorcht, darf nicht eingesetzt werden. Der Hundeführer meldet dies seinem Vorgesetzten. Ein Maulkorb ist nicht generell in jeder Situation vorgeschrieben; maßgeblich sind die Dienstanweisung und die konkrete Gefährdung.",
+        "bullets": [
+          "Nur geprüfte, geeignete Hunde",
+          "Nur befähigte Hundeführer, die den Hund beherrschen",
+          "Kein Einsatz kranker oder unsicherer Hunde",
+          "Regeln im Einzelnen in der Dienstanweisung"
+        ],
+        "law": "DGUV Vorschrift 23"
+      },
+      {
+        "heading": "Schusswaffen",
+        "text": "Schusswaffen dürfen im Wachdienst nur getragen werden, wenn der Unternehmer dies angeordnet bzw. zugestimmt hat und die waffenrechtlichen Voraussetzungen vorliegen. Nach dem Waffengesetz braucht der Bewachungsunternehmer einen Waffenschein; die einzelne Wachperson muss von der Behörde zugelassen sein.\n\nSchusswaffen dürfen nur an Personen ausgegeben werden, die zuverlässig, sachkundig und im Umgang mit der Waffe ausgebildet sind. Sie müssen regelmäßig an Schießübungen teilnehmen. Waffen und Munition sind sicher und gegen den Zugriff Unbefugter aufzubewahren. Private Waffen dürfen nicht einfach im Dienst mitgeführt werden.",
+        "bullets": [
+          "Nur auf Anordnung bzw. mit Zustimmung des Unternehmers",
+          "Waffenrechtliche Erlaubnis erforderlich",
+          "Nur zuverlässige, sachkundige und ausgebildete Personen",
+          "Regelmäßige Schießübungen",
+          "Sichere Aufbewahrung"
+        ],
+        "law": "DGUV Vorschrift 23; § 28 WaffG"
+      },
+      {
+        "heading": "Alarmierung, Kontrollsysteme und Eigensicherung",
+        "text": "Bei gefährlichen Tätigkeiten, besonders bei Alleinarbeit, muss eine Überwachung sichergestellt sein, damit im Notfall schnell Hilfe kommt. Dafür werden zum Beispiel Personen-Notsignal-Anlagen oder regelmäßige Kontrollmeldungen an eine Zentrale genutzt. Bleibt eine Meldung aus, muss die Zentrale Hilfsmaßnahmen einleiten.\n\nBemerkt ein Sicherheitsmitarbeiter eine Gefahr, zum Beispiel Einbrecher, greift er nicht leichtsinnig allein ein. Er alarmiert die Zentrale und die Polizei und achtet auf die Eigensicherung.",
+        "bullets": [
+          "Überwachung bei gefährlicher Alleinarbeit",
+          "Personen-Notsignal-Anlage (PNA)",
+          "Kontrollmeldungen; bei Ausbleiben Hilfe einleiten",
+          "Eigensicherung geht vor"
+        ],
+        "law": "DGUV Vorschrift 23; § 8 DGUV Vorschrift 1"
+      },
+      {
+        "heading": "Beleuchtung, Wege und persönliche Schutzausrüstung",
+        "text": "Für Kontrollgänge bei Dunkelheit müssen Sicherheitsmitarbeiter mit geeigneten Handleuchten ausgerüstet sein. Kontrollwege müssen sicher begehbar sein. Defekte Beleuchtung, Stolperstellen oder andere Mängel im Objekt meldet der Mitarbeiter dem Vorgesetzten bzw. dem Auftraggeber.\n\nPersönliche Schutzausrüstung (PSA) muss der Unternehmer kostenlos zur Verfügung stellen. Die Beschäftigten müssen sie bestimmungsgemäß benutzen. Beispiele sind Warnkleidung bei Tätigkeiten im Verkehrsbereich, Sicherheitsschuhe oder Schutzhandschuhe, je nach Gefährdung.",
+        "bullets": [
+          "Geeignete Handleuchte bei Dunkelheit",
+          "Mängel an Wegen und Beleuchtung melden",
+          "PSA stellt der Unternehmer kostenlos",
+          "PSA muss getragen werden",
+          "Warnkleidung im Verkehrsbereich"
+        ],
+        "law": "§§ 29, 30 DGUV Vorschrift 1; § 3 ArbSchG"
+      },
+      {
+        "heading": "Arbeitsunfall, Unfallmeldung und Erste Hilfe",
+        "text": "Arbeitsunfälle und Wegeunfälle (auf dem direkten Weg zur und von der Arbeit) sind gesetzlich unfallversichert. Jeder Unfall ist dem Vorgesetzten zu melden. Erste-Hilfe-Leistungen werden dokumentiert, zum Beispiel im Verbandbuch.\n\nDer Unternehmer muss einen Unfall der Berufsgenossenschaft anzeigen, wenn ein Versicherter getötet oder so verletzt wird, dass er mehr als drei Tage arbeitsunfähig ist. Die Anzeige muss binnen drei Tagen erfolgen, nachdem der Unternehmer davon erfahren hat. Bei Arbeitsunfähigkeit über den Unfalltag hinaus ist in der Regel ein Durchgangsarzt (D-Arzt) aufzusuchen.\n\nDer Unternehmer muss für Erste Hilfe sorgen: ausgebildete Ersthelfer und Erste-Hilfe-Material. Notruf für Rettungsdienst und Feuerwehr ist 112. Eine bewusstlose Person, die normal atmet, wird in die stabile Seitenlage gebracht.",
+        "bullets": [
+          "Arbeits- und Wegeunfälle sind versichert",
+          "Unfallanzeige bei Tod oder mehr als 3 Tagen Arbeitsunfähigkeit, binnen 3 Tagen",
+          "Durchgangsarzt bei Arbeitsunfähigkeit",
+          "Ersthelfer und Erste-Hilfe-Material",
+          "Notruf 112"
+        ],
+        "law": "§§ 8, 193 SGB VII; §§ 24 bis 26 DGUV Vorschrift 1"
+      },
+      {
+        "heading": "Verkehrssicherheit",
+        "text": "Dienstfahrzeuge dürfen nur mit gültiger Fahrerlaubnis geführt werden. Vor Fahrtantritt prüft der Fahrer das Fahrzeug auf erkennbare Mängel. Die Regeln der Straßenverkehrs-Ordnung gelten auch bei Streifenfahrten: Gurt anlegen, kein Handy in der Hand am Steuer.\n\nWer im Bereich des Straßenverkehrs oder auf Parkflächen mit Fahrzeugverkehr tätig ist, trägt Warnkleidung, damit er gut gesehen wird.",
+        "bullets": [
+          "Gültige Fahrerlaubnis",
+          "Sichtprüfung vor Fahrtantritt",
+          "StVO gilt auch im Dienst",
+          "Warnkleidung im Verkehrsbereich"
+        ],
+        "law": "StVO; DGUV Vorschrift 23"
+      }
+    ],
+    "keyterms": [
+      {
+        "term": "DGUV Vorschrift 23",
+        "def": "Unfallverhütungsvorschrift „Wach- und Sicherungsdienste“."
+      },
+      {
+        "term": "DGUV Vorschrift 1",
+        "def": "Unfallverhütungsvorschrift „Grundsätze der Prävention“ mit allgemeinen Pflichten für alle Branchen."
+      },
+      {
+        "term": "VBG",
+        "def": "Verwaltungs-Berufsgenossenschaft; zuständiger Unfallversicherungsträger für Wach- und Sicherungsunternehmen."
+      },
+      {
+        "term": "Versicherte",
+        "def": "Personen, die in der gesetzlichen Unfallversicherung versichert sind, z. B. Beschäftigte."
+      },
+      {
+        "term": "Dienstanweisung",
+        "def": "Vom Unternehmer erlassene Regeln für die Wach- und Sicherungstätigkeit und das Verhalten bei Vorkommnissen."
+      },
+      {
+        "term": "Unterweisung",
+        "def": "Information der Beschäftigten über Gefahren und Schutzmaßnahmen; vor Tätigkeitsbeginn und mindestens jährlich."
+      },
+      {
+        "term": "Gefährdungsbeurteilung",
+        "def": "Ermittlung und Bewertung der Gefahren an einem Arbeitsplatz durch den Arbeitgeber (§ 5 ArbSchG)."
+      },
+      {
+        "term": "Hundeführer",
+        "def": "Befähigte Person, die einen geprüften Diensthund führt und sicher beherrscht."
+      },
+      {
+        "term": "Personen-Notsignal-Anlage",
+        "def": "Technisches System, das bei Alleinarbeit automatisch oder willkürlich einen Alarm auslöst."
+      },
+      {
+        "term": "PSA",
+        "def": "Persönliche Schutzausrüstung, z. B. Warnweste, Sicherheitsschuhe, Schutzhandschuhe."
+      },
+      {
+        "term": "Unfallanzeige",
+        "def": "Meldung des Unternehmers an die Berufsgenossenschaft bei Tod oder mehr als drei Tagen Arbeitsunfähigkeit."
+      },
+      {
+        "term": "Wegeunfall",
+        "def": "Unfall auf dem direkten Weg zur oder von der Arbeitsstelle; gesetzlich versichert."
+      },
+      {
+        "term": "Durchgangsarzt",
+        "def": "Von der Unfallversicherung zugelassener Arzt für die Behandlung nach Arbeitsunfällen."
+      },
+      {
+        "term": "Ersthelfer",
+        "def": "Ausgebildete Person, die im Betrieb Erste Hilfe leistet."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "A5-001",
+      "type": "single",
+      "q": "Was ist die DGUV Vorschrift 23?",
+      "options": [
+        "Ein Gesetz des Bundestages zum Waffenrecht",
+        "Die Unfallverhütungsvorschrift „Wach- und Sicherungsdienste“",
+        "Eine Verordnung zum Datenschutz",
+        "Eine Dienstanweisung eines einzelnen Bewachungsunternehmens"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Die DGUV Vorschrift 23 ist die Unfallverhütungsvorschrift der gesetzlichen Unfallversicherung für Wach- und Sicherungsdienste.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-002",
+      "type": "single",
+      "q": "Welcher Träger der gesetzlichen Unfallversicherung ist für Unternehmen des Bewachungsgewerbes zuständig?",
+      "options": [
+        "Die Industrie- und Handelskammer",
+        "Die Bundesagentur für Arbeit",
+        "Die Verwaltungs-Berufsgenossenschaft (VBG)",
+        "Das Ordnungsamt"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Für Wach- und Sicherungsunternehmen ist die Verwaltungs-Berufsgenossenschaft (VBG) zuständig.",
+      "ref": "SGB VII"
+    },
+    {
+      "id": "A5-003",
+      "type": "multi",
+      "q": "Für wen gilt die DGUV Vorschrift 23?",
+      "options": [
+        "Nur für die Polizei",
+        "Für Unternehmer, die Wach- und Sicherungstätigkeiten ausführen lassen",
+        "Nur für die Kunden des Bewachungsunternehmens",
+        "Für die versicherten Beschäftigten im Wach- und Sicherungsdienst"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Unfallverhütungsvorschriften verpflichten sowohl den Unternehmer als auch die Versicherten (§ 15 SGB VII).",
+      "ref": "§ 15 SGB VII; DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-004",
+      "type": "single",
+      "q": "Wer zahlt die Beiträge zur gesetzlichen Unfallversicherung?",
+      "options": [
+        "Allein der Arbeitgeber",
+        "Arbeitgeber und Arbeitnehmer je zur Hälfte",
+        "Allein der Arbeitnehmer",
+        "Der Auftraggeber des Bewachungsunternehmens"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Die Beiträge zur gesetzlichen Unfallversicherung trägt allein der Unternehmer (§ 150 SGB VII).",
+      "ref": "§ 150 SGB VII"
+    },
+    {
+      "id": "A5-005",
+      "type": "single",
+      "q": "Wer erlässt Unfallverhütungsvorschriften wie die DGUV Vorschrift 23?",
+      "options": [
+        "Die Industrie- und Handelskammern",
+        "Die Polizei",
+        "Die Bewachungsunternehmen selbst",
+        "Die Träger der gesetzlichen Unfallversicherung (z. B. Berufsgenossenschaften)"
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Nach § 15 SGB VII erlassen die Unfallversicherungsträger Unfallverhütungsvorschriften als autonomes Recht.",
+      "ref": "§ 15 SGB VII"
+    },
+    {
+      "id": "A5-006",
+      "type": "single",
+      "q": "Wer muss nach der DGUV Vorschrift 23 die Dienstanweisung für die Wach- und Sicherungstätigkeit erlassen?",
+      "options": [
+        "Der Sicherheitsmitarbeiter selbst",
+        "Der Unternehmer",
+        "Die Berufsgenossenschaft",
+        "Die Polizei"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Der Unternehmer muss eine Dienstanweisung erlassen, in der die Tätigkeit und das Verhalten bei Vorkommnissen geregelt sind.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-007",
+      "type": "multi",
+      "q": "Welche Inhalte gehören in eine Dienstanweisung für ein Wachobjekt?",
+      "options": [
+        "Die Aufgaben und Abläufe im Objekt",
+        "Die Gehaltsabrechnungen der Beschäftigten",
+        "Das Verhalten bei besonderen Vorkommnissen und Gefahren",
+        "Private Telefonnummern der Mitarbeiter des Kunden"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Die Dienstanweisung beschreibt die Wach- und Sicherungstätigkeit und regelt das Verhalten im Dienst, besonders bei Gefahren und Vorkommnissen.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-008",
+      "type": "single",
+      "q": "Ein Mitarbeiter des Kunden verlangt mündlich, dass ein Sicherheitsmitarbeiter ohne Schutzausrüstung einen abgesperrten Gefahrenbereich kontrolliert. Das widerspricht der Dienstanweisung. Wie verhält sich der Sicherheitsmitarbeiter richtig?",
+      "options": [
+        "Er führt die Kontrolle durch, weil der Kunde immer Vorrang hat.",
+        "Er verlässt sofort das Objekt und beendet seinen Dienst.",
+        "Er hält sich an die Dienstanweisung und informiert seinen Vorgesetzten.",
+        "Er beauftragt einen Besucher mit der Kontrolle."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Maßgeblich ist die Dienstanweisung des eigenen Unternehmers. Abweichende Wünsche des Kunden klärt der Vorgesetzte; Sicherheitsregeln werden nicht einfach umgangen.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-009",
+      "type": "single",
+      "q": "Welche Personen darf der Unternehmer nach der DGUV Vorschrift 23 für Wach- und Sicherungstätigkeiten einsetzen?",
+      "options": [
+        "Jede Person, die sich freiwillig meldet",
+        "Nur Personen mit Abitur",
+        "Nur Personen über 30 Jahre",
+        "Nur Personen, die für die Tätigkeit geeignet und befähigt sind"
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Der Unternehmer darf nur Versicherte einsetzen, die für die jeweilige Aufgabe geeignet und befähigt sind, zum Beispiel körperlich und fachlich.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-010",
+      "type": "multi",
+      "q": "Wann müssen Beschäftigte über Gefahren und Schutzmaßnahmen unterwiesen werden?",
+      "options": [
+        "Nur einmal bei der Einstellung, danach nie wieder",
+        "Vor Aufnahme der Tätigkeit",
+        "Nur nach einem Arbeitsunfall",
+        "Danach mindestens einmal jährlich"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Nach § 4 DGUV Vorschrift 1 erfolgt die Unterweisung vor Aufnahme der Tätigkeit und danach in angemessenen Abständen, mindestens jedoch einmal jährlich.",
+      "ref": "§ 4 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-011",
+      "type": "single",
+      "q": "Was gilt für die Unterweisung der Beschäftigten?",
+      "options": [
+        "Sie ist freiwillig.",
+        "Sie darf nur von der Polizei durchgeführt werden.",
+        "Sie ist vom Unternehmer zu dokumentieren.",
+        "Sie ersetzt die Dienstanweisung."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Der Unternehmer muss die Unterweisung dokumentieren (§ 4 Abs. 1 DGUV Vorschrift 1). So kann nachgewiesen werden, wer wann worüber unterwiesen wurde.",
+      "ref": "§ 4 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-012",
+      "type": "multi",
+      "q": "Welche Pflichten haben Versicherte im Arbeitsschutz?",
+      "options": [
+        "Sie müssen die Weisungen des Unternehmers zur Sicherheit und zum Gesundheitsschutz befolgen.",
+        "Sie dürfen selbst entscheiden, ob sie Sicherheitsregeln beachten.",
+        "Sie müssen die Beiträge zur Berufsgenossenschaft selbst zahlen.",
+        "Sie müssen Schutzeinrichtungen und Schutzausrüstung bestimmungsgemäß benutzen."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Die Versicherten müssen Weisungen zur Sicherheit befolgen und Schutzausrüstung bestimmungsgemäß verwenden (§§ 15, 30 DGUV Vorschrift 1).",
+      "ref": "§§ 15, 30 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-013",
+      "type": "single",
+      "q": "Darf ein Sicherheitsmitarbeiter während des Dienstes ein Glas Bier trinken?",
+      "options": [
+        "Ja, ein Glas ist erlaubt.",
+        "Nein, im Dienst dürfen keine alkoholischen Getränke oder andere berauschenden Mittel eingenommen werden.",
+        "Ja, wenn der Auftraggeber zustimmt.",
+        "Ja, aber nur in der Nachtschicht."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Alkohol und andere berauschende Mittel sind im Wachdienst verboten, weil sie Wahrnehmung, Reaktion und Urteilsvermögen beeinträchtigen.",
+      "ref": "DGUV Vorschrift 23; § 15 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-014",
+      "type": "multi",
+      "q": "Welche Aussagen zu Alkohol, Drogen und Medikamenten sind richtig?",
+      "options": [
+        "Das Verbot gilt nur für Mitarbeiter mit Schusswaffe.",
+        "Man darf sich auch vor Dienstbeginn nicht durch Alkohol oder Drogen in einen Zustand versetzen, in dem man sich oder andere gefährdet.",
+        "Auch Medikamente können die Reaktionsfähigkeit beeinträchtigen und gefährlich sein.",
+        "Nach einer Feier darf man den Dienst immer antreten, wenn man sich fit fühlt."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "explain": "Versicherte dürfen sich durch Alkohol, Drogen oder andere berauschende Mittel nicht in einen gefährlichen Zustand versetzen. Das gilt entsprechend für Medikamente (§ 15 Abs. 2 und 3 DGUV Vorschrift 1).",
+      "ref": "§ 15 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-015",
+      "type": "single",
+      "q": "Ein Kollege kommt erkennbar betrunken zum Schichtwechsel. Was ist richtig?",
+      "options": [
+        "Er kann seinen Dienst antreten, wenn er verspricht, vorsichtig zu sein.",
+        "Man übergibt ihm die Dienstwaffe trotzdem, weil es Vorschrift ist.",
+        "Man sagt nichts, um ihm keinen Ärger zu machen.",
+        "Der Vorgesetzte ist zu informieren; der Kollege darf nicht eingesetzt werden."
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Wer erkennbar nicht in der Lage ist, eine Arbeit ohne Gefahr für sich oder andere auszuführen, darf nicht beschäftigt werden (§ 7 Abs. 2 DGUV Vorschrift 1).",
+      "ref": "§ 7 Abs. 2 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-016",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter stellt fest, dass sein Funkgerät nicht mehr funktioniert. Was muss er tun?",
+      "options": [
+        "Nichts, der Fehler wird bei der nächsten Wartung bemerkt.",
+        "Den Mangel unverzüglich dem Vorgesetzten melden, wenn er ihn nicht selbst beheben darf oder kann.",
+        "Das Funkgerät selbst aufschrauben und reparieren.",
+        "Den Dienst ohne Rückmeldung fortsetzen."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Versicherte müssen festgestellte Mängel unverzüglich beseitigen, wenn das zu ihrer Aufgabe gehört und sie befähigt sind, sonst müssen sie den Mangel melden (§ 16 DGUV Vorschrift 1). Ein funktionierendes Kommunikationsmittel ist für die Sicherheit wichtig.",
+      "ref": "§ 16 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-017",
+      "type": "multi",
+      "q": "Welche Aussagen zum Einsatz von Diensthunden sind richtig?",
+      "options": [
+        "Es dürfen nur Hunde eingesetzt werden, deren Eignung geprüft wurde.",
+        "Jeder Mitarbeiter darf jeden Diensthund führen.",
+        "Ein Diensthund muss im gesamten Dienst ausnahmslos immer einen Maulkorb tragen.",
+        "Der Hundeführer muss befähigt sein und den Hund sicher beherrschen."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Nach der DGUV Vorschrift 23 dürfen nur geprüfte, geeignete Hunde von befähigten Hundeführern eingesetzt werden. Ein Maulkorb ist nicht generell vorgeschrieben; Einzelheiten regelt die Dienstanweisung.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-018",
+      "type": "single",
+      "q": "Wer darf einen Diensthund im Wachdienst führen?",
+      "options": [
+        "Jeder Mitarbeiter, der Hunde mag",
+        "Der Auftraggeber",
+        "Ein befähigter Hundeführer, der den Hund beherrscht",
+        "Jeder Mitarbeiter mit Führerschein"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Der Hund darf nur von einem befähigten Hundeführer geführt werden, der ihn sicher beherrscht. Hund und Hundeführer bilden ein Team.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-019",
+      "type": "single",
+      "q": "Ein Hundeführer bemerkt vor Dienstbeginn, dass sein Diensthund krank ist und nicht zuverlässig gehorcht. Was ist richtig?",
+      "options": [
+        "Der Hund wird nicht eingesetzt und der Vorgesetzte wird informiert.",
+        "Der Hund wird trotzdem eingesetzt, aber an kürzerer Leine.",
+        "Der Hund wird einem anderen Kollegen ohne Ausbildung übergeben.",
+        "Der Hund wird frei im Objekt laufen gelassen."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Ein Hund, der nicht sicher beherrscht werden kann, ist eine Gefahr für Mitarbeiter und Dritte. Er darf nicht eingesetzt werden.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-020",
+      "type": "multi",
+      "q": "Unter welchen Voraussetzungen darf eine Wachperson im Dienst eine Schusswaffe führen?",
+      "options": [
+        "Wenn sie privat eine Waffe besitzt",
+        "Wenn der Unternehmer dies angeordnet bzw. zugestimmt hat",
+        "Wenn der Kunde es wünscht",
+        "Wenn die waffenrechtlichen Voraussetzungen vorliegen und die Behörde der Wachperson zugestimmt hat"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Das Führen einer Schusswaffe im Wachdienst setzt die Anordnung bzw. Zustimmung des Unternehmers und die waffenrechtliche Erlaubnis voraus (§ 28 WaffG).",
+      "ref": "DGUV Vorschrift 23; § 28 WaffG"
+    },
+    {
+      "id": "A5-021",
+      "type": "multi",
+      "q": "Welche Aussagen zu Schusswaffen im Wachdienst sind richtig?",
+      "options": [
+        "Jeder Mitarbeiter darf seine private Waffe mitbringen.",
+        "Schusswaffen dürfen nur an zuverlässige, sachkundige und im Umgang ausgebildete Personen ausgegeben werden.",
+        "Nach dem Dienst darf die Waffe ungesichert im Spind liegen.",
+        "Wachpersonen mit Schusswaffe müssen regelmäßig an Schießübungen teilnehmen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Die DGUV Vorschrift 23 verlangt ausgebildete, zuverlässige Waffenträger und regelmäßiges Schießtraining. Waffen und Munition müssen sicher aufbewahrt werden.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-022",
+      "type": "single",
+      "q": "Wer muss vor Übernahme eines Wachauftrags die Gefährdungen im Objekt ermitteln und Schutzmaßnahmen festlegen?",
+      "options": [
+        "Der Sicherheitsmitarbeiter am ersten Arbeitstag",
+        "Die Polizei",
+        "Der Unternehmer",
+        "Die Industrie- und Handelskammer"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Der Unternehmer muss eine Gefährdungsbeurteilung durchführen (§ 5 ArbSchG) und sich vor der Übernahme eines Auftrags über die Gefahren im Objekt informieren.",
+      "ref": "§ 5 ArbSchG; DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-023",
+      "type": "multi",
+      "q": "Ein Sicherheitsmitarbeiter macht nachts allein Kontrollgänge auf einem großen Gelände. Welche Maßnahmen sorgen dafür, dass im Notfall Hilfe kommt?",
+      "options": [
+        "Eine Personen-Notsignal-Anlage",
+        "Eine besonders helle Dienstkleidung allein",
+        "Regelmäßige Kontrollmeldungen an eine Zentrale",
+        "Ein Schild „Hier wird bewacht“"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Bei gefährlicher Alleinarbeit muss eine Überwachung sichergestellt sein, zum Beispiel durch eine Personen-Notsignal-Anlage oder Meldesysteme mit regelmäßigen Kontrollmeldungen.",
+      "ref": "DGUV Vorschrift 23; § 8 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-024",
+      "type": "multi",
+      "q": "Welche Aussagen zu Kontroll- und Meldesystemen sind richtig?",
+      "options": [
+        "Kontrollmeldungen sind nur einmal pro Woche notwendig.",
+        "Ein Meldesystem ersetzt jede Ausbildung.",
+        "Bleibt eine vereinbarte Kontrollmeldung aus, müssen Hilfsmaßnahmen eingeleitet werden.",
+        "Das Meldesystem soll sicherstellen, dass ein verletzter oder bedrohter Mitarbeiter schnell gefunden wird."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Ein Kontrollsystem hat nur einen Sinn, wenn bei ausbleibender Meldung sofort reagiert wird. So erhält ein Mitarbeiter in Not schnell Hilfe.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-025",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter bemerkt auf seinem Rundgang allein mehrere Einbrecher in einer Lagerhalle. Was ist richtig?",
+      "options": [
+        "Er stellt die Täter sofort allein und unbewaffnet.",
+        "Er bringt sich nicht in Gefahr, alarmiert Zentrale und Polizei und beobachtet aus sicherer Entfernung.",
+        "Er setzt seinen Rundgang fort und schreibt am Ende der Schicht einen Bericht.",
+        "Er schließt die Täter in der Halle ein und geht nach Hause."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Eigensicherung geht vor. Der Mitarbeiter alarmiert sofort und wartet auf Unterstützung, statt sich allein in eine gefährliche Lage zu begeben.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-026",
+      "type": "single",
+      "q": "Welche Ausrüstung ist für Kontrollgänge bei Dunkelheit erforderlich?",
+      "options": [
+        "Eine Sonnenbrille",
+        "Eine geeignete Handleuchte (Taschenlampe)",
+        "Ein Fernglas ohne Lampe",
+        "Keine, weil die Augen sich an die Dunkelheit gewöhnen"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Für Kontrollgänge bei Dunkelheit müssen Sicherheitsmitarbeiter mit geeigneten Handleuchten ausgerüstet sein, um Gefahren und Stolperstellen zu erkennen.",
+      "ref": "DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-027",
+      "type": "multi",
+      "q": "Ein Sicherheitsmitarbeiter stellt bei seinem Rundgang fest, dass die Außenbeleuchtung an einem Kontrollweg ausgefallen ist und eine Gitterabdeckung fehlt. Welche Aussagen sind richtig?",
+      "options": [
+        "Er ignoriert den Mangel, weil das Objekt dem Kunden gehört.",
+        "Er meldet die Mängel dem Vorgesetzten bzw. nach Dienstanweisung dem Auftraggeber.",
+        "Er sichert die Gefahrenstelle, soweit ihm das möglich ist, oder meidet sie bis zur Beseitigung.",
+        "Er entfernt alle Lampen, damit der Mangel nicht auffällt."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "explain": "Kontrollwege müssen sicher begehbar sein. Mängel müssen gemeldet werden; bis zur Beseitigung ist die Gefahrenstelle zu sichern oder zu meiden.",
+      "ref": "DGUV Vorschrift 23; § 16 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-028",
+      "type": "single",
+      "q": "Wer muss den Beschäftigten die erforderliche persönliche Schutzausrüstung (PSA) zur Verfügung stellen?",
+      "options": [
+        "Der Unternehmer, und zwar kostenlos",
+        "Der Beschäftigte auf eigene Kosten",
+        "Die Berufsgenossenschaft",
+        "Der Auftraggeber, aber nur gegen Gebühr"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Der Unternehmer muss die erforderliche PSA bereitstellen (§ 29 DGUV Vorschrift 1). Kosten für Arbeitsschutzmaßnahmen darf er den Beschäftigten nicht auferlegen (§ 3 Abs. 3 ArbSchG).",
+      "ref": "§ 29 DGUV Vorschrift 1; § 3 Abs. 3 ArbSchG"
+    },
+    {
+      "id": "A5-029",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter findet die bereitgestellte Warnweste unbequem. Darf er sie bei der Einweisung von Fahrzeugen auf dem Parkplatz weglassen?",
+      "options": [
+        "Ja, wenn es nicht regnet.",
+        "Ja, wenn er sehr aufmerksam ist.",
+        "Ja, wenn der Kunde nichts dagegen hat.",
+        "Nein, er muss die bereitgestellte Schutzausrüstung bestimmungsgemäß benutzen."
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Versicherte müssen die zur Verfügung gestellte PSA bestimmungsgemäß benutzen (§ 30 DGUV Vorschrift 1). Im Verkehrsbereich schützt Warnkleidung vor dem Übersehenwerden.",
+      "ref": "§ 30 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-030",
+      "type": "multi",
+      "q": "Welche Gegenstände sind Beispiele für persönliche Schutzausrüstung im Wach- und Sicherungsdienst?",
+      "options": [
+        "Warnkleidung für Tätigkeiten im Verkehrsbereich",
+        "Der Dienstausweis",
+        "Sicherheitsschuhe oder Schutzhandschuhe, je nach Gefährdung",
+        "Das Wachbuch"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "PSA schützt den Träger vor Gefahren. Dienstausweis und Wachbuch sind wichtige Dienstmittel, aber keine Schutzausrüstung.",
+      "ref": "§§ 29, 30 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-031",
+      "type": "multi",
+      "q": "In welchen Fällen muss der Unternehmer einen Unfall der Berufsgenossenschaft anzeigen?",
+      "options": [
+        "Bei jeder kleinen Schnittverletzung ohne Arbeitsausfall",
+        "Wenn ein Versicherter getötet wird",
+        "Nur wenn die Polizei am Unfallort war",
+        "Wenn ein Versicherter mehr als drei Tage arbeitsunfähig ist"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Nach § 193 SGB VII besteht eine Anzeigepflicht, wenn ein Versicherter getötet oder so verletzt wird, dass er mehr als drei Tage arbeitsunfähig ist.",
+      "ref": "§ 193 SGB VII"
+    },
+    {
+      "id": "A5-032",
+      "type": "single",
+      "q": "Innerhalb welcher Frist muss der Unternehmer einen anzeigepflichtigen Unfall bei der Berufsgenossenschaft anzeigen?",
+      "options": [
+        "Binnen eines Monats",
+        "Binnen drei Tagen, nachdem er von dem Unfall Kenntnis erlangt hat",
+        "Binnen einer Woche nach dem Ende der Arbeitsunfähigkeit",
+        "Am Ende des Kalenderjahres"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Die Unfallanzeige ist binnen drei Tagen zu erstatten, nachdem der Unternehmer von dem Unfall Kenntnis erlangt hat (§ 193 Abs. 4 SGB VII).",
+      "ref": "§ 193 SGB VII"
+    },
+    {
+      "id": "A5-033",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter schneidet sich im Dienst leicht in den Finger und wird vom Ersthelfer verbunden. Was ist zusätzlich richtig?",
+      "options": [
+        "Der Vorfall muss nicht festgehalten werden, weil er klein ist.",
+        "Der Mitarbeiter muss sofort die Polizei rufen.",
+        "Die Erste-Hilfe-Leistung wird dokumentiert, zum Beispiel im Verbandbuch.",
+        "Der Mitarbeiter muss den Dienst ohne Meldung fortsetzen."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Auch kleine Verletzungen und Erste-Hilfe-Leistungen werden dokumentiert. So kann später nachgewiesen werden, dass es sich um einen Arbeitsunfall handelt.",
+      "ref": "§ 24 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-034",
+      "type": "multi",
+      "q": "Welche Unfälle sind in der gesetzlichen Unfallversicherung versichert?",
+      "options": [
+        "Ein Unfall auf dem direkten Weg von der Wohnung zur Arbeitsstelle",
+        "Ein Unfall beim privaten Skiurlaub",
+        "Ein Unfall während eines Kontrollgangs im Dienst",
+        "Ein Unfall bei einem privaten Umweg zum Einkaufen nach Dienstschluss"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Versichert sind Arbeitsunfälle bei der versicherten Tätigkeit und Wegeunfälle auf dem unmittelbaren Weg zur und von der Arbeit (§ 8 SGB VII). Private Tätigkeiten und private Umwege sind grundsätzlich nicht versichert.",
+      "ref": "§ 8 SGB VII"
+    },
+    {
+      "id": "A5-035",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter verletzt sich im Dienst am Knie und kann voraussichtlich mehrere Tage nicht arbeiten. Welchen Arzt sollte er nach einem Arbeitsunfall in der Regel aufsuchen?",
+      "options": [
+        "Einen Zahnarzt",
+        "Einen Durchgangsarzt (D-Arzt)",
+        "Den Betriebsarzt des Kunden",
+        "Keinen Arzt, sondern nur die Polizei"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Bei einem Arbeitsunfall mit Arbeitsunfähigkeit über den Unfalltag hinaus ist in der Regel ein Durchgangsarzt aufzusuchen. Er ist von der Unfallversicherung zugelassen.",
+      "ref": "SGB VII"
+    },
+    {
+      "id": "A5-036",
+      "type": "multi",
+      "q": "Welche Pflichten hat der Unternehmer im Bereich Erste Hilfe?",
+      "options": [
+        "Er muss jedem Beschäftigten eine Arztausbildung bezahlen.",
+        "Er muss dafür sorgen, dass ausgebildete Ersthelfer zur Verfügung stehen.",
+        "Er muss dafür sorgen, dass Erste-Hilfe-Material bereitsteht.",
+        "Er muss Erste Hilfe ausschließlich der Feuerwehr überlassen."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "explain": "Nach §§ 24 bis 26 DGUV Vorschrift 1 muss der Unternehmer für eine wirksame Erste Hilfe sorgen, insbesondere durch Ersthelfer und Erste-Hilfe-Material.",
+      "ref": "§§ 24 bis 26 DGUV Vorschrift 1"
+    },
+    {
+      "id": "A5-037",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter findet eine bewusstlose Person, die normal atmet. Was ist richtig?",
+      "options": [
+        "Er gibt der Person etwas zu trinken.",
+        "Er setzt die Person auf einen Stuhl.",
+        "Er bringt die Person in die stabile Seitenlage und setzt einen Notruf ab.",
+        "Er lässt die Person liegen und schreibt einen Bericht."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Bei einer bewusstlosen Person mit normaler Atmung wird die stabile Seitenlage angewendet, damit die Atemwege frei bleiben. Gleichzeitig muss der Notruf erfolgen.",
+      "ref": "Erste Hilfe"
+    },
+    {
+      "id": "A5-038",
+      "type": "single",
+      "q": "Welche Notrufnummer wählt man in Deutschland für Rettungsdienst und Feuerwehr?",
+      "options": [
+        "110",
+        "112",
+        "116 117",
+        "115"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Die 112 ist der Notruf für Rettungsdienst und Feuerwehr. Die 110 ist der Notruf der Polizei.",
+      "ref": ""
+    },
+    {
+      "id": "A5-039",
+      "type": "multi",
+      "q": "Welche Aussagen zur Sicherheit bei Dienstfahrten sind richtig?",
+      "options": [
+        "Bei Streifenfahrten muss kein Sicherheitsgurt angelegt werden.",
+        "Ein Dienstfahrzeug darf nur mit gültiger Fahrerlaubnis geführt werden.",
+        "Bei Einsätzen darf man das Handy während der Fahrt in der Hand halten.",
+        "Vor Fahrtantritt ist das Fahrzeug auf erkennbare Mängel zu prüfen."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Dienstfahrzeuge dürfen nur von Personen mit gültiger Fahrerlaubnis geführt werden. Der Fahrer prüft das Fahrzeug vor der Fahrt. Die Regeln der Straßenverkehrs-Ordnung gelten auch im Wachdienst.",
+      "ref": "StVO; DGUV Vorschrift 23"
+    },
+    {
+      "id": "A5-040",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter soll bei einer Veranstaltung den Verkehr auf einem Parkplatz einweisen. Was muss er zu seinem Schutz tragen?",
+      "options": [
+        "Warnkleidung, damit er von Fahrzeugführern gut gesehen wird",
+        "Dunkle Kleidung, damit er nicht auffällt",
+        "Eine Schusswaffe",
+        "Einen Helm, aber keine Warnkleidung"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Bei Tätigkeiten im Verkehrsbereich ist Warnkleidung erforderlich. Sie sorgt dafür, dass der Mitarbeiter auch bei schlechter Sicht rechtzeitig gesehen wird.",
+      "ref": "§ 30 DGUV Vorschrift 1; DGUV Vorschrift 23"
+    }
+  ]
+}

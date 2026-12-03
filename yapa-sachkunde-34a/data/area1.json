@@ -1,0 +1,1509 @@
+{
+  "area": 1,
+  "title": "Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht",
+  "learn": {
+    "intro": "In diesem Sachgebiet lernst du, welche Rolle private Sicherheitsdienste im Staat haben und wo ihre Grenzen liegen. Du lernst die wichtigsten Grundrechte, die Regeln des § 34a GewO und der Bewachungsverordnung (BewachV) sowie den Unterschied zwischen Ordnungswidrigkeit und Straftat kennen.",
+    "sections": [
+      {
+        "heading": "Grundgesetz und Grundrechte",
+        "text": "Das Grundgesetz (GG) ist die Verfassung der Bundesrepublik Deutschland. Die Grundrechte stehen am Anfang (Art. 1 bis 19 GG). Sie sind vor allem Abwehrrechte der Bürger gegen den Staat und binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht (Art. 1 Abs. 3 GG).\n\nArt. 1 GG: Die Würde des Menschen ist unantastbar. Art. 2 GG schützt die freie Entfaltung der Persönlichkeit sowie das Recht auf Leben, körperliche Unversehrtheit und die Freiheit der Person. Art. 13 GG schützt die Unverletzlichkeit der Wohnung. Durchsuchungen von Wohnungen darf grundsätzlich nur ein Richter anordnen.\n\nManche Grundrechte gelten für alle Menschen (Jedermann-Grundrechte, z. B. Art. 1, Art. 2 GG), andere nur für Deutsche (z. B. Versammlungsfreiheit Art. 8 GG, Berufsfreiheit Art. 12 GG). Auch wenn private Sicherheitsdienste nicht direkt an die Grundrechte gebunden sind wie der Staat, müssen sie die Wertungen des Grundgesetzes und die Gesetze (z. B. Strafrecht, AGG) beachten.",
+        "bullets": [
+          "Art. 1 GG: Menschenwürde ist unantastbar",
+          "Art. 2 Abs. 2 GG: Leben, körperliche Unversehrtheit, Freiheit der Person",
+          "Art. 13 GG: Unverletzlichkeit der Wohnung",
+          "Grundrechte sind vor allem Abwehrrechte gegen den Staat",
+          "Benachteiligung wegen ethnischer Herkunft (z. B. am Diskotheken-Einlass) ist verboten (AGG)"
+        ],
+        "law": "Art. 1, 2, 3, 13, 104 GG; §§ 1, 19 AGG"
+      },
+      {
+        "heading": "Rechtsstaat und Gewaltmonopol des Staates",
+        "text": "Deutschland ist ein Rechtsstaat. Die Staatsgewalt ist geteilt in Gesetzgebung, vollziehende Gewalt und Rechtsprechung. Vollziehende Gewalt und Rechtsprechung sind an Gesetz und Recht gebunden (Art. 20 Abs. 3 GG).\n\nNur der Staat darf Zwang und Gewalt anwenden, um das Recht durchzusetzen (Gewaltmonopol). Hoheitliche Befugnisse werden als ständige Aufgabe in der Regel von Angehörigen des öffentlichen Dienstes ausgeübt (Art. 33 Abs. 4 GG).\n\nPrivate erhalten hoheitliche Befugnisse nur ausnahmsweise, wenn sie ihnen durch Gesetz oder auf gesetzlicher Grundlage übertragen werden (Beleihung, z. B. bei Luftsicherheitskontrollen). Ein Arbeitsvertrag, die Dienstkleidung oder die Sachkundeprüfung geben keine hoheitlichen Befugnisse.",
+        "bullets": [
+          "Gewaltmonopol: nur der Staat darf Recht mit Zwang durchsetzen",
+          "Gewaltenteilung: Gesetzgebung, vollziehende Gewalt, Rechtsprechung",
+          "Hoheitliche Befugnisse für Private nur durch gesetzliche Übertragung (Beleihung)"
+        ],
+        "law": "Art. 20, 33 Abs. 4 GG"
+      },
+      {
+        "heading": "Polizei, Ordnungsbehörden und private Sicherheitsdienste",
+        "text": "Die Polizei hat vor allem zwei Aufgaben: Gefahrenabwehr und Verfolgung von Straftaten. Sie darf hoheitliche Maßnahmen treffen, z. B. Identität feststellen, Platzverweis erteilen, Personen durchsuchen oder in Gewahrsam nehmen. Ordnungsbehörden (z. B. Ordnungsamt, Gewerbeamt) sorgen ebenfalls für die Gefahrenabwehr und überwachen unter anderem Gewerbebetriebe.\n\nÖffentliche Sicherheit bedeutet den Schutz der Rechtsordnung, der Rechtsgüter des Einzelnen (z. B. Leben, Gesundheit, Eigentum) und des Staates und seiner Einrichtungen. Öffentliche Ordnung sind die ungeschriebenen Regeln, deren Befolgung nach herrschender Anschauung für ein geordnetes Zusammenleben unerlässlich ist.\n\nPrivate Sicherheitsdienste haben keine hoheitlichen Befugnisse. Sie handeln nur mit Jedermannrechten (Notwehr, Notstand, Selbsthilfe, vorläufige Festnahme) und mit Rechten, die ihnen der Auftraggeber überträgt (z. B. Hausrecht). Dabei gilt der Grundsatz der Erforderlichkeit (§ 34a Abs. 5 GewO). Wenn hoheitliche Maßnahmen nötig sind, ruft man die Polizei.",
+        "bullets": [
+          "Polizei: Gefahrenabwehr und Strafverfolgung",
+          "Sicherheitsdienst: nur Jedermannrechte und übertragene Rechte (Hausrecht)",
+          "Grundsatz der Erforderlichkeit beachten",
+          "Kein Platzverweis, keine Identitätsfeststellung mit Zwang, keine Durchsuchung von Wohnungen",
+          "Geplante schwere Straftaten (z. B. Mord) muss jeder rechtzeitig anzeigen (§ 138 StGB)"
+        ],
+        "law": "§ 34a Abs. 5 GewO; § 127 Abs. 1 StPO; §§ 138, 323c StGB"
+      },
+      {
+        "heading": "§ 34a GewO: Erlaubnispflicht für das Bewachungsgewerbe",
+        "text": "Grundsätzlich gilt Gewerbefreiheit (§ 1 GewO). Ein Gewerbe ist eine selbständige, auf Dauer angelegte Tätigkeit mit Gewinnerzielungsabsicht. Wer gewerbsmäßig Leben oder Eigentum fremder Personen bewachen will, braucht aber eine Erlaubnis der nach Landesrecht zuständigen Behörde (meist Gewerbe- oder Ordnungsamt).\n\nDie Erlaubnis wird versagt, wenn der Antragsteller unzuverlässig ist, in ungeordneten Vermögensverhältnissen lebt (z. B. Insolvenzverfahren), die Sachkundeprüfung nicht nachweist oder keine Haftpflichtversicherung nachweist. Bei juristischen Personen müssen die gesetzlichen Vertreter bzw. die mit der Leitung beauftragten Personen die Sachkunde haben. Die Erlaubnis kann mit Auflagen verbunden werden.\n\nWer ein Bewachungsgewerbe ohne Erlaubnis betreibt, begeht eine Ordnungswidrigkeit (§ 144 GewO). Bei beharrlicher Wiederholung kann daraus eine Straftat werden (§ 148 GewO). Ein Unternehmen, das sein eigenes Gelände mit eigenen Angestellten bewacht (Werkschutz), bewacht kein fremdes Eigentum gewerbsmäßig und braucht keine Erlaubnis nach § 34a GewO.",
+        "bullets": [
+          "Erlaubnispflicht für gewerbsmäßige Bewachung von Leben oder Eigentum fremder Personen",
+          "Versagungsgründe: Unzuverlässigkeit, ungeordnete Vermögensverhältnisse, fehlende Sachkunde, fehlende Haftpflichtversicherung",
+          "Erlaubnis kann mit Auflagen verbunden werden",
+          "Bewachung ohne Erlaubnis: Ordnungswidrigkeit"
+        ],
+        "law": "§§ 1, 34a Abs. 1, 144, 148 GewO"
+      },
+      {
+        "heading": "Unterrichtung und Sachkundeprüfung",
+        "text": "Wachpersonen brauchen mindestens den Unterrichtungsnachweis der IHK. Die Unterrichtung dauert 40 Unterrichtseinheiten zu je 45 Minuten. Sie endet ohne Prüfung mit einer Bescheinigung der IHK.\n\nFür bestimmte Tätigkeiten ist die Sachkundeprüfung vor der IHK nötig (§ 34a Abs. 1a Satz 2 GewO): Kontrollgänge im öffentlichen Verkehrsraum oder in Hausrechtsbereichen mit tatsächlich öffentlichem Verkehr (z. B. Einkaufszentrum, Fußgängerzone), Schutz vor Ladendieben (Ladendetektiv), Bewachung im Einlassbereich von gastgewerblichen Diskotheken, Bewachung von Flüchtlings- und Asylunterkünften in leitender Funktion und Bewachung von zugangsgeschützten Großveranstaltungen in leitender Funktion.\n\nDie Sachkundeprüfung hat einen schriftlichen und einen mündlichen Teil. Zur mündlichen Prüfung wird nur zugelassen, wer den schriftlichen Teil bestanden hat. Wer die Sachkundeprüfung bestanden hat, braucht keine Unterrichtung mehr. Bestimmte Abschlüsse werden anerkannt, z. B. Fachkraft für Schutz und Sicherheit oder Geprüfte Schutz- und Sicherheitskraft.",
+        "bullets": [
+          "Unterrichtung: 40 Unterrichtseinheiten, keine Prüfung, Bescheinigung der IHK",
+          "Sachkundeprüfung: schriftlich und mündlich, bei der IHK",
+          "Sachkunde nötig: Streife im öffentlichen Raum, Ladendetektiv, Diskothek-Einlass",
+          "Nur in leitender Funktion: Flüchtlingsunterkünfte, zugangsgeschützte Großveranstaltungen",
+          "Für Objektschutz auf nicht öffentlich zugänglichem Gelände reicht die Unterrichtung"
+        ],
+        "law": "§ 34a Abs. 1a GewO; BewachV"
+      },
+      {
+        "heading": "Zuverlässigkeit und Bewacherregister",
+        "text": "Gewerbetreibende und Wachpersonen müssen zuverlässig sein. Unzuverlässig ist in der Regel, wer Mitglied in einem verbotenen Verein oder einer verbotenen Partei ist oder wer in den letzten fünf Jahren rechtskräftig wegen eines Verbrechens oder bestimmter Vergehen (z. B. gegen Leben, Gesundheit, Freiheit, Eigentum) verurteilt wurde.\n\nDie Behörde holt dafür unter anderem eine unbeschränkte Auskunft aus dem Bundeszentralregister, eine Stellungnahme der Polizei und eine Abfrage bei der Verfassungsschutzbehörde ein. Die Zuverlässigkeit wird regelmäßig, spätestens nach fünf Jahren, erneut geprüft.\n\nDas Bewacherregister ist ein bundesweites elektronisches Register mit Daten über Bewachungsgewerbetreibende und Wachpersonen (§ 11b GewO). Der Gewerbetreibende muss jede Wachperson vor ihrer Beschäftigung über das Register melden. Wer von der Behörde als unzuverlässig eingestuft wird, darf nicht mit Bewachungsaufgaben beschäftigt werden.",
+        "bullets": [
+          "Regelunzuverlässigkeit z. B. bei Verurteilung wegen Verbrechen oder Gewaltdelikten in den letzten 5 Jahren",
+          "Prüfung über Bundeszentralregister, Polizei und Verfassungsschutz",
+          "Erneute Prüfung spätestens nach 5 Jahren",
+          "Meldung jeder Wachperson im Bewacherregister vor Beschäftigung"
+        ],
+        "law": "§ 34a Abs. 1, 1a GewO; § 11b GewO"
+      },
+      {
+        "heading": "Bewachungsverordnung: Pflichten im Dienst",
+        "text": "Die Bewachungsverordnung (BewachV) regelt die Pflichten des Gewerbetreibenden und der Wachpersonen. Der Gewerbetreibende muss eine Haftpflichtversicherung abschließen. Die Mindestversicherungssumme für Personenschäden beträgt 1 Million Euro.\n\nDer Gewerbetreibende regelt den Wachdienst durch eine Dienstanweisung. Sie muss den Hinweis enthalten, dass die Wachperson nicht die Eigenschaft und Befugnisse eines Polizeibeamten oder sonstigen Behördenbediensteten hat. Waffen (z. B. Schusswaffen, Reizstoffsprühgeräte) dürfen im Dienst nur mit Zustimmung des Gewerbetreibenden geführt werden; jeder Gebrauch ist unverzüglich zu melden. Die Wachperson erhält eine Abschrift und bestätigt den Empfang schriftlich.\n\nJede Wachperson erhält einen Dienstausweis (u. a. mit Lichtbild, Name der Wachperson, Name und Anschrift des Gewerbetreibenden). Sie muss ihn im Dienst mitführen und auf Verlangen der Polizei oder der zuständigen Behörde vorzeigen. Ausweis und Dienstkleidung dürfen nicht mit amtlichen Ausweisen oder Uniformen von Polizei oder Bundeswehr verwechselbar sein. Bei Kontrollgängen im öffentlichen Verkehrsraum ist ein sichtbares Schild mit Namen oder Kennnummer und dem Namen des Gewerbetreibenden zu tragen.",
+        "bullets": [
+          "Haftpflichtversicherung: mindestens 1 Mio. Euro für Personenschäden",
+          "Dienstanweisung: keine Polizeibefugnisse, Waffen nur mit Zustimmung",
+          "Dienstausweis immer mitführen, auf Verlangen der Behörden vorzeigen",
+          "Dienstkleidung nicht verwechselbar mit Polizei- oder Bundeswehruniform",
+          "Namensschild oder Kennnummer bei Kontrollgängen im öffentlichen Raum"
+        ],
+        "law": "§ 34a GewO; BewachV"
+      },
+      {
+        "heading": "Verschwiegenheit und Datenschutz im Bewachungsgewerbe",
+        "text": "Wachpersonen erfahren viel über ihre Auftraggeber: Alarmcodes, Schließpläne, Personen, Abläufe. Sie sind zur Verschwiegenheit verpflichtet. Das gilt gegenüber Freunden, Familie, Presse und in sozialen Medien und auch nach dem Ende des Arbeitsverhältnisses.\n\nDaten dürfen nur für den Zweck der Bewachung genutzt werden. Vorfälle werden im Wachbuch dokumentiert und dem Vorgesetzten gemeldet. Fotos von Sicherheitseinrichtungen oder Personen im Objekt gehören nicht ins Internet.",
+        "bullets": [
+          "Verschwiegenheit über Betriebs- und Geschäftsgeheimnisse des Auftraggebers",
+          "Pflicht gilt auch nach Ende der Beschäftigung",
+          "Keine Informationen in sozialen Medien"
+        ],
+        "law": "BewachV; DSGVO"
+      },
+      {
+        "heading": "Ordnungswidrigkeiten und Straftaten",
+        "text": "Eine Ordnungswidrigkeit ist eine rechtswidrige und vorwerfbare Handlung, die mit einer Geldbuße geahndet werden kann (§ 1 OWiG). Zuständig ist die Verwaltungsbehörde (Bußgeldbehörde). Die Verfolgung liegt im pflichtgemäßen Ermessen der Behörde (Opportunitätsprinzip, § 47 OWiG). Beispiele: Falschparken, Bewachungsgewerbe ohne Erlaubnis.\n\nStraftaten werden mit Geldstrafe oder Freiheitsstrafe bestraft. Verbrechen sind rechtswidrige Taten, die im Mindestmaß mit Freiheitsstrafe von einem Jahr oder mehr bedroht sind; alle anderen Straftaten sind Vergehen (§ 12 StGB). Beispiele für Straftaten: Diebstahl, Körperverletzung, Hausfriedensbruch.",
+        "bullets": [
+          "Ordnungswidrigkeit: Geldbuße, Verwaltungsbehörde, Opportunitätsprinzip",
+          "Straftat: Geldstrafe oder Freiheitsstrafe",
+          "Verbrechen: Mindeststrafe 1 Jahr Freiheitsstrafe",
+          "Vergehen: geringere Mindeststrafe oder Geldstrafe"
+        ],
+        "law": "§§ 1, 35, 47 OWiG; § 12 StGB"
+      },
+      {
+        "heading": "Hausrecht in öffentlichen Gebäuden",
+        "text": "In Behörden und anderen öffentlichen Gebäuden hat in der Regel die Behördenleitung das Hausrecht. Ein Sicherheitsdienst übt es nur im Auftrag und nach den Weisungen der Behörde aus. Er wird dadurch nicht selbst zur Behörde und erhält keine hoheitlichen Befugnisse.\n\nÖffentliche Gebäude sind für die Bürger da. Wer ein Anliegen hat, darf die Behörde grundsätzlich während der Öffnungszeiten betreten. Ein Hausverbot braucht einen sachlichen Grund, z. B. eine Störung des Dienstbetriebs. Auf öffentlichen Straßen und Gehwegen hat der Sicherheitsdienst kein Hausrecht.",
+        "bullets": [
+          "Hausrechtsinhaber: in der Regel die Behördenleitung",
+          "Sicherheitsdienst handelt nur im Auftrag",
+          "Hausverbot nur mit sachlichem Grund",
+          "Kein Hausrecht auf öffentlichen Straßen"
+        ],
+        "law": "Art. 20 Abs. 3 GG; § 123 StGB"
+      }
+    ],
+    "keyterms": [
+      {
+        "term": "Gewaltmonopol",
+        "def": "Nur der Staat darf Gewalt anwenden, um das Recht durchzusetzen."
+      },
+      {
+        "term": "Grundrechte",
+        "def": "Im Grundgesetz garantierte Rechte, vor allem Abwehrrechte der Bürger gegen den Staat."
+      },
+      {
+        "term": "Jedermannrechte",
+        "def": "Rechte, die jeder Mensch hat, z. B. Notwehr, Notstand, Selbsthilfe, vorläufige Festnahme."
+      },
+      {
+        "term": "Hoheitliche Befugnisse",
+        "def": "Eingriffsrechte des Staates, z. B. Platzverweis oder Identitätsfeststellung durch die Polizei."
+      },
+      {
+        "term": "Beleihung",
+        "def": "Übertragung hoheitlicher Befugnisse auf Private durch Gesetz oder auf gesetzlicher Grundlage."
+      },
+      {
+        "term": "Gewerbe",
+        "def": "Selbständige, auf Dauer angelegte Tätigkeit mit Gewinnerzielungsabsicht."
+      },
+      {
+        "term": "Erlaubnis nach § 34a GewO",
+        "def": "Behördliche Genehmigung, die man für das Bewachungsgewerbe braucht."
+      },
+      {
+        "term": "Unterrichtung",
+        "def": "40 Unterrichtseinheiten bei der IHK ohne Prüfung, Mindestqualifikation für Wachpersonen."
+      },
+      {
+        "term": "Sachkundeprüfung",
+        "def": "Schriftliche und mündliche Prüfung vor der IHK, nötig für bestimmte Tätigkeiten und für Gewerbetreibende."
+      },
+      {
+        "term": "Zuverlässigkeit",
+        "def": "Persönliche Eignung; fehlt z. B. bei Verurteilung wegen Gewalt- oder Eigentumsdelikten in den letzten fünf Jahren."
+      },
+      {
+        "term": "Bewacherregister",
+        "def": "Bundesweites elektronisches Register über Bewachungsunternehmen und Wachpersonen."
+      },
+      {
+        "term": "Dienstanweisung",
+        "def": "Schriftliche Regelung des Wachdienstes durch den Gewerbetreibenden."
+      },
+      {
+        "term": "Dienstausweis",
+        "def": "Ausweis der Wachperson mit Lichtbild und Angaben zum Arbeitgeber; im Dienst mitzuführen."
+      },
+      {
+        "term": "Ordnungswidrigkeit",
+        "def": "Rechtswidrige, vorwerfbare Handlung, die mit Geldbuße geahndet wird."
+      },
+      {
+        "term": "Verbrechen",
+        "def": "Straftat mit einer Mindeststrafe von einem Jahr Freiheitsstrafe."
+      },
+      {
+        "term": "Vergehen",
+        "def": "Straftat mit geringerer Mindeststrafe oder Geldstrafe."
+      },
+      {
+        "term": "Opportunitätsprinzip",
+        "def": "Die Behörde entscheidet nach pflichtgemäßem Ermessen, ob sie verfolgt."
+      },
+      {
+        "term": "Hausrecht",
+        "def": "Recht des Berechtigten, zu bestimmen, wer ein Gebäude oder Grundstück betreten und dort bleiben darf."
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "A1-001",
+      "type": "single",
+      "q": "Wer hat in Deutschland das Gewaltmonopol?",
+      "options": [
+        "Jedes Bewachungsunternehmen mit Erlaubnis nach § 34a GewO",
+        "Der Staat, zum Beispiel durch Polizei und Justiz",
+        "Die Industrie- und Handelskammer",
+        "Der jeweilige Auftraggeber eines Sicherheitsdienstes"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Nur der Staat darf Gewalt anwenden, um das Recht durchzusetzen. Private dürfen nur in Ausnahmefällen handeln, z. B. in Notwehr.",
+      "ref": "Art. 20 GG"
+    },
+    {
+      "id": "A1-002",
+      "type": "single",
+      "q": "Welche Rechte darf ein Mitarbeiter eines privaten Sicherheitsdienstes gegenüber Dritten grundsätzlich ausüben?",
+      "options": [
+        "Hoheitliche Befugnisse, sobald er Dienstkleidung trägt",
+        "Die gleichen Befugnisse wie ein Polizeibeamter",
+        "Die Jedermannrechte (z. B. Notwehr, Notstand, Selbsthilfe) und vom Auftraggeber übertragene Rechte wie das Hausrecht",
+        "Alle Befugnisse der Ordnungsbehörde im bewachten Objekt"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Nach § 34a Abs. 5 GewO hat das Sicherheitspersonal nur Jedermannrechte, vertraglich übertragene Selbsthilferechte und gesetzlich übertragene Befugnisse.",
+      "ref": "§ 34a Abs. 5 GewO"
+    },
+    {
+      "id": "A1-003",
+      "type": "single",
+      "q": "Welchen Grundsatz müssen Sicherheitsmitarbeiter nach § 34a Abs. 5 GewO beachten, wenn sie Jedermannrechte ausüben?",
+      "options": [
+        "Den Grundsatz der Weisungsfreiheit",
+        "Den Grundsatz der Gewinnerzielung",
+        "Den Grundsatz der Erforderlichkeit",
+        "Das Legalitätsprinzip"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "§ 34a Abs. 5 GewO verlangt ausdrücklich, dass bei der Ausübung dieser Rechte der Grundsatz der Erforderlichkeit beachtet wird.",
+      "ref": "§ 34a Abs. 5 GewO"
+    },
+    {
+      "id": "A1-004",
+      "type": "multi",
+      "q": "Welche Aussagen zu Art. 1 des Grundgesetzes sind richtig?",
+      "options": [
+        "Die Menschenwürde gilt nur für deutsche Staatsangehörige.",
+        "Die Menschenwürde darf durch ein einfaches Gesetz eingeschränkt werden.",
+        "Alle staatliche Gewalt ist verpflichtet, die Menschenwürde zu achten und zu schützen.",
+        "Die Würde des Menschen ist unantastbar."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Art. 1 Abs. 1 GG schützt die Würde jedes Menschen. Der Staat muss sie achten und schützen. Sie ist nicht einschränkbar.",
+      "ref": "Art. 1 Abs. 1 GG"
+    },
+    {
+      "id": "A1-005",
+      "type": "multi",
+      "q": "Welche Rechtsgüter schützt Art. 2 Abs. 2 GG?",
+      "options": [
+        "Das Brief- und Postgeheimnis",
+        "Die Unverletzlichkeit der Wohnung",
+        "Die Freiheit der Person",
+        "Das Recht auf Leben und körperliche Unversehrtheit"
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Art. 2 Abs. 2 GG schützt Leben, körperliche Unversehrtheit und die Freiheit der Person. Die Wohnung schützt Art. 13 GG, das Briefgeheimnis Art. 10 GG.",
+      "ref": "Art. 2 Abs. 2 GG"
+    },
+    {
+      "id": "A1-006",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter bestreift im Auftrag des Vermieters eine Wohnanlage. Aus einer Mietwohnung kommt laute Musik. Darf er die Wohnung betreten, um die Musik auszuschalten?",
+      "options": [
+        "Nein, ohne Zustimmung des Mieters darf er die Wohnung nicht betreten.",
+        "Ja, weil er im Auftrag des Vermieters das Hausrecht für alle Wohnungen hat",
+        "Ja, wenn er vorher einmal klingelt",
+        "Ja, weil der Vermieter Eigentümer der Wohnung ist"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Das Hausrecht an der Mietwohnung hat der Mieter. Die Wohnung ist besonders geschützt (Art. 13 GG); unbefugtes Eindringen kann Hausfriedensbruch sein.",
+      "ref": "Art. 13 GG; § 123 StGB"
+    },
+    {
+      "id": "A1-007",
+      "type": "multi",
+      "q": "Welche Aussagen zu den Grundrechten sind richtig?",
+      "options": [
+        "Sie können durch einen Arbeitsvertrag aufgehoben werden.",
+        "Sie binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung als unmittelbar geltendes Recht.",
+        "Sie geben privaten Sicherheitsdiensten Eingriffsbefugnisse gegenüber Bürgern.",
+        "Sie sind vor allem Abwehrrechte der Bürger gegen den Staat."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Nach Art. 1 Abs. 3 GG binden die Grundrechte alle drei Staatsgewalten. Sie schützen den Bürger vor dem Staat, sie geben Privaten keine Befugnisse.",
+      "ref": "Art. 1 Abs. 3 GG"
+    },
+    {
+      "id": "A1-008",
+      "type": "multi",
+      "q": "Welche Aufgaben gehören typischerweise zur Polizei?",
+      "options": [
+        "Verfolgung von Straftaten",
+        "Gefahrenabwehr",
+        "Bewachung privater Firmengelände gegen Bezahlung",
+        "Erteilung der Erlaubnis nach § 34a GewO"
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explain": "Die Polizei wehrt Gefahren ab und verfolgt Straftaten. Die Erlaubnis nach § 34a GewO erteilt die zuständige Gewerbebehörde.",
+      "ref": "§ 163 StPO; Polizeigesetze der Länder"
+    },
+    {
+      "id": "A1-009",
+      "type": "single",
+      "q": "Welche Stelle erteilt die Erlaubnis für ein Bewachungsgewerbe nach § 34a GewO?",
+      "options": [
+        "Das Bundeskriminalamt",
+        "Die nach Landesrecht zuständige Behörde, meist das Gewerbe- oder Ordnungsamt",
+        "Die Polizei",
+        "Die Industrie- und Handelskammer"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Die Erlaubnis erteilt die zuständige Behörde. Welche das ist, regelt das jeweilige Bundesland. Die IHK ist für Unterrichtung und Sachkundeprüfung zuständig.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-010",
+      "type": "single",
+      "q": "Wer nimmt die Sachkundeprüfung nach § 34a GewO ab?",
+      "options": [
+        "Der Arbeitgeber",
+        "Die Polizei",
+        "Die Industrie- und Handelskammer (IHK)",
+        "Das Gewerbeamt"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Die Sachkundeprüfung wird vor der IHK abgelegt.",
+      "ref": "§ 34a Abs. 1a GewO; BewachV"
+    },
+    {
+      "id": "A1-011",
+      "type": "single",
+      "q": "Wie lange dauert die Unterrichtung für Wachpersonen nach § 34a GewO?",
+      "options": [
+        "40 Unterrichtseinheiten",
+        "80 Unterrichtseinheiten",
+        "8 Unterrichtseinheiten",
+        "120 Unterrichtseinheiten"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Für Wachpersonen umfasst die Unterrichtung 40 Unterrichtseinheiten.",
+      "ref": "§ 34a Abs. 1a GewO; BewachV"
+    },
+    {
+      "id": "A1-012",
+      "type": "multi",
+      "q": "Welche Aussagen zu Unterrichtung und Sachkundeprüfung sind richtig?",
+      "options": [
+        "Die Sachkundeprüfung wird vom eigenen Arbeitgeber abgenommen.",
+        "Die Unterrichtung endet ohne Prüfung mit einer Bescheinigung der IHK.",
+        "Mit dem Unterrichtungsnachweis darf man als Ladendetektiv arbeiten.",
+        "Die Sachkundeprüfung besteht aus einem schriftlichen und einem mündlichen Teil."
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Die Unterrichtung hat keine Prüfung. Die Sachkundeprüfung bei der IHK ist schriftlich und mündlich. Für Ladendetektive ist die Sachkundeprüfung nötig.",
+      "ref": "§ 34a Abs. 1a GewO; BewachV"
+    },
+    {
+      "id": "A1-013",
+      "type": "multi",
+      "q": "Für welche Tätigkeiten ist die Sachkundeprüfung erforderlich?",
+      "options": [
+        "Bewachung eines nicht öffentlich zugänglichen Lagergeländes",
+        "Kontrollgänge im öffentlichen Verkehrsraum",
+        "Schutz vor Ladendieben (Ladendetektiv)",
+        "Ordnertätigkeit ohne leitende Funktion bei einer Großveranstaltung"
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "explain": "Kontrollgänge im öffentlichen Raum und Ladendetektive brauchen die Sachkundeprüfung. Für den Objektschutz auf nicht öffentlichem Gelände und Ordner ohne Leitungsfunktion reicht die Unterrichtung.",
+      "ref": "§ 34a Abs. 1a Satz 2 GewO"
+    },
+    {
+      "id": "A1-014",
+      "type": "single",
+      "q": "Ein Mitarbeiter soll im Einlassbereich einer Diskothek arbeiten. Welche Qualifikation braucht er?",
+      "options": [
+        "Die bestandene Sachkundeprüfung",
+        "Die Unterrichtung reicht aus.",
+        "Keine, wenn er nur Taschen kontrolliert",
+        "Nur einen Erste-Hilfe-Kurs"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Für die Bewachung im Einlassbereich von gastgewerblichen Diskotheken schreibt § 34a Abs. 1a Satz 2 GewO die Sachkundeprüfung vor.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 3 GewO"
+    },
+    {
+      "id": "A1-015",
+      "type": "single",
+      "q": "Herr M. arbeitet ohne Leitungsfunktion als Ordner am Einlass eines großen Konzerts mit Zugangskontrolle. Welche Qualifikation braucht er mindestens?",
+      "options": [
+        "Eine Ausbildung zur Fachkraft für Schutz und Sicherheit",
+        "Den Unterrichtungsnachweis",
+        "Keine Qualifikation",
+        "Die Sachkundeprüfung"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Bei zugangsgeschützten Großveranstaltungen ist die Sachkundeprüfung nur in leitender Funktion nötig. Für andere Wachpersonen reicht die Unterrichtung.",
+      "ref": "§ 34a Abs. 1a GewO"
+    },
+    {
+      "id": "A1-016",
+      "type": "multi",
+      "q": "Bei welchen Tätigkeiten ist die Sachkundeprüfung nur für Personen in leitender Funktion vorgeschrieben?",
+      "options": [
+        "Schutz vor Ladendieben",
+        "Bewachung im Einlassbereich von Diskotheken",
+        "Bewachung von Flüchtlings- und Asylunterkünften",
+        "Bewachung von zugangsgeschützten Großveranstaltungen"
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Bei Asyl- und Flüchtlingsunterkünften und bei zugangsgeschützten Großveranstaltungen gilt die Sachkundepflicht nur in leitender Funktion. Diskothek-Einlass und Ladendetektiv brauchen immer Sachkunde.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 4 und 5 GewO"
+    },
+    {
+      "id": "A1-017",
+      "type": "single",
+      "q": "Frau K. soll regelmäßige Kontrollgänge in der Ladenpassage eines Einkaufszentrums machen. Welche Qualifikation braucht sie mindestens?",
+      "options": [
+        "Einen Waffenschein",
+        "Die bestandene Sachkundeprüfung",
+        "Keine, weil das Einkaufszentrum Privatgelände ist",
+        "Den Unterrichtungsnachweis"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Ein Einkaufszentrum ist ein Hausrechtsbereich mit tatsächlich öffentlichem Verkehr. Für Kontrollgänge dort ist die Sachkundeprüfung nötig.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 1 GewO"
+    },
+    {
+      "id": "A1-018",
+      "type": "multi",
+      "q": "Welche Voraussetzungen muss ein Antragsteller für die Erlaubnis nach § 34a GewO erfüllen?",
+      "options": [
+        "Er muss eine Haftpflichtversicherung nachweisen.",
+        "Er muss ein abgeschlossenes Jurastudium haben.",
+        "Er muss Mitglied in einem Berufsverband sein.",
+        "Er muss zuverlässig sein."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Die Erlaubnis setzt unter anderem Zuverlässigkeit, geordnete Vermögensverhältnisse, Sachkunde und eine Haftpflichtversicherung voraus.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-019",
+      "type": "single",
+      "q": "Über das Vermögen eines Antragstellers wurde ein Insolvenzverfahren eröffnet. Was bedeutet das für die Erlaubnis nach § 34a GewO?",
+      "options": [
+        "Die Erlaubnis wird in der Regel versagt, weil ungeordnete Vermögensverhältnisse vorliegen.",
+        "Die IHK übernimmt dann die Haftung.",
+        "Das ist ohne Bedeutung.",
+        "Er muss nur eine höhere Versicherung abschließen."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Ungeordnete Vermögensverhältnisse sind ein Versagungsgrund. Sie liegen in der Regel vor, wenn ein Insolvenzverfahren eröffnet wurde.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-020",
+      "type": "single",
+      "q": "Darf die zuständige Behörde die Erlaubnis nach § 34a GewO mit Auflagen verbinden?",
+      "options": [
+        "Nur die IHK darf Auflagen erteilen",
+        "Ja, soweit dies zum Schutz der Allgemeinheit oder der Auftraggeber erforderlich ist",
+        "Ja, aber nur auf Wunsch des Gewerbetreibenden",
+        "Nein, Auflagen sind nie erlaubt"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "§ 34a Abs. 1 GewO erlaubt Auflagen zum Schutz der Allgemeinheit oder der Auftraggeber.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-021",
+      "type": "multi",
+      "q": "In welchen Fällen ist eine Person in der Regel unzuverlässig im Sinne des § 34a GewO?",
+      "options": [
+        "Sie wurde vor zwei Jahren rechtskräftig wegen vorsätzlicher Körperverletzung zu einer Freiheitsstrafe verurteilt.",
+        "Sie hat einmal ein Verwarnungsgeld wegen Falschparkens bezahlt.",
+        "Sie ist Mitglied in einem verbotenen Verein.",
+        "Sie hat nicht die deutsche Staatsangehörigkeit."
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Regelunzuverlässig ist z. B., wer Mitglied in einem verbotenen Verein ist oder in den letzten fünf Jahren wegen eines Gewaltdelikts verurteilt wurde. Falschparken oder die Staatsangehörigkeit spielen keine Rolle.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-022",
+      "type": "single",
+      "q": "Wie oft muss die zuständige Behörde die Zuverlässigkeit von Gewerbetreibenden und Wachpersonen überprüfen?",
+      "options": [
+        "Nur einmal bei der ersten Anmeldung",
+        "Nur bei einem Arbeitgeberwechsel",
+        "In regelmäßigen Abständen, spätestens nach fünf Jahren",
+        "Jedes Jahr durch die IHK"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Die Zuverlässigkeit wird regelmäßig, spätestens nach fünf Jahren, erneut überprüft.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-023",
+      "type": "multi",
+      "q": "Welche Auskünfte holt die Behörde bei der Zuverlässigkeitsprüfung unter anderem ein?",
+      "options": [
+        "Eine Auskunft beim früheren Vermieter",
+        "Eine unbeschränkte Auskunft aus dem Bundeszentralregister",
+        "Eine Abfrage bei der Verfassungsschutzbehörde",
+        "Eine Auskunft beim Hausarzt"
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "explain": "Die Behörde nutzt unter anderem das Bundeszentralregister, eine Stellungnahme der Polizei und eine Abfrage beim Verfassungsschutz.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-024",
+      "type": "multi",
+      "q": "Welche Aussagen zum Bewacherregister sind richtig?",
+      "options": [
+        "Es enthält Daten über Bewachungsgewerbetreibende und Wachpersonen.",
+        "Es ist ein bundesweites elektronisches Register.",
+        "Es wird von der Polizei als Strafregister geführt.",
+        "Ein Eintrag im Register ersetzt die Sachkundeprüfung."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explain": "Das Bewacherregister nach § 11b GewO speichert bundesweit Daten zu Bewachungsunternehmen und Wachpersonen. Es ersetzt keine Qualifikation.",
+      "ref": "§ 11b GewO"
+    },
+    {
+      "id": "A1-025",
+      "type": "single",
+      "q": "Wann muss der Gewerbetreibende eine neue Wachperson über das Bewacherregister melden?",
+      "options": [
+        "Innerhalb eines Jahres nach Arbeitsbeginn",
+        "Erst nach Ende der Probezeit",
+        "Bevor er sie mit Bewachungsaufgaben beschäftigt",
+        "Gar nicht, wenn sie nur als Minijobber arbeitet"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Wachpersonen müssen vor ihrer Beschäftigung über das Bewacherregister gemeldet werden, damit die Behörde die Zuverlässigkeit prüfen kann.",
+      "ref": "§ 11b GewO; BewachV"
+    },
+    {
+      "id": "A1-026",
+      "type": "single",
+      "q": "Wer muss den Wachdienst durch eine Dienstanweisung regeln?",
+      "options": [
+        "Jede Wachperson für sich selbst",
+        "Der Gewerbetreibende (Bewachungsunternehmer)",
+        "Die Industrie- und Handelskammer",
+        "Die örtliche Polizei"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Nach der BewachV muss der Gewerbetreibende den Wachdienst durch eine Dienstanweisung regeln.",
+      "ref": "BewachV (Dienstanweisung)"
+    },
+    {
+      "id": "A1-027",
+      "type": "multi",
+      "q": "Was muss die Dienstanweisung nach der Bewachungsverordnung enthalten?",
+      "options": [
+        "Die Erlaubnis, jederzeit Personalien von Passanten festzustellen",
+        "Den Hinweis, dass die Wachperson nicht die Eigenschaft und Befugnisse eines Polizeibeamten hat",
+        "Die Gehälter aller Mitarbeiter",
+        "Die Regel, dass Waffen im Dienst nur mit Zustimmung des Gewerbetreibenden geführt werden dürfen"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Die Dienstanweisung muss klarstellen, dass die Wachperson keine Polizeibefugnisse hat, und das Führen von Waffen von der Zustimmung des Gewerbetreibenden abhängig machen.",
+      "ref": "BewachV (Dienstanweisung)"
+    },
+    {
+      "id": "A1-028",
+      "type": "single",
+      "q": "Was geschieht mit der Dienstanweisung gegenüber der Wachperson?",
+      "options": [
+        "Die Wachperson erhält eine Abschrift und bestätigt den Empfang schriftlich.",
+        "Sie wird nur der Polizei übergeben.",
+        "Sie wird nur mündlich mitgeteilt.",
+        "Sie bleibt beim Auftraggeber und wird der Wachperson nicht gezeigt."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Die Wachperson bekommt eine Abschrift der Dienstanweisung und bestätigt schriftlich, dass sie sie erhalten hat.",
+      "ref": "BewachV (Dienstanweisung)"
+    },
+    {
+      "id": "A1-029",
+      "type": "single",
+      "q": "Eine Wachperson hat im Dienst mit Zustimmung des Arbeitgebers ein Reizstoffsprühgerät dabei und musste es einsetzen. Was gilt?",
+      "options": [
+        "Der Vorfall wird nur privat notiert.",
+        "Eine Meldung ist nicht nötig, wenn niemand verletzt wurde.",
+        "Es reicht eine Meldung am Monatsende.",
+        "Der Gebrauch muss unverzüglich gemeldet werden, wie es die Dienstanweisung vorschreibt."
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Nach der Dienstanweisung muss jeder Gebrauch von Waffen im Dienst unverzüglich gemeldet werden.",
+      "ref": "BewachV (Dienstanweisung)"
+    },
+    {
+      "id": "A1-030",
+      "type": "multi",
+      "q": "Welche Angaben enthält der Dienstausweis einer Wachperson?",
+      "options": [
+        "Die private Wohnanschrift der Wachperson",
+        "Name und Anschrift des Gewerbetreibenden",
+        "Die Religionszugehörigkeit der Wachperson",
+        "Ein Lichtbild der Wachperson"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explain": "Der Dienstausweis enthält unter anderem Name und Lichtbild der Wachperson sowie Name und Anschrift des Gewerbetreibenden. Private Adresse oder Religion gehören nicht hinein.",
+      "ref": "BewachV (Ausweis)"
+    },
+    {
+      "id": "A1-031",
+      "type": "multi",
+      "q": "Welche Pflichten hat eine Wachperson in Bezug auf ihren Dienstausweis?",
+      "options": [
+        "Sie darf ihn einem Kunden als Pfand überlassen.",
+        "Sie darf ihn privat wie einen Personalausweis benutzen.",
+        "Sie muss ihn auf Verlangen der Polizei oder der zuständigen Behörde vorzeigen.",
+        "Sie muss ihn während des Dienstes mitführen."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Der Dienstausweis ist im Dienst mitzuführen und Polizei bzw. zuständiger Behörde auf Verlangen vorzuzeigen.",
+      "ref": "BewachV (Ausweis)"
+    },
+    {
+      "id": "A1-032",
+      "type": "single",
+      "q": "Darf der Dienstausweis eines Sicherheitsunternehmens einem amtlichen Ausweis ähnlich sehen?",
+      "options": [
+        "Nein, er muss sich deutlich von amtlichen Ausweisen unterscheiden.",
+        "Ja, wenn die Wachperson die Sachkundeprüfung hat",
+        "Ja, wenn das Unternehmen für eine Behörde arbeitet",
+        "Ja, damit Bürger ihm mehr vertrauen"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Ausweise dürfen nicht mit amtlichen Ausweisen verwechselt werden können. Private Wachpersonen sollen nicht wie Amtspersonen wirken.",
+      "ref": "BewachV (Ausweis)"
+    },
+    {
+      "id": "A1-033",
+      "type": "multi",
+      "q": "Welche Aussagen zur Dienstkleidung von Wachpersonen sind richtig?",
+      "options": [
+        "Abzeichen dürfen nicht mit amtlichen Abzeichen verwechselbar sein.",
+        "Wer Dienstkleidung trägt, darf Personen im öffentlichen Raum kontrollieren.",
+        "Sie muss blau sein und die Aufschrift „Polizei“ tragen.",
+        "Sie darf nicht mit Uniformen der Polizei oder der Bundeswehr verwechselt werden können."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Dienstkleidung und Abzeichen dürfen nicht wie Uniformen oder Abzeichen von Polizei oder Bundeswehr aussehen. Sie geben keine Befugnisse.",
+      "ref": "BewachV (Dienstkleidung)"
+    },
+    {
+      "id": "A1-034",
+      "type": "multi",
+      "q": "Eine Wachperson macht Kontrollgänge im öffentlichen Verkehrsraum. Was muss das sichtbar getragene Schild enthalten?",
+      "options": [
+        "Den Namen des Gewerbetreibenden",
+        "Die private Anschrift der Wachperson",
+        "Den Namen oder eine Kennnummer der Wachperson",
+        "Das Geburtsdatum der Wachperson"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Bei Kontrollgängen im öffentlichen Verkehrsraum muss ein Schild mit Namen oder Kennnummer und dem Namen des Unternehmens sichtbar getragen werden.",
+      "ref": "BewachV (Kennzeichnung); § 34a Abs. 1a Satz 2 Nr. 1 GewO"
+    },
+    {
+      "id": "A1-035",
+      "type": "single",
+      "q": "Wie hoch ist nach der Bewachungsverordnung die Mindestversicherungssumme der Haftpflichtversicherung für Personenschäden?",
+      "options": [
+        "1 Million Euro",
+        "100.000 Euro",
+        "250.000 Euro",
+        "10 Millionen Euro"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Für Personenschäden schreibt die BewachV mindestens 1 Million Euro vor. 250.000 Euro ist die Mindestsumme für Sachschäden.",
+      "ref": "BewachV (Haftpflichtversicherung)"
+    },
+    {
+      "id": "A1-036",
+      "type": "single",
+      "q": "Warum muss ein Bewachungsunternehmen eine Haftpflichtversicherung haben?",
+      "options": [
+        "Damit die Wachpersonen bei Krankheit Lohn bekommen",
+        "Damit die Polizei die Kosten von Einsätzen erstattet bekommt",
+        "Damit Schäden, die Auftraggebern oder Dritten bei der Bewachung entstehen, abgedeckt sind",
+        "Damit das Unternehmen keine Steuern zahlen muss"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Die Haftpflichtversicherung schützt Auftraggeber und Dritte vor Schäden aus der Bewachungstätigkeit. Sie ist Voraussetzung für die Erlaubnis.",
+      "ref": "§ 34a Abs. 1 GewO; BewachV"
+    },
+    {
+      "id": "A1-037",
+      "type": "multi",
+      "q": "Welche Aussagen zur Verschwiegenheitspflicht von Wachpersonen sind richtig?",
+      "options": [
+        "Die Pflicht gilt nicht gegenüber Freunden und Familie.",
+        "Die Pflicht besteht auch nach dem Ende des Arbeitsverhältnisses.",
+        "Wachpersonen müssen über Betriebs- und Geschäftsgeheimnisse des Auftraggebers schweigen.",
+        "Die Pflicht endet mit dem Ende der Schicht."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "explain": "Die Verschwiegenheit gilt gegenüber allen Unbefugten, auch Freunden und Familie, und auch nach dem Ausscheiden aus dem Unternehmen.",
+      "ref": "BewachV"
+    },
+    {
+      "id": "A1-038",
+      "type": "single",
+      "q": "Ein Bekannter fragt einen Wachmann, welche Alarmanlage ein von ihm bewachtes Juweliergeschäft hat und wann die Streife vorbeikommt. Wie verhält sich der Wachmann richtig?",
+      "options": [
+        "Er antwortet, wenn der Bekannte verspricht, es nicht weiterzusagen.",
+        "Er gibt keine Auskunft, weil er zur Verschwiegenheit verpflichtet ist.",
+        "Er antwortet, weil der Bekannte vertrauenswürdig ist.",
+        "Er nennt nur die Zeiten der Streife, nicht die Technik."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Informationen über Sicherheitstechnik und Streifenzeiten sind vertraulich. Sie dürfen Unbefugten nie mitgeteilt werden.",
+      "ref": "BewachV"
+    },
+    {
+      "id": "A1-039",
+      "type": "multi",
+      "q": "Welche Verhaltensweisen verletzen die Verschwiegenheitspflicht einer Wachperson?",
+      "options": [
+        "Fotos von Sicherheitseinrichtungen des Kunden in sozialen Medien posten",
+        "Einen Vorfall im Wachbuch dokumentieren",
+        "Freunden von Alarmcodes des Objekts erzählen",
+        "Einen Vorfall dem eigenen Vorgesetzten melden"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Interne Informationen dürfen nicht an Unbefugte gelangen. Dokumentation im Wachbuch und Meldung an Vorgesetzte gehören dagegen zu den Dienstpflichten.",
+      "ref": "BewachV; DSGVO"
+    },
+    {
+      "id": "A1-040",
+      "type": "single",
+      "q": "Was ist eine Ordnungswidrigkeit?",
+      "options": [
+        "Eine rechtswidrige und vorwerfbare Handlung, die mit einer Geldbuße geahndet werden kann",
+        "Ein Streit, der nur vor dem Zivilgericht geklärt wird",
+        "Ein Verbrechen mit geringem Schaden",
+        "Eine Tat, die mit Freiheitsstrafe bestraft wird"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "So definiert § 1 OWiG die Ordnungswidrigkeit. Die Sanktion ist die Geldbuße, nicht die Strafe.",
+      "ref": "§ 1 OWiG"
+    },
+    {
+      "id": "A1-041",
+      "type": "multi",
+      "q": "Mit welchen Hauptstrafen können Straftaten nach dem Strafgesetzbuch bestraft werden?",
+      "options": [
+        "Geldstrafe",
+        "Verwarnungsgeld",
+        "Geldbuße",
+        "Freiheitsstrafe"
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Straftaten werden mit Geldstrafe oder Freiheitsstrafe bestraft. Verwarnungsgeld und Geldbuße gibt es bei Ordnungswidrigkeiten.",
+      "ref": "§§ 38, 40 StGB; § 1 OWiG"
+    },
+    {
+      "id": "A1-042",
+      "type": "single",
+      "q": "Was ist nach § 12 StGB ein Verbrechen?",
+      "options": [
+        "Eine rechtswidrige Tat, die im Mindestmaß mit Freiheitsstrafe von einem Jahr oder mehr bedroht ist",
+        "Jede Ordnungswidrigkeit über 1.000 Euro",
+        "Eine Tat, die im Mindestmaß mit sechs Monaten Freiheitsstrafe bedroht ist",
+        "Jede Straftat, die mit Geldstrafe bestraft werden kann"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Verbrechen haben eine Mindeststrafe von einem Jahr Freiheitsstrafe. Alle anderen Straftaten sind Vergehen.",
+      "ref": "§ 12 StGB"
+    },
+    {
+      "id": "A1-043",
+      "type": "multi",
+      "q": "Welche Aussagen zur Verfolgung von Ordnungswidrigkeiten sind richtig?",
+      "options": [
+        "Zuständig ist in der Regel die Verwaltungsbehörde (Bußgeldbehörde).",
+        "Die Staatsanwaltschaft muss jede Ordnungswidrigkeit anklagen.",
+        "Private Sicherheitsdienste dürfen Bußgelder verhängen.",
+        "Die Verfolgung liegt im pflichtgemäßen Ermessen der Behörde."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Ordnungswidrigkeiten verfolgt die Verwaltungsbehörde. Es gilt das Opportunitätsprinzip (§ 47 OWiG). Sicherheitsdienste haben keine Bußgeldbefugnis.",
+      "ref": "§§ 35, 47 OWiG"
+    },
+    {
+      "id": "A1-044",
+      "type": "single",
+      "q": "Ein Unternehmer bewacht gegen Bezahlung fremde Objekte, hat aber keine Erlaubnis nach § 34a GewO. Was gilt?",
+      "options": [
+        "Er handelt ordnungswidrig; bei beharrlicher Wiederholung kann eine Straftat vorliegen.",
+        "Das ist erlaubt, solange kein Schaden entsteht.",
+        "Es gibt nur eine Abmahnung durch die IHK.",
+        "Es ist immer ein Verbrechen."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Bewachung ohne Erlaubnis ist eine Ordnungswidrigkeit nach § 144 GewO. Beharrliche Wiederholung ist nach § 148 GewO strafbar.",
+      "ref": "§§ 144, 148 GewO"
+    },
+    {
+      "id": "A1-045",
+      "type": "single",
+      "q": "In einem Bürgeramt beschimpft ein Besucher laut die Mitarbeiter. Die Stadt hat einen Sicherheitsdienst beauftragt. Wer hat das Hausrecht im Bürgeramt?",
+      "options": [
+        "Der Sicherheitsdienst aus eigenem Recht",
+        "Die Behördenleitung; der Sicherheitsdienst übt es nur in ihrem Auftrag aus.",
+        "Jeder Besucher während seines Aufenthalts",
+        "Ausschließlich die Polizei"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "In öffentlichen Gebäuden hat in der Regel die Behördenleitung das Hausrecht. Der Sicherheitsdienst handelt nur im Auftrag.",
+      "ref": "Hausrecht der Behörde"
+    },
+    {
+      "id": "A1-046",
+      "type": "multi",
+      "q": "Welche Aussagen zum Hausrecht in öffentlichen Gebäuden sind richtig?",
+      "options": [
+        "Der Sicherheitsmitarbeiter darf jeden Besucher ohne Grund abweisen.",
+        "Durch den Auftrag wird der Sicherheitsdienst selbst zur Behörde mit hoheitlichen Befugnissen.",
+        "Ein Hausverbot braucht einen sachlichen Grund, zum Beispiel eine Störung des Dienstbetriebs.",
+        "Bürger dürfen eine Behörde grundsätzlich betreten, um ihre Anliegen zu erledigen."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Öffentliche Gebäude dienen den Bürgern. Ein Hausverbot muss sachlich begründet sein. Der Sicherheitsdienst bleibt ein privates Unternehmen.",
+      "ref": "Art. 20 Abs. 3 GG; Hausrecht der Behörde"
+    },
+    {
+      "id": "A1-047",
+      "type": "multi",
+      "q": "Vor einem bewachten Bürogebäude hält sich eine Gruppe Jugendlicher auf dem öffentlichen Gehweg auf. Welche Aussagen sind richtig?",
+      "options": [
+        "Auf dem öffentlichen Gehweg hat der Sicherheitsmitarbeiter kein Hausrecht des Auftraggebers.",
+        "Einen Platzverweis können nur Polizei oder Ordnungsbehörde aussprechen.",
+        "Der Sicherheitsmitarbeiter darf ein Bußgeld verhängen.",
+        "Der Sicherheitsmitarbeiter darf die Jugendlichen mit Gewalt vom Gehweg entfernen."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explain": "Der öffentliche Gehweg gehört nicht zum Hausrechtsbereich des Auftraggebers. Der Platzverweis ist eine hoheitliche Maßnahme. Bei Gefahr ruft man die Polizei.",
+      "ref": "§ 34a Abs. 5 GewO; Polizeigesetze der Länder"
+    },
+    {
+      "id": "A1-048",
+      "type": "single",
+      "q": "Am Eingang eines Firmengebäudes weigert sich ein Besucher, seinen Ausweis zu zeigen. Was darf der Sicherheitsmitarbeiter?",
+      "options": [
+        "Er kann ihm im Rahmen des Hausrechts den Zutritt verweigern, darf ihn aber nicht zum Vorzeigen zwingen.",
+        "Er darf ein Bußgeld verlangen.",
+        "Er darf ihn festhalten, bis er den Ausweis zeigt.",
+        "Er darf ihn durchsuchen und den Ausweis selbst herausnehmen."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Eine Identitätsfeststellung mit Zwang ist eine hoheitliche Maßnahme. Der Hausrechtsinhaber kann den Zutritt aber von Bedingungen abhängig machen.",
+      "ref": "§ 34a Abs. 5 GewO"
+    },
+    {
+      "id": "A1-049",
+      "type": "multi",
+      "q": "Welche Merkmale kennzeichnen ein Gewerbe?",
+      "options": [
+        "Die Tätigkeit wird selbständig ausgeübt.",
+        "Die Tätigkeit ist auf Dauer angelegt und mit Gewinnerzielungsabsicht verbunden.",
+        "Die Tätigkeit wird als Angestellter eines anderen ausgeübt.",
+        "Die Tätigkeit wird nur einmal und unentgeltlich ausgeübt."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "explain": "Ein Gewerbe ist eine selbständige, auf Dauer angelegte und auf Gewinn gerichtete Tätigkeit.",
+      "ref": "§ 1 GewO"
+    },
+    {
+      "id": "A1-050",
+      "type": "single",
+      "q": "Ein Industrieunternehmen lässt sein eigenes Werksgelände durch eigene angestellte Mitarbeiter bewachen (Werkschutz). Braucht das Unternehmen dafür eine Erlaubnis nach § 34a GewO?",
+      "options": [
+        "Nein, weil es kein fremdes Eigentum gewerbsmäßig bewacht",
+        "Nur, wenn das Gelände nachts bewacht wird",
+        "Ja, wenn mehr als zehn Mitarbeiter eingesetzt werden",
+        "Ja, jede Bewachung ist erlaubnispflichtig"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "§ 34a GewO erfasst die gewerbsmäßige Bewachung von Leben oder Eigentum fremder Personen. Eigener Werkschutz fällt nicht darunter.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-051",
+      "type": "single",
+      "q": "Was ist nach § 34a Abs. 1 GewO Gegenstand des Bewachungsgewerbes?",
+      "options": [
+        "Die Strafverfolgung im Auftrag der Staatsanwaltschaft",
+        "Der Verkauf und Einbau von Alarmanlagen",
+        "Die gewerbsmäßige Bewachung des Lebens oder Eigentums fremder Personen",
+        "Die Bewachung des eigenen Hauses"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Erlaubnispflichtig ist, wer gewerbsmäßig Leben oder Eigentum fremder Personen bewacht.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-052",
+      "type": "single",
+      "q": "Eine GmbH beantragt eine Erlaubnis nach § 34a GewO. Wer muss bei ihr die Sachkundeprüfung nachweisen?",
+      "options": [
+        "Nur der Steuerberater der GmbH",
+        "Nur die Gesellschafter, die Geld eingezahlt haben",
+        "Die gesetzlichen Vertreter bzw. die mit der Leitung des Betriebs beauftragten Personen",
+        "Niemand, weil eine GmbH keine natürliche Person ist"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Bei juristischen Personen müssen die gesetzlichen Vertreter (soweit mit Bewachung befasst) oder die mit der Betriebsleitung beauftragten Personen sachkundig sein.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-053",
+      "type": "multi",
+      "q": "Welche Abschlüsse werden anstelle der Sachkundeprüfung anerkannt?",
+      "options": [
+        "Führerschein Klasse B",
+        "Erste-Hilfe-Kurs",
+        "Geprüfte Schutz- und Sicherheitskraft",
+        "Fachkraft für Schutz und Sicherheit"
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Die BewachV erkennt bestimmte Abschlüsse aus dem Sicherheitsbereich als Nachweis an. Führerschein oder Erste-Hilfe-Kurs gehören nicht dazu.",
+      "ref": "BewachV (anerkannte Abschlüsse)"
+    },
+    {
+      "id": "A1-054",
+      "type": "single",
+      "q": "Eine Wachperson hat die Sachkundeprüfung bestanden. Braucht sie zusätzlich den Unterrichtungsnachweis?",
+      "options": [
+        "Nein, die Sachkundeprüfung ersetzt die Unterrichtung.",
+        "Ja, aber nur für Nachtschichten",
+        "Nur wenn sie im Einzelhandel arbeitet",
+        "Ja, beide Nachweise sind immer nötig."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Wer die Sachkundeprüfung bestanden hat, erfüllt auch die Anforderungen an die Unterrichtung.",
+      "ref": "§ 34a Abs. 1a GewO"
+    },
+    {
+      "id": "A1-055",
+      "type": "multi",
+      "q": "Für welche Tätigkeiten reicht der Unterrichtungsnachweis aus?",
+      "options": [
+        "Einlasskontrolle an einer Diskothek",
+        "Tätigkeit als Ladendetektiv",
+        "Nächtliche Bewachung einer geschlossenen Baustelle",
+        "Bewachung eines nicht öffentlich zugänglichen Lagergeländes"
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Objektschutz auf nicht öffentlich zugänglichem Gelände ist nicht in § 34a Abs. 1a Satz 2 GewO genannt. Ladendetektiv und Diskothek-Einlass brauchen die Sachkundeprüfung.",
+      "ref": "§ 34a Abs. 1a GewO"
+    },
+    {
+      "id": "A1-056",
+      "type": "multi",
+      "q": "Welche Aussagen zum Rechtsstaat nach Art. 20 GG sind richtig?",
+      "options": [
+        "Die Staatsgewalt ist in Gesetzgebung, vollziehende Gewalt und Rechtsprechung geteilt.",
+        "Die Polizei darf auch ohne gesetzliche Grundlage in Rechte eingreifen.",
+        "Private Sicherheitsdienste gehören zur vollziehenden Gewalt.",
+        "Die vollziehende Gewalt und die Rechtsprechung sind an Gesetz und Recht gebunden."
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Art. 20 Abs. 2 und 3 GG regeln Gewaltenteilung und Gesetzesbindung. Private Sicherheitsdienste sind keine Staatsgewalt.",
+      "ref": "Art. 20 Abs. 2, 3 GG"
+    },
+    {
+      "id": "A1-057",
+      "type": "single",
+      "q": "Was bestimmt Art. 33 Abs. 4 GG?",
+      "options": [
+        "Private Sicherheitsdienste sind Teil der Polizei.",
+        "Hoheitliche Befugnisse dürfen nur Soldaten ausüben.",
+        "Hoheitsrechtliche Befugnisse sind als ständige Aufgabe in der Regel Angehörigen des öffentlichen Dienstes zu übertragen.",
+        "Jeder Bürger darf hoheitliche Befugnisse ausüben."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Art. 33 Abs. 4 GG (Funktionsvorbehalt) sieht vor, dass hoheitliche Aufgaben in der Regel von Beamten bzw. Angehörigen des öffentlichen Dienstes wahrgenommen werden.",
+      "ref": "Art. 33 Abs. 4 GG"
+    },
+    {
+      "id": "A1-058",
+      "type": "single",
+      "q": "Wann kann ein privater Sicherheitsmitarbeiter ausnahmsweise hoheitliche Befugnisse haben?",
+      "options": [
+        "Nach bestandener Sachkundeprüfung",
+        "Wenn der Auftraggeber zustimmt",
+        "Wenn ihm diese durch Gesetz oder auf gesetzlicher Grundlage übertragen wurden (Beleihung), zum Beispiel bei Luftsicherheitskontrollen",
+        "Wenn er Dienstkleidung trägt"
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Nur durch Gesetz oder auf gesetzlicher Grundlage können Private beliehen werden. Vertrag, Kleidung oder Prüfung reichen nicht.",
+      "ref": "§ 34a Abs. 5 GewO; Art. 33 Abs. 4 GG"
+    },
+    {
+      "id": "A1-059",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter hält einen auf frischer Tat ertappten Ladendieb bis zum Eintreffen der Polizei fest. In welches Grundrecht wird damit vor allem eingegriffen?",
+      "options": [
+        "In die Freiheit der Person (Art. 2 Abs. 2 GG)",
+        "In die Religionsfreiheit (Art. 4 GG)",
+        "In die Pressefreiheit (Art. 5 GG)",
+        "In die Unverletzlichkeit der Wohnung (Art. 13 GG)"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Festhalten beschränkt die Bewegungsfreiheit. Bei einem auf frischer Tat Betroffenen erlaubt § 127 Abs. 1 StPO jedermann die vorläufige Festnahme.",
+      "ref": "Art. 2 Abs. 2 GG; § 127 Abs. 1 StPO"
+    },
+    {
+      "id": "A1-060",
+      "type": "single",
+      "q": "Ein Türsteher weist Gäste ab, weil sie eine dunkle Hautfarbe haben. Wie ist das zu bewerten?",
+      "options": [
+        "Das ist erlaubt, wenn es auf einem Schild steht.",
+        "Das ist eine unzulässige Benachteiligung wegen der ethnischen Herkunft.",
+        "Das ist erlaubt, weil der Betreiber das Hausrecht hat.",
+        "Das ist nur verboten, wenn die Gäste Deutsche sind."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Das Allgemeine Gleichbehandlungsgesetz verbietet beim Zugang zu Diskotheken eine Benachteiligung wegen der ethnischen Herkunft. Das Hausrecht rechtfertigt keine Diskriminierung.",
+      "ref": "§§ 1, 19 AGG; Art. 3 Abs. 3 GG"
+    },
+    {
+      "id": "A1-061",
+      "type": "multi",
+      "q": "Welche der folgenden Rechte sind Jedermannrechte, die auch Sicherheitsmitarbeiter nutzen dürfen?",
+      "options": [
+        "Vorläufige Festnahme bei Betreffen auf frischer Tat",
+        "Durchsuchung von Wohnungen",
+        "Beschlagnahme von Gegenständen",
+        "Notwehr"
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Notwehr (§ 32 StGB) und vorläufige Festnahme (§ 127 Abs. 1 StPO) stehen jedem zu. Durchsuchung und Beschlagnahme sind hoheitliche Maßnahmen.",
+      "ref": "§ 32 StGB; § 127 Abs. 1 StPO"
+    },
+    {
+      "id": "A1-062",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter erfährt glaubhaft, dass jemand einen Mord plant. Was muss er tun?",
+      "options": [
+        "Er muss rechtzeitig die Polizei oder den Bedrohten informieren, sonst kann er sich strafbar machen.",
+        "Nichts, weil er kein Polizeibeamter ist",
+        "Er darf den Täter selbst einsperren.",
+        "Er muss zuerst die IHK informieren."
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "§ 138 StGB verpflichtet jeden, bestimmte geplante schwere Straftaten wie Mord rechtzeitig anzuzeigen.",
+      "ref": "§ 138 StGB"
+    },
+    {
+      "id": "A1-063",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter sieht vor dem Objekt eine Schlägerei, bei der eine Person am Boden liegt. Wie handelt er richtig?",
+      "options": [
+        "Er erteilt allen Beteiligten einen Platzverweis.",
+        "Er alarmiert sofort die Polizei und den Rettungsdienst und hilft, soweit es ihm ohne erhebliche eigene Gefahr möglich ist.",
+        "Er filmt die Schlägerei und wartet ab.",
+        "Er greift nicht ein, weil der Gehweg nicht zu seinem Objekt gehört."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Bei Unglücksfällen muss jeder zumutbare Hilfe leisten (§ 323c StGB). Polizei und Rettungsdienst müssen alarmiert werden.",
+      "ref": "§ 323c StGB"
+    },
+    {
+      "id": "A1-064",
+      "type": "multi",
+      "q": "Welche Aufgaben haben Ordnungsbehörden (z. B. Ordnungsamt, Gewerbeamt)?",
+      "options": [
+        "Gewerbebetriebe überwachen",
+        "Gerichtsurteile fällen",
+        "Gefahren für die öffentliche Sicherheit und Ordnung abwehren",
+        "Private Objekte im Auftrag von Kunden bewachen"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explain": "Ordnungsbehörden sind Teil der Verwaltung. Sie wehren Gefahren ab und überwachen zum Beispiel das Gewerbe.",
+      "ref": "Ordnungsbehördengesetze der Länder; GewO"
+    },
+    {
+      "id": "A1-065",
+      "type": "single",
+      "q": "Was umfasst der Begriff „öffentliche Sicherheit“?",
+      "options": [
+        "Die Unversehrtheit der Rechtsordnung, der Rechtsgüter des Einzelnen und des Staates und seiner Einrichtungen",
+        "Die ungeschriebenen Regeln des Anstands",
+        "Nur die Sicherheit im Straßenverkehr",
+        "Nur die Sicherheit von Behördengebäuden"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Öffentliche Sicherheit umfasst die gesamte Rechtsordnung, Individualrechtsgüter wie Leben und Eigentum sowie den Staat und seine Einrichtungen.",
+      "ref": "Polizei- und Ordnungsrecht der Länder"
+    },
+    {
+      "id": "A1-066",
+      "type": "single",
+      "q": "Was versteht man unter „öffentlicher Ordnung“?",
+      "options": [
+        "Die ungeschriebenen Regeln, deren Befolgung nach herrschender Anschauung für ein geordnetes Zusammenleben unerlässlich ist",
+        "Die Dienstanweisung des Arbeitgebers",
+        "Die Hausordnung eines Bewachungsunternehmens",
+        "Alle geschriebenen Gesetze"
+      ],
+      "correct": [
+        0
+      ],
+      "explain": "Die öffentliche Ordnung umfasst ungeschriebene Regeln. Geschriebene Gesetze gehören zur öffentlichen Sicherheit.",
+      "ref": "Polizei- und Ordnungsrecht der Länder"
+    },
+    {
+      "id": "A1-067",
+      "type": "single",
+      "q": "Wie lange dauert eine Unterrichtungseinheit bei der Unterrichtung nach § 34a GewO?",
+      "options": [
+        "90 Minuten",
+        "45 Minuten",
+        "60 Minuten",
+        "30 Minuten"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Eine Unterrichtungseinheit dauert 45 Minuten.",
+      "ref": "BewachV"
+    },
+    {
+      "id": "A1-068",
+      "type": "single",
+      "q": "Wer wird zum mündlichen Teil der Sachkundeprüfung zugelassen?",
+      "options": [
+        "Nur wer eine Empfehlung des Arbeitgebers hat",
+        "Wer den schriftlichen Teil bestanden hat",
+        "Nur wer bereits fünf Jahre im Sicherheitsgewerbe arbeitet",
+        "Jeder, der sich angemeldet hat, auch ohne schriftliche Prüfung"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Die mündliche Prüfung setzt das Bestehen des schriftlichen Teils voraus.",
+      "ref": "BewachV"
+    },
+    {
+      "id": "A1-069",
+      "type": "single",
+      "q": "Eine Wachperson bemerkt bei Dienstbeginn, dass sie ihren Dienstausweis verloren hat. Was ist richtig?",
+      "options": [
+        "Sie benutzt den Ausweis eines Kollegen.",
+        "Sie stellt sich selbst einen neuen Ausweis aus.",
+        "Sie meldet den Verlust unverzüglich ihrem Arbeitgeber.",
+        "Sie arbeitet ohne Meldung weiter, weil der Kunde sie kennt."
+      ],
+      "correct": [
+        2
+      ],
+      "explain": "Der Dienstausweis ist im Dienst mitzuführen. Der Arbeitgeber stellt ihn aus und muss vom Verlust erfahren, damit Missbrauch verhindert wird.",
+      "ref": "BewachV (Ausweis)"
+    },
+    {
+      "id": "A1-070",
+      "type": "single",
+      "q": "Ein Bewachungsunternehmen will eine Mitarbeiterin, die nur den Unterrichtungsnachweis hat, als Ladendetektivin einsetzen. Ist das zulässig?",
+      "options": [
+        "Ja, für die ersten sechs Monate",
+        "Ja, wenn sie zivil gekleidet ist",
+        "Ja, wenn der Kaufhausleiter zustimmt",
+        "Nein, für den Schutz vor Ladendieben ist die Sachkundeprüfung erforderlich."
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Ladendetektive brauchen nach § 34a Abs. 1a Satz 2 Nr. 2 GewO die Sachkundeprüfung.",
+      "ref": "§ 34a Abs. 1a Satz 2 Nr. 2 GewO"
+    },
+    {
+      "id": "A1-071",
+      "type": "multi",
+      "q": "Welche Pflichten hat ein Bewachungsunternehmer gegenüber seinem Personal und der Behörde?",
+      "options": [
+        "Er muss die Personalakten an den Auftraggeber zur Veröffentlichung weitergeben.",
+        "Er muss seinen Wachpersonen polizeiliche Befugnisse verleihen.",
+        "Er darf nur zuverlässige Personen mit dem erforderlichen Qualifikationsnachweis beschäftigen.",
+        "Er muss Wachpersonen vor ihrer Beschäftigung über das Bewacherregister melden."
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Der Gewerbetreibende darf nur zuverlässiges und qualifiziertes Personal einsetzen und muss es vorher im Bewacherregister melden.",
+      "ref": "§ 34a Abs. 1a GewO; § 11b GewO"
+    },
+    {
+      "id": "A1-072",
+      "type": "single",
+      "q": "Eine Wachperson möchte ihr privates Reizstoffsprühgerät im Dienst mitnehmen. Was gilt nach der Dienstanweisung?",
+      "options": [
+        "Sie braucht nur die Zustimmung eines Kollegen.",
+        "Sie darf es im Dienst nur mit Zustimmung des Gewerbetreibenden führen.",
+        "Sie muss es nur dem Auftraggeber zeigen.",
+        "Sie darf es ohne Weiteres mitnehmen."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Nach der BewachV muss die Dienstanweisung bestimmen, dass Waffen wie Reizstoffsprühgeräte im Dienst nur mit Zustimmung des Gewerbetreibenden geführt werden.",
+      "ref": "BewachV (Dienstanweisung)"
+    },
+    {
+      "id": "A1-073",
+      "type": "single",
+      "q": "Was besagt der Grundsatz der Gewerbefreiheit nach § 1 GewO?",
+      "options": [
+        "Gewerbetreibende müssen keine Gesetze beachten.",
+        "Der Betrieb eines Gewerbes ist jedermann gestattet, soweit nicht gesetzliche Ausnahmen wie eine Erlaubnispflicht bestehen.",
+        "Jedes Gewerbe braucht eine Erlaubnis der IHK.",
+        "Gewerbe dürfen nur Deutsche betreiben."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Grundsätzlich darf jeder ein Gewerbe betreiben. Für bestimmte Gewerbe, wie das Bewachungsgewerbe, verlangt das Gesetz eine Erlaubnis.",
+      "ref": "§ 1 GewO"
+    },
+    {
+      "id": "A1-074",
+      "type": "single",
+      "q": "Warum ist das Bewachungsgewerbe erlaubnispflichtig?",
+      "options": [
+        "Weil nur Beamte bewachen dürfen",
+        "Weil Wachpersonen in Rechte anderer eingreifen können und Allgemeinheit und Auftraggeber geschützt werden müssen",
+        "Weil der Staat damit Steuern einnehmen will",
+        "Weil Bewachung eine hoheitliche Aufgabe ist"
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Bewachung ist sicherheitsrelevant und kann Rechte Dritter berühren. Deshalb prüft die Behörde vorher Zuverlässigkeit, Sachkunde und Versicherung.",
+      "ref": "§ 34a Abs. 1 GewO"
+    },
+    {
+      "id": "A1-075",
+      "type": "multi",
+      "q": "Welche Grundrechte gelten für alle Menschen in Deutschland, nicht nur für Deutsche?",
+      "options": [
+        "Die Versammlungsfreiheit (Art. 8 GG)",
+        "Die Berufsfreiheit (Art. 12 GG)",
+        "Die Menschenwürde (Art. 1 GG)",
+        "Das Recht auf Leben und körperliche Unversehrtheit (Art. 2 Abs. 2 GG)"
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Art. 1 und Art. 2 GG sind Jedermann-Grundrechte. Art. 8 und Art. 12 GG sind nach ihrem Wortlaut Deutschengrundrechte.",
+      "ref": "Art. 1, 2, 8, 12 GG"
+    },
+    {
+      "id": "A1-076",
+      "type": "single",
+      "q": "Wer darf nach Art. 13 Abs. 2 GG die Durchsuchung einer Wohnung grundsätzlich anordnen?",
+      "options": [
+        "Die Industrie- und Handelskammer",
+        "Der Vermieter",
+        "Der Sicherheitsdienst des Vermieters",
+        "Ein Richter (bei Gefahr im Verzug auch die gesetzlich vorgesehenen Stellen)"
+      ],
+      "correct": [
+        3
+      ],
+      "explain": "Durchsuchungen dürfen nur durch den Richter, bei Gefahr im Verzug auch durch die in den Gesetzen vorgesehenen anderen Organe angeordnet werden.",
+      "ref": "Art. 13 Abs. 2 GG"
+    },
+    {
+      "id": "A1-077",
+      "type": "single",
+      "q": "Ein Sicherheitsmitarbeiter hat einen Dieb nach § 127 Abs. 1 StPO vorläufig festgenommen. Was muss er als Nächstes tun?",
+      "options": [
+        "Er darf sie bis zum Ende seiner Schicht festhalten.",
+        "Er muss die Person unverzüglich der Polizei übergeben.",
+        "Er darf sie festhalten, bis sie die Tat gesteht.",
+        "Er darf sie bis zu 48 Stunden im Wachraum festhalten."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Über Freiheitsentziehungen entscheidet nur ein Richter (Art. 104 GG). Der Festgenommene ist deshalb sofort der Polizei zu übergeben.",
+      "ref": "§ 127 Abs. 1 StPO; Art. 104 GG"
+    },
+    {
+      "id": "A1-078",
+      "type": "multi",
+      "q": "Welche Sachgebiete gehören zur Sachkundeprüfung nach § 34a GewO?",
+      "options": [
+        "Kfz-Technik",
+        "Steuerrecht",
+        "Grundzüge der Sicherheitstechnik",
+        "Datenschutzrecht"
+      ],
+      "correct": [
+        2,
+        3
+      ],
+      "explain": "Die Sachkundeprüfung umfasst unter anderem Recht der öffentlichen Sicherheit und Ordnung, Datenschutzrecht, BGB, Strafrecht, UVV, Umgang mit Menschen und Sicherheitstechnik.",
+      "ref": "§ 34a Abs. 1a GewO; BewachV"
+    },
+    {
+      "id": "A1-079",
+      "type": "single",
+      "q": "Die Behörde stellt fest, dass ein Bewerber unzuverlässig ist. Was folgt daraus für den Bewachungsunternehmer?",
+      "options": [
+        "Er darf sie nur nachts beschäftigen.",
+        "Er darf diese Person nicht mit Bewachungsaufgaben beschäftigen.",
+        "Er darf sie beschäftigen, wenn der Auftraggeber zustimmt.",
+        "Er darf sie beschäftigen, wenn sie die Sachkundeprüfung hat."
+      ],
+      "correct": [
+        1
+      ],
+      "explain": "Nach § 34a Abs. 1a GewO dürfen nur zuverlässige Personen mit Bewachungsaufgaben beschäftigt werden.",
+      "ref": "§ 34a Abs. 1a GewO"
+    },
+    {
+      "id": "A1-080",
+      "type": "multi",
+      "q": "Welche der folgenden Verstöße sind Ordnungswidrigkeiten und keine Straftaten?",
+      "options": [
+        "Erstmaliges Betreiben eines Bewachungsgewerbes ohne Erlaubnis",
+        "Diebstahl",
+        "Körperverletzung",
+        "Falschparken"
+      ],
+      "correct": [
+        0,
+        3
+      ],
+      "explain": "Falschparken und Bewachung ohne Erlaubnis werden mit Geldbuße geahndet. Diebstahl (§ 242 StGB) und Körperverletzung (§ 223 StGB) sind Straftaten.",
+      "ref": "§ 144 GewO; §§ 223, 242 StGB"
+    }
+  ]
+}
