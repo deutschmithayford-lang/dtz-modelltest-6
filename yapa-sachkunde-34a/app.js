@@ -20,6 +20,9 @@
     6: "Umgang mit Menschen & Deeskalation",
     7: "Sicherheitstechnik"
   };
+  // Links zu den fertigen Erklärvideos hier eintragen (YouTube-, Vimeo- oder MP4-Link).
+  // Leer = In der App wird das Videoskript angezeigt.
+  var VIDEO_URLS = { 1: "", 2: "", 3: "", 4: "", 5: "", 6: "", 7: "" };
   var KEYS = ["A", "B", "C", "D"];
   var STORE_KEY = "yapa34a:v1";
 
@@ -92,7 +95,7 @@
   function setNav(key) {
     document.querySelectorAll(".mainnav a").forEach(function (a) { a.classList.toggle("active", a.getAttribute("data-nav") === key); });
   }
-  function view(html, nav) { stopTimer(); app.innerHTML = html; setNav(nav); window.scrollTo(0, 0); }
+  function view(html, nav) { stopTimer(); if (window.speechSynthesis) speechSynthesis.cancel(); app.innerHTML = html; setNav(nav); window.scrollTo(0, 0); }
   function on(sel, ev, fn) { app.querySelectorAll(sel).forEach(function (el) { el.addEventListener(ev, fn); }); }
 
   // Antwortoptionen in Anzeige-Reihenfolge; "order[i]" = Original-Index der i-ten angezeigten Option
@@ -119,6 +122,14 @@
     if (i >= 0) { selected.splice(i, 1); return selected; }
     if (selected.length >= 2) selected.shift();
     selected.push(orig); return selected;
+  }
+
+  function embed(url) {
+    var m = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{6,})/);
+    if (m) return '<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '" title="Erklärvideo" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>';
+    m = url.match(/vimeo\.com\/(\d+)/);
+    if (m) return '<div class="video"><iframe src="https://player.vimeo.com/video/' + m[1] + '" title="Erklärvideo" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>';
+    return '<div class="video"><video src="' + esc(url) + '" controls preload="metadata"></video></div>';
   }
 
   // ---------- Timer ----------
@@ -168,7 +179,7 @@
       var p = areaProgress(a);
       return '<div class="card area-card"><div class="head"><div class="num">' + a.area + '</div><div><h3>' + esc(SHORT[a.area] || a.title) + '</h3><div class="small muted">' + esc(a.title) + "</div></div></div>" +
         '<div class="small muted">' + a.questions.length + " Fragen · " + p + ' % sicher beantwortet</div><div class="bar ' + (p >= 80 ? "ok" : "") + '"><span style="width:' + p + '%"></span></div>' +
-        '<div class="actions"><a class="btn sm" href="#/lernen/' + a.area + '">Lernen</a><a class="btn sm orange" href="#/ueben/' + a.area + '">Üben</a><a class="btn sm ghost" href="#/karten/' + a.area + '">Lernkarten</a></div></div>';
+        '<div class="actions"><a class="btn sm" href="#/lernen/' + a.area + '">Lernen</a><a class="btn sm orange" href="#/ueben/' + a.area + '">Üben</a><a class="btn sm ghost" href="#/karten/' + a.area + '">Lernkarten</a>' + (a.video ? '<a class="btn sm ghost" href="#/video/' + a.area + '">▶ Video</a>' : "") + "</div></div>";
     }).join("") + "</div>";
   }
 
@@ -188,8 +199,9 @@
       '<div class="learn-layout"><aside class="card toc no-print"><strong>Inhalt</strong>' +
       (L.sections || []).map(function (s, i) { return '<a href="#/lernen/' + n + '" data-jump="s' + i + '">' + esc(s.heading) + "</a>"; }).join("") +
       '<a href="#/lernen/' + n + '" data-jump="terms">Fachbegriffe</a>' +
-      '<div style="margin-top:10px;display:grid;gap:6px"><a class="btn sm orange" href="#/ueben/' + n + '">Jetzt üben</a><a class="btn sm ghost" href="#/karten/' + n + '">Lernkarten</a></div></aside><div>';
+      '<div style="margin-top:10px;display:grid;gap:6px"><a class="btn sm orange" href="#/ueben/' + n + '">Jetzt üben</a><a class="btn sm ghost" href="#/karten/' + n + '">Lernkarten</a>' + (a.video ? '<a class="btn sm ghost" href="#/video/' + n + '">Videoerklärung</a>' : "") + "</div></aside><div>";
     if (L.intro) html += '<div class="card section"><p>' + esc(L.intro) + "</p></div>";
+    if (a.video) html += '<div class="card section videobox no-print"><div class="row"><div style="flex:1;min-width:220px"><h3>▶ Videoerklärung</h3><div class="small muted">' + esc(a.video.title) + " · ca. " + a.video.duration_min + " Min. · " + a.video.scenes.length + ' Szenen</div></div><a class="btn sm orange" href="#/video/' + n + '">' + (VIDEO_URLS[n] ? "Video ansehen" : "Videoskript öffnen") + "</a></div></div>";
     (L.sections || []).forEach(function (s, i) {
       html += '<div class="card section" id="s' + i + '"><h3>' + esc(s.heading) + "</h3>" + paras(s.text) +
         (s.bullets && s.bullets.length ? "<ul>" + s.bullets.map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul>" : "") +
@@ -200,6 +212,34 @@
     html += '<div class="row no-print"><a class="btn orange" href="#/ueben/' + n + '">Übungsfragen zu diesem Sachgebiet</a><button class="btn ghost" onclick="window.print()">Drucken</button></div></div></div>';
     view(html, "lernen");
     on("[data-jump]", "click", function (e) { e.preventDefault(); var el = document.getElementById(this.getAttribute("data-jump")); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  }
+
+  function pageVideo(n) {
+    var a = areaOf(n); if (!a || !a.video) return notFound();
+    var v = a.video, url = VIDEO_URLS[n];
+    var full = v.scenes.map(function (sc) { return sc.narration; }).join("\n\n");
+    var html = '<a href="#/lernen/' + n + '" class="small no-print">← Zur Trainingsseite</a><h1>Videoerklärung: ' + esc(SHORT[n]) + "</h1>" +
+      '<p class="muted">' + esc(v.title) + " · ca. " + v.duration_min + " Minuten · " + v.scenes.length + " Szenen</p>" +
+      (url ? embed(url) : '<div class="notice small no-print" style="margin-bottom:14px">Das Video zu diesem Sachgebiet ist in Vorbereitung. Hier findest du schon das komplette Skript: Szenen, Einblendungen und Sprechertext. Du kannst es auch zum Lernen lesen.</div>') +
+      '<div class="row no-print" style="margin:12px 0"><button class="btn" id="copy">Sprechertext kopieren (ElevenLabs)</button><button class="btn ghost" id="speak">▶ Vorlesen</button><button class="btn ghost" onclick="window.print()">Skript drucken</button><span class="small muted" id="copymsg"></span></div>' +
+      '<div class="card">' + v.scenes.map(function (sc) {
+        return '<div class="review-item"><div class="meta"><span class="pill or">Szene ' + sc.nr + "</span> <strong>" + esc(sc.title) + "</strong></div>" +
+          '<div class="small muted" style="margin:4px 0 8px"><strong>Bild / Einblendung:</strong> ' + esc(sc.visual) + "</div>" + paras(sc.narration) + "</div>";
+      }).join("") + "</div>" +
+      '<div class="row no-print" style="margin-top:14px"><a class="btn orange" href="#/ueben/' + n + '">Jetzt üben</a><a class="btn ghost" href="#/lernen/' + n + '">Trainingsseite</a></div>';
+    view(html, "lernen");
+    on("#copy", "click", function () {
+      var msg = document.getElementById("copymsg");
+      (navigator.clipboard ? navigator.clipboard.writeText(full) : Promise.reject()).then(function () { msg.textContent = "Kopiert!"; }, function () { msg.textContent = "Kopieren nicht möglich – bitte Text markieren."; });
+    });
+    on("#speak", "click", function () {
+      if (!window.speechSynthesis) return;
+      if (speechSynthesis.speaking) { speechSynthesis.cancel(); this.textContent = "▶ Vorlesen"; return; }
+      var u = new SpeechSynthesisUtterance(full); u.lang = "de-DE"; u.rate = 0.95;
+      var de = speechSynthesis.getVoices().filter(function (x) { return /^de/i.test(x.lang); })[0]; if (de) u.voice = de;
+      var btn = this; u.onend = function () { btn.textContent = "▶ Vorlesen"; };
+      speechSynthesis.speak(u); this.textContent = "■ Stopp";
+    });
   }
 
   function pageCards(n) {
@@ -465,6 +505,7 @@
       case "": return pageHome();
       case "lernen": return arg ? pageLearn(+arg) : pageLearnIndex();
       case "karten": return pageCards(+arg);
+      case "video": return pageVideo(+arg);
       case "ueben": return pagePractice(arg || "alle");
       case "fehler": return pageWrong();
       case "tests": return pageTests();
