@@ -1,0 +1,3642 @@
+{
+ "terms": [
+  {
+   "id": "G001",
+   "area": 1,
+   "term": "Auflage",
+   "genus": "die",
+   "leicht": "Eine zusätzliche Bedingung zu einer Erlaubnis. Die Behörde legt sie zum Schutz der Allgemeinheit oder der Auftraggeber fest.",
+   "keys": [
+    "auflage"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G002",
+   "area": 1,
+   "term": "Auftraggeber",
+   "genus": "der",
+   "leicht": "Der Kunde, der die Bewachungsfirma beauftragt und bezahlt. Er kann zum Beispiel sein Hausrecht übertragen.",
+   "keys": [
+    "auftraggeber"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G003",
+   "area": 1,
+   "term": "Befugnis",
+   "genus": "die",
+   "leicht": "Ein Recht, etwas Bestimmtes zu tun. Die Befugnis kommt aus einem Gesetz oder aus einem Auftrag.",
+   "keys": [
+    "befugnis"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G004",
+   "area": 1,
+   "term": "befugt",
+   "genus": "",
+   "leicht": "Du hast das Recht, etwas zu tun. Unbefugt heißt: Du hast dieses Recht nicht.",
+   "keys": [
+    "befugt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G005",
+   "area": 1,
+   "term": "Beleihung",
+   "genus": "die",
+   "leicht": "Der Staat gibt einer privaten Person hoheitliche Befugnisse. Das geht nur durch Gesetz oder auf gesetzlicher Grundlage, zum Beispiel bei Luftsicherheitskontrollen.",
+   "keys": [
+    "beleihung",
+    "beliehen"
+   ],
+   "ref": "Art. 33 Abs. 4 GG"
+  },
+  {
+   "id": "G006",
+   "area": 1,
+   "term": "Betriebs- und Geschäftsgeheimnis",
+   "genus": "das",
+   "leicht": "Geheime Informationen einer Firma, zum Beispiel Alarmcodes oder Streifenzeiten. Unbefugte dürfen sie nicht erfahren.",
+   "keys": [
+    "geschäftsgeheimnis",
+    "betriebsgeheimnis"
+   ],
+   "ref": "§ 17 Abs. 3 BewachV"
+  },
+  {
+   "id": "G007",
+   "area": 1,
+   "term": "Bewacherregister",
+   "genus": "das",
+   "leicht": "Ein bundesweites elektronisches Register für Bewachungsfirmen und Wachpersonen. Die Firma muss Wachpersonen dort vor dem Einsatz melden.",
+   "keys": [
+    "bewacherregister"
+   ],
+   "ref": "§ 11b GewO; § 16 BewachV"
+  },
+  {
+   "id": "G008",
+   "area": 1,
+   "term": "Bewachungsgewerbe",
+   "genus": "das",
+   "leicht": "Eine Firma bewacht gegen Geld das Leben oder Eigentum von anderen Personen. Dafür braucht sie eine Erlaubnis.",
+   "keys": [
+    "bewachungsgewerbe"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G009",
+   "area": 1,
+   "term": "BewachV",
+   "genus": "",
+   "leicht": "Bewachungsverordnung. Sie enthält genaue Regeln für Bewachungsfirmen und Wachpersonen, zum Beispiel zu Dienstausweis und Dienstanweisung.",
+   "keys": [
+    "bewachv",
+    "bewachungsverordnung"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G010",
+   "area": 1,
+   "term": "Bundeszentralregister",
+   "genus": "das",
+   "leicht": "Ein staatliches Register mit Strafurteilen. Die Behörde fragt dort nach, wenn sie die Zuverlässigkeit prüft.",
+   "keys": [
+    "bundeszentralregister"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G011",
+   "area": 1,
+   "term": "Dienstanweisung",
+   "genus": "die",
+   "leicht": "Schriftliche Regeln des Arbeitgebers für deinen Wachdienst. Du bekommst eine Kopie und bestätigst den Empfang mit deiner Unterschrift.",
+   "keys": [
+    "dienstanweisung"
+   ],
+   "ref": "§ 17 BewachV; § 4 DGUV Vorschrift 23"
+  },
+  {
+   "id": "G012",
+   "area": 1,
+   "term": "Dienstausweis",
+   "genus": "der",
+   "leicht": "Ein Ausweis von deinem Arbeitgeber mit deinem Foto. Du musst ihn im Dienst immer dabeihaben.",
+   "keys": [
+    "dienstausweis"
+   ],
+   "ref": "§ 18 BewachV"
+  },
+  {
+   "id": "G013",
+   "area": 1,
+   "term": "Dienstkleidung",
+   "genus": "die",
+   "leicht": "Die Kleidung, die du im Dienst trägst. Sie darf nicht wie eine Uniform von Polizei oder Bundeswehr aussehen.",
+   "keys": [
+    "dienstkleidung"
+   ],
+   "ref": "§ 19 BewachV"
+  },
+  {
+   "id": "G014",
+   "area": 1,
+   "term": "Durchsuchung",
+   "genus": "die",
+   "leicht": "Man sucht in einer Wohnung oder bei einer Person nach Sachen. Das ist eine hoheitliche Maßnahme und nur mit Gesetz erlaubt.",
+   "keys": [
+    "durchsuch"
+   ],
+   "ref": "Art. 13 Abs. 2 GG"
+  },
+  {
+   "id": "G015",
+   "area": 1,
+   "term": "Erforderlichkeit",
+   "genus": "die",
+   "leicht": "Du darfst nur das tun, was wirklich nötig ist. Von mehreren gleich wirksamen Mitteln wählst du das mildeste.",
+   "keys": [
+    "erforderlich",
+    "mildeste"
+   ],
+   "ref": "§ 34a Abs. 5 GewO; § 32 StGB"
+  },
+  {
+   "id": "G016",
+   "area": 1,
+   "term": "Erlaubnis nach § 34a GewO",
+   "genus": "die",
+   "leicht": "Die zuständige Behörde muss das Bewachungsgewerbe erlauben. Ohne diese Erlaubnis darf die Firma nicht bewachen.",
+   "keys": [
+    "erlaubnis nach § 34a",
+    "erlaubnispflicht"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G017",
+   "area": 1,
+   "term": "Freiheit der Person",
+   "genus": "die",
+   "leicht": "Niemand darf dich ohne rechtlichen Grund festhalten oder einsperren. Das schützt das Grundgesetz.",
+   "keys": [
+    "freiheit der person",
+    "bewegungsfreiheit"
+   ],
+   "ref": "Art. 2 Abs. 2 GG"
+  },
+  {
+   "id": "G018",
+   "area": 1,
+   "term": "Freiheitsentziehung",
+   "genus": "die",
+   "leicht": "Ein Mensch wird festgehalten oder eingesperrt. Über eine längere Freiheitsentziehung entscheidet nur ein Richter.",
+   "keys": [
+    "freiheitsentzieh"
+   ],
+   "ref": "Art. 104 GG"
+  },
+  {
+   "id": "G019",
+   "area": 1,
+   "term": "Gefahrenabwehr",
+   "genus": "die",
+   "leicht": "Man verhindert, dass ein Schaden entsteht. Das ist eine Aufgabe von Polizei und Ordnungsbehörden.",
+   "keys": [
+    "gefahrenabwehr",
+    "gefahren ab"
+   ],
+   "ref": "Polizeigesetze der Länder"
+  },
+  {
+   "id": "G020",
+   "area": 1,
+   "term": "Geldbuße",
+   "genus": "die",
+   "leicht": "Geld, das man bei einer Ordnungswidrigkeit an die Behörde zahlen muss. Man sagt auch Bußgeld.",
+   "keys": [
+    "geldbuße",
+    "bußgeld"
+   ],
+   "ref": "§ 1 OWiG"
+  },
+  {
+   "id": "G021",
+   "area": 1,
+   "term": "geordneten Vermögensverhältnisse",
+   "genus": "die (Pl.)",
+   "leicht": "Deine Finanzen sind in Ordnung. Bei einem Insolvenzverfahren fehlt das in der Regel.",
+   "keys": [
+    "vermögensverhältnisse",
+    "insolvenz"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G022",
+   "area": 1,
+   "term": "Gewaltenteilung",
+   "genus": "die",
+   "leicht": "Die Staatsmacht hat drei Teile: Gesetzgebung, Verwaltung und Gerichte. So kontrollieren sie sich gegenseitig.",
+   "keys": [
+    "gewaltenteilung",
+    "vollziehende gewalt",
+    "staatsgewalt"
+   ],
+   "ref": "Art. 20 Abs. 2 GG"
+  },
+  {
+   "id": "G023",
+   "area": 1,
+   "term": "Gewaltmonopol",
+   "genus": "das",
+   "leicht": "Nur der Staat darf Gewalt anwenden, um das Recht durchzusetzen. Das machen zum Beispiel Polizei und Justiz.",
+   "keys": [
+    "gewaltmonopol"
+   ],
+   "ref": "Art. 20 GG"
+  },
+  {
+   "id": "G024",
+   "area": 1,
+   "term": "Gewerbe",
+   "genus": "das",
+   "leicht": "Eine selbständige Arbeit, die man auf Dauer macht. Man will damit Geld verdienen.",
+   "keys": [
+    "gewerbe"
+   ],
+   "ref": "§ 1 GewO"
+  },
+  {
+   "id": "G025",
+   "area": 1,
+   "term": "Gewerbetreibende",
+   "genus": "der",
+   "leicht": "Diese Person betreibt ein Gewerbe, zum Beispiel ein Bewachungsunternehmen. Sie ist der Chef und trägt die Verantwortung.",
+   "keys": [
+    "gewerbetreibend"
+   ],
+   "ref": "§ 34a GewO"
+  },
+  {
+   "id": "G026",
+   "area": 1,
+   "term": "gewerbsmäßig",
+   "genus": "",
+   "leicht": "Du machst etwas regelmäßig, um damit Geld zu verdienen. Das Gegenteil ist privat oder nur einmal.",
+   "keys": [
+    "gewerbsmäßig"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G027",
+   "area": 1,
+   "term": "GewO",
+   "genus": "",
+   "leicht": "Gewerbeordnung. Dieses Gesetz regelt das Gewerbe, das Bewachungsgewerbe steht in § 34a.",
+   "keys": [
+    "34a gewo",
+    "1 gewo",
+    "11b gewo"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G028",
+   "area": 1,
+   "term": "Großveranstaltung",
+   "genus": "die",
+   "leicht": "Eine große Veranstaltung mit vielen Menschen, zum Beispiel ein Konzert. Bei Zugangskontrolle braucht nur das leitende Personal die Sachkundeprüfung.",
+   "keys": [
+    "großveranstaltung"
+   ],
+   "ref": "§ 34a Abs. 1a Satz 2 Nr. 5 GewO"
+  },
+  {
+   "id": "G029",
+   "area": 1,
+   "term": "Grundgesetz",
+   "genus": "das",
+   "leicht": "Die Verfassung von Deutschland. Dort stehen die Grundrechte und die wichtigsten Regeln für den Staat.",
+   "keys": [
+    "grundgesetz"
+   ],
+   "ref": "GG"
+  },
+  {
+   "id": "G030",
+   "area": 1,
+   "term": "Grundrechte",
+   "genus": "die (Pl.)",
+   "leicht": "Wichtige Rechte im Grundgesetz, zum Beispiel Menschenwürde und Freiheit. Sie schützen dich vor allem vor dem Staat.",
+   "keys": [
+    "grundrecht"
+   ],
+   "ref": "Art. 1–19 GG"
+  },
+  {
+   "id": "G031",
+   "area": 1,
+   "term": "Haftpflichtversicherung",
+   "genus": "die",
+   "leicht": "Eine Versicherung zahlt Schäden, die du anderen machst. Bewachungsfirmen brauchen sie, zum Beispiel mindestens 1 Million Euro für Personenschäden.",
+   "keys": [
+    "haftpflichtversicherung"
+   ],
+   "ref": "§ 34a Abs. 1 GewO; § 14 BewachV"
+  },
+  {
+   "id": "G032",
+   "area": 1,
+   "term": "Hausrecht",
+   "genus": "das",
+   "leicht": "Der Inhaber bestimmt, wer ein Gebäude oder Grundstück betreten und dort bleiben darf. Er kann die Ausübung einem Sicherheitsdienst übertragen.",
+   "keys": [
+    "hausrecht",
+    "hausordnung"
+   ],
+   "ref": "§§ 858 ff., 903, 1004 BGB"
+  },
+  {
+   "id": "G033",
+   "area": 1,
+   "term": "Hausverbot",
+   "genus": "das",
+   "leicht": "Der Inhaber des Hausrechts verbietet einer Person, das Gebäude zu betreten. Bei Behörden braucht er dafür einen sachlichen Grund.",
+   "keys": [
+    "hausverbot"
+   ],
+   "ref": "§ 1004 BGB"
+  },
+  {
+   "id": "G034",
+   "area": 1,
+   "term": "hoheitlichen Befugnisse",
+   "genus": "die (Pl.)",
+   "leicht": "Besondere Eingriffsrechte des Staates, zum Beispiel Platzverweis oder Durchsuchung. Private Sicherheitsleute haben diese Rechte normalerweise nicht.",
+   "keys": [
+    "hoheitlich"
+   ],
+   "ref": "Art. 33 Abs. 4 GG"
+  },
+  {
+   "id": "G035",
+   "area": 1,
+   "term": "Identitätsfeststellung",
+   "genus": "die",
+   "leicht": "Man stellt fest, wer eine Person ist, zum Beispiel mit dem Ausweis. Mit Zwang darf das nur die Polizei.",
+   "keys": [
+    "identität"
+   ],
+   "ref": "§ 163b StPO"
+  },
+  {
+   "id": "G036",
+   "area": 1,
+   "term": "IHK",
+   "genus": "",
+   "leicht": "Industrie- und Handelskammer. Sie macht die Unterrichtung und die Sachkundeprüfung.",
+   "keys": [
+    "ihk",
+    "handelskammer"
+   ],
+   "ref": "§ 34a Abs. 1a GewO"
+  },
+  {
+   "id": "G037",
+   "area": 1,
+   "term": "Jedermannrechte",
+   "genus": "die (Pl.)",
+   "leicht": "Diese Rechte hat jeder Mensch, auch das Sicherheitspersonal. Beispiele sind Notwehr, Notstand, Selbsthilfe und vorläufige Festnahme.",
+   "keys": [
+    "jedermann"
+   ],
+   "ref": "§ 34a Abs. 5 GewO"
+  },
+  {
+   "id": "G038",
+   "area": 1,
+   "term": "Kontrollgang",
+   "genus": "der",
+   "leicht": "Du gehst einen Weg ab und prüfst, ob alles in Ordnung ist. Andere Wörter dafür sind Rundgang oder Streife.",
+   "keys": [
+    "kontrollgang",
+    "kontrollgänge",
+    "rundgang",
+    "streife"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G039",
+   "area": 1,
+   "term": "Ladendetektiv",
+   "genus": "der",
+   "leicht": "Eine Person, die Geschäfte vor Ladendieben schützt. Dafür braucht man die Sachkundeprüfung.",
+   "keys": [
+    "ladendetektiv"
+   ],
+   "ref": "§ 34a Abs. 1a Satz 2 Nr. 2 GewO"
+  },
+  {
+   "id": "G040",
+   "area": 1,
+   "term": "Legalitätsprinzip",
+   "genus": "das",
+   "leicht": "Polizei und Staatsanwaltschaft müssen Straftaten verfolgen, wenn es genug Hinweise gibt. Sie dürfen nicht frei entscheiden.",
+   "keys": [
+    "legalitätsprinzip"
+   ],
+   "ref": "§ 152 Abs. 2 StPO"
+  },
+  {
+   "id": "G041",
+   "area": 1,
+   "term": "leitende Funktion",
+   "genus": "die",
+   "leicht": "Du führst andere Wachpersonen und hast Verantwortung. In manchen Bereichen brauchst du dann die Sachkundeprüfung.",
+   "keys": [
+    "leitender funktion",
+    "leitende funktion",
+    "leitungsfunktion"
+   ],
+   "ref": "§ 34a Abs. 1a Satz 2 GewO"
+  },
+  {
+   "id": "G042",
+   "area": 1,
+   "term": "Menschenwürde",
+   "genus": "die",
+   "leicht": "Jeder Mensch hat einen Wert und muss mit Respekt behandelt werden. Niemand darf die Würde verletzen.",
+   "keys": [
+    "menschenwürde",
+    "würde des menschen",
+    "würde jedes"
+   ],
+   "ref": "Art. 1 Abs. 1 GG"
+  },
+  {
+   "id": "G043",
+   "area": 1,
+   "term": "Nichtanzeige geplanter Straftaten",
+   "genus": "die",
+   "leicht": "Du erfährst glaubhaft, dass jemand eine schwere Straftat plant, zum Beispiel einen Mord. Dann musst du rechtzeitig Polizei oder Bedrohte informieren.",
+   "keys": [
+    "138 stgb",
+    "mord plant"
+   ],
+   "ref": "§ 138 StGB"
+  },
+  {
+   "id": "G044",
+   "area": 1,
+   "term": "Objekt",
+   "genus": "das",
+   "leicht": "Das Gebäude oder Gelände, das du bewachst. Den Schutz nennt man Objektschutz.",
+   "keys": [
+    "objektschutz",
+    "im objekt",
+    "bewachten objekt",
+    "das objekt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G045",
+   "area": 1,
+   "term": "öffentliche Ordnung",
+   "genus": "die",
+   "leicht": "Ungeschriebene Regeln für ein gutes Zusammenleben. Die meisten Menschen halten diese Regeln für notwendig.",
+   "keys": [
+    "öffentliche ordnung",
+    "öffentlicher ordnung"
+   ],
+   "ref": "Polizei- und Ordnungsrecht der Länder"
+  },
+  {
+   "id": "G046",
+   "area": 1,
+   "term": "öffentliche Sicherheit",
+   "genus": "die",
+   "leicht": "Der Schutz aller Gesetze, der Rechte jedes Menschen und des Staates. Beispiele sind Leben, Gesundheit und Eigentum.",
+   "keys": [
+    "öffentliche sicherheit",
+    "öffentlichen sicherheit"
+   ],
+   "ref": "Polizei- und Ordnungsrecht der Länder"
+  },
+  {
+   "id": "G047",
+   "area": 1,
+   "term": "öffentliche Verkehrsraum",
+   "genus": "der",
+   "leicht": "Straßen und Plätze, die alle Menschen benutzen dürfen. Für Kontrollgänge dort und in Einkaufszentren brauchst du die Sachkundeprüfung.",
+   "keys": [
+    "verkehrsraum"
+   ],
+   "ref": "§ 34a Abs. 1a Satz 2 Nr. 1 GewO"
+  },
+  {
+   "id": "G048",
+   "area": 1,
+   "term": "Opportunitätsprinzip",
+   "genus": "das",
+   "leicht": "Die Behörde darf selbst entscheiden, ob sie einen Verstoß verfolgt. Das gilt bei Ordnungswidrigkeiten.",
+   "keys": [
+    "opportunitätsprinzip",
+    "pflichtgemäß"
+   ],
+   "ref": "§ 47 OWiG"
+  },
+  {
+   "id": "G049",
+   "area": 1,
+   "term": "Ordnungsbehörde",
+   "genus": "die",
+   "leicht": "Ein Amt der Verwaltung, zum Beispiel das Ordnungsamt. Es wehrt Gefahren für die öffentliche Sicherheit und Ordnung ab.",
+   "keys": [
+    "ordnungsbehörde",
+    "ordnungsamt"
+   ],
+   "ref": "Ordnungsbehördengesetze der Länder"
+  },
+  {
+   "id": "G050",
+   "area": 1,
+   "term": "Ordnungswidrigkeit",
+   "genus": "die",
+   "leicht": "Ein Verstoß gegen eine Regel, der keine Straftat ist. Die Folge ist eine Geldbuße, zum Beispiel beim Falschparken.",
+   "keys": [
+    "ordnungswidrig"
+   ],
+   "ref": "§ 1 OWiG"
+  },
+  {
+   "id": "G051",
+   "area": 1,
+   "term": "Platzverweis",
+   "genus": "der",
+   "leicht": "Die Polizei oder das Ordnungsamt schickt eine Person von einem Ort weg. Private Sicherheitsleute können nur mit dem Hausrecht zum Gehen auffordern.",
+   "keys": [
+    "platzverweis"
+   ],
+   "ref": "Polizeigesetze der Länder"
+  },
+  {
+   "id": "G052",
+   "area": 1,
+   "term": "Polizeibeamte",
+   "genus": "der",
+   "leicht": "Eine Person, die für den Staat bei der Polizei arbeitet. Sie hat hoheitliche Befugnisse, Sicherheitspersonal hat sie nicht.",
+   "keys": [
+    "polizeibeamt",
+    "polizeivollzugsbeamt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G053",
+   "area": 1,
+   "term": "rechtskräftig",
+   "genus": "",
+   "leicht": "Ein Urteil gilt endgültig. Niemand kann es mehr bei einem höheren Gericht ändern lassen.",
+   "keys": [
+    "rechtskräftig"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G054",
+   "area": 1,
+   "term": "Sachkundeprüfung",
+   "genus": "die",
+   "leicht": "Eine Prüfung bei der IHK mit schriftlichem und mündlichem Teil. Du brauchst sie für bestimmte Tätigkeiten, zum Beispiel als Ladendetektiv.",
+   "keys": [
+    "sachkunde"
+   ],
+   "ref": "§ 34a Abs. 1a GewO; §§ 9–11 BewachV"
+  },
+  {
+   "id": "G055",
+   "area": 1,
+   "term": "Unterrichtung",
+   "genus": "die",
+   "leicht": "Ein Kurs bei der IHK mit mindestens 40 Unterrichtseinheiten zu je 45 Minuten. Es gibt keine Prüfung wie bei der Sachkundeprüfung, am Ende bekommst du eine Bescheinigung.",
+   "keys": [
+    "unterrichtung",
+    "unterrichtseinheit"
+   ],
+   "ref": "§ 34a Abs. 1a GewO; § 6 BewachV"
+  },
+  {
+   "id": "G056",
+   "area": 1,
+   "term": "Unverletzlichkeit der Wohnung",
+   "genus": "die",
+   "leicht": "Deine Wohnung ist besonders geschützt. Andere dürfen sie nur mit deiner Erlaubnis oder mit gesetzlichem Grund betreten.",
+   "keys": [
+    "unverletzlichkeit der wohnung"
+   ],
+   "ref": "Art. 13 GG"
+  },
+  {
+   "id": "G057",
+   "area": 1,
+   "term": "unverzüglich",
+   "genus": "",
+   "leicht": "Du handelst sofort und ohne unnötige Pause. Du wartest nicht ohne Grund.",
+   "keys": [
+    "unverzüglich"
+   ],
+   "ref": "§ 121 BGB"
+  },
+  {
+   "id": "G058",
+   "area": 1,
+   "term": "Verschwiegenheitspflicht",
+   "genus": "die",
+   "leicht": "Du darfst vertrauliche Informationen aus dem Dienst nicht weitererzählen. Das gilt auch für Familie und Freunde und nach dem Ende der Arbeit.",
+   "keys": [
+    "verschwiegenheit"
+   ],
+   "ref": "§ 17 Abs. 3 BewachV"
+  },
+  {
+   "id": "G059",
+   "area": 1,
+   "term": "Wachperson",
+   "genus": "die",
+   "leicht": "Eine Person, die im Bewachungsgewerbe Bewachungsaufgaben macht. Sie braucht mindestens die Unterrichtung.",
+   "keys": [
+    "wachperson"
+   ],
+   "ref": "§ 34a Abs. 1a GewO"
+  },
+  {
+   "id": "G060",
+   "area": 1,
+   "term": "Werkschutz",
+   "genus": "der",
+   "leicht": "Eine Firma bewacht ihr eigenes Gelände mit eigenen Angestellten. Dafür braucht sie keine Erlaubnis nach § 34a GewO.",
+   "keys": [
+    "werkschutz"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G061",
+   "area": 1,
+   "term": "zulässig",
+   "genus": "",
+   "leicht": "Etwas ist rechtlich erlaubt. Unzulässig heißt: Es ist nicht erlaubt.",
+   "keys": [
+    "zulässig"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G062",
+   "area": 1,
+   "term": "zuständige Behörde",
+   "genus": "die",
+   "leicht": "Das Amt, das für eine Sache verantwortlich ist. Für die Erlaubnis ist das meist das Gewerbeamt oder Ordnungsamt.",
+   "keys": [
+    "zuständige behörde",
+    "zuständigen behörde",
+    "gewerbeamt"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G063",
+   "area": 1,
+   "term": "Zuverlässigkeit",
+   "genus": "die",
+   "leicht": "Die Behörde prüft, ob man dir vertrauen kann. Wer wegen bestimmter Straftaten verurteilt wurde, ist meist unzuverlässig.",
+   "keys": [
+    "zuverlässig"
+   ],
+   "ref": "§ 34a Abs. 1 GewO"
+  },
+  {
+   "id": "G064",
+   "area": 2,
+   "term": "anonym",
+   "genus": "",
+   "leicht": "Man kann nicht erkennen, um welche Person es geht. Anonyme Daten sind keine personenbezogenen Daten.",
+   "keys": [
+    "anonym"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G065",
+   "area": 2,
+   "term": "Aufsichtsbehörde",
+   "genus": "die",
+   "leicht": "Eine staatliche Stelle, die den Datenschutz kontrolliert. Dort kann sich jede Person beschweren.",
+   "keys": [
+    "aufsichtsbehörde",
+    "beschwer"
+   ],
+   "ref": "Art. 77 DSGVO"
+  },
+  {
+   "id": "G066",
+   "area": 2,
+   "term": "Auskunftsrecht",
+   "genus": "das",
+   "leicht": "Jede Person darf fragen, welche Daten über sie gespeichert sind. Der Verantwortliche antwortet unverzüglich, spätestens nach einem Monat.",
+   "keys": [
+    "auskunftsrecht",
+    "auskunft über",
+    "auskunft nach art. 15",
+    "datenschutzbeauftragte"
+   ],
+   "ref": "Art. 12 Abs. 3, Art. 15 DSGVO"
+  },
+  {
+   "id": "G067",
+   "area": 2,
+   "term": "BDSG",
+   "genus": "",
+   "leicht": "Bundesdatenschutzgesetz. Es ergänzt die DSGVO in Deutschland, zum Beispiel bei der Videoüberwachung.",
+   "keys": [
+    "bdsg"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G068",
+   "area": 2,
+   "term": "berechtigte Interesse",
+   "genus": "das",
+   "leicht": "Ein guter, rechtlich anerkannter Grund, zum Beispiel der Schutz vor Diebstahl. Die Interessen der betroffenen Person dürfen nicht überwiegen.",
+   "keys": [
+    "berechtigte interesse"
+   ],
+   "ref": "Art. 6 Abs. 1 lit. f DSGVO"
+  },
+  {
+   "id": "G069",
+   "area": 2,
+   "term": "besonderen Kategorien personenbezogener Daten",
+   "genus": "die (Pl.)",
+   "leicht": "Besonders private Daten, zum Beispiel über Gesundheit, Religion oder ethnische Herkunft. Sie sind besonders streng geschützt.",
+   "keys": [
+    "besonderen kategorien",
+    "geschützten kategorien"
+   ],
+   "ref": "Art. 9 DSGVO"
+  },
+  {
+   "id": "G070",
+   "area": 2,
+   "term": "Besucherliste",
+   "genus": "die",
+   "leicht": "Eine Liste mit Daten der Besucher, zum Beispiel Name und Uhrzeit. Andere Besucher dürfen die Einträge nicht sehen.",
+   "keys": [
+    "besucherliste"
+   ],
+   "ref": "Art. 5 Abs. 1 lit. e, f DSGVO"
+  },
+  {
+   "id": "G071",
+   "area": 2,
+   "term": "betroffene Person",
+   "genus": "die",
+   "leicht": "Der Mensch, um dessen Daten es geht. Er hat Rechte, zum Beispiel auf Auskunft und Löschung.",
+   "keys": [
+    "betroffene person",
+    "betroffenen person",
+    "betroffene haben"
+   ],
+   "ref": "Art. 4 Nr. 1 DSGVO"
+  },
+  {
+   "id": "G072",
+   "area": 2,
+   "term": "Datenminimierung",
+   "genus": "die",
+   "leicht": "Man erhebt nur so viele Daten, wie für den Zweck nötig sind. Mehr Daten sind nicht erlaubt.",
+   "keys": [
+    "datenminimierung"
+   ],
+   "ref": "Art. 5 Abs. 1 lit. c DSGVO"
+  },
+  {
+   "id": "G073",
+   "area": 2,
+   "term": "Datenpanne",
+   "genus": "die",
+   "leicht": "Daten gehen verloren oder Unbefugte sehen sie. Du meldest das sofort, denn der Verantwortliche muss es meist binnen 72 Stunden der Aufsichtsbehörde melden.",
+   "keys": [
+    "datenpanne"
+   ],
+   "ref": "Art. 33, 34 DSGVO"
+  },
+  {
+   "id": "G074",
+   "area": 2,
+   "term": "DSGVO",
+   "genus": "",
+   "leicht": "Datenschutz-Grundverordnung der EU. Sie gilt seit 2018 direkt in allen EU-Staaten und schützt personenbezogene Daten.",
+   "keys": [
+    "dsgvo"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G075",
+   "area": 2,
+   "term": "Einwilligung",
+   "genus": "die",
+   "leicht": "Die betroffene Person sagt freiwillig, informiert und klar Ja zur Datenverarbeitung. Schweigen ist keine Einwilligung.",
+   "keys": [
+    "einwillig",
+    "eingewilligt"
+   ],
+   "ref": "Art. 4 Nr. 11, Art. 7 DSGVO"
+  },
+  {
+   "id": "G076",
+   "area": 2,
+   "term": "Gesundheitsdaten",
+   "genus": "die (Pl.)",
+   "leicht": "Informationen über Krankheiten oder die Gesundheit eines Menschen. Sie gehören zu den besonders geschützten Daten.",
+   "keys": [
+    "gesundheitsdaten",
+    "diagnose"
+   ],
+   "ref": "Art. 9 DSGVO"
+  },
+  {
+   "id": "G077",
+   "area": 2,
+   "term": "Hinweisschild",
+   "genus": "das",
+   "leicht": "Ein Schild vor dem überwachten Bereich. Es zeigt die Videoüberwachung sowie Name und Kontaktdaten des Verantwortlichen.",
+   "keys": [
+    "hinweisschild"
+   ],
+   "ref": "§ 4 Abs. 2 BDSG; Art. 13 DSGVO"
+  },
+  {
+   "id": "G078",
+   "area": 2,
+   "term": "Intimsphäre",
+   "genus": "die",
+   "leicht": "Der ganz private Bereich eines Menschen, zum Beispiel in Toilette oder Umkleide. Dort ist Videoüberwachung verboten.",
+   "keys": [
+    "intimsphäre",
+    "umkleide"
+   ],
+   "ref": "§ 201a StGB"
+  },
+  {
+   "id": "G079",
+   "area": 2,
+   "term": "Löschung",
+   "genus": "die",
+   "leicht": "Gespeicherte Daten werden endgültig entfernt. Das muss passieren, wenn man sie für den Zweck nicht mehr braucht.",
+   "keys": [
+    "löschung",
+    "löschen",
+    "gelöscht"
+   ],
+   "ref": "Art. 17 DSGVO"
+  },
+  {
+   "id": "G080",
+   "area": 2,
+   "term": "natürliche Person",
+   "genus": "die",
+   "leicht": "Ein Mensch. Firmen und Vereine sind keine natürlichen Personen.",
+   "keys": [
+    "natürliche person"
+   ],
+   "ref": "Art. 4 Nr. 1 DSGVO"
+  },
+  {
+   "id": "G081",
+   "area": 2,
+   "term": "nichtöffentlich gesprochene Wort",
+   "genus": "das",
+   "leicht": "Ein privates Gespräch, das nicht für alle bestimmt ist. Heimliche Tonaufnahmen davon sind strafbar.",
+   "keys": [
+    "nichtöffentlich gesprochen"
+   ],
+   "ref": "§ 201 StGB"
+  },
+  {
+   "id": "G082",
+   "area": 2,
+   "term": "öffentlich zugängliche Raum",
+   "genus": "der",
+   "leicht": "Ein Ort, den jeder betreten darf, zum Beispiel ein Kaufhaus oder ein Bahnhof. Für Videoüberwachung dort gelten strenge Regeln.",
+   "keys": [
+    "öffentlich zugänglich"
+   ],
+   "ref": "§ 4 BDSG"
+  },
+  {
+   "id": "G083",
+   "area": 2,
+   "term": "Personalausweis",
+   "genus": "der",
+   "leicht": "Der amtliche Ausweis für Deutsche. Niemand darf verlangen, dass du ihn abgibst, und eine Kopie ist nur mit deiner Zustimmung erlaubt.",
+   "keys": [
+    "personalausweis"
+   ],
+   "ref": "§§ 1, 20 PAuswG"
+  },
+  {
+   "id": "G084",
+   "area": 2,
+   "term": "personenbezogenen Daten",
+   "genus": "die (Pl.)",
+   "leicht": "Alle Informationen über einen bestimmten oder bestimmbaren Menschen. Beispiele sind Name, Videobild oder Autokennzeichen.",
+   "keys": [
+    "personenbezogen",
+    "personenbezug"
+   ],
+   "ref": "Art. 4 Nr. 1 DSGVO"
+  },
+  {
+   "id": "G085",
+   "area": 2,
+   "term": "Rechenschaftspflicht",
+   "genus": "die",
+   "leicht": "Der Verantwortliche muss beweisen können, dass er den Datenschutz einhält. Das macht er zum Beispiel mit einer Dokumentation.",
+   "keys": [
+    "rechenschaftspflicht"
+   ],
+   "ref": "Art. 5 Abs. 2 DSGVO"
+  },
+  {
+   "id": "G086",
+   "area": 2,
+   "term": "Rechtsgrundlage",
+   "genus": "die",
+   "leicht": "Eine Regel im Gesetz, die etwas erlaubt. Ohne Rechtsgrundlage ist die Datenverarbeitung verboten.",
+   "keys": [
+    "rechtsgrundlage",
+    "übermitt"
+   ],
+   "ref": "Art. 6 Abs. 1 DSGVO"
+  },
+  {
+   "id": "G087",
+   "area": 2,
+   "term": "Speicherbegrenzung",
+   "genus": "die",
+   "leicht": "Daten bleiben nur so lange gespeichert, wie es für den Zweck nötig ist. Danach löscht man sie.",
+   "keys": [
+    "speicherbegrenzung"
+   ],
+   "ref": "Art. 5 Abs. 1 lit. e DSGVO"
+  },
+  {
+   "id": "G088",
+   "area": 2,
+   "term": "Speicherdauer",
+   "genus": "die",
+   "leicht": "So lange bleiben Daten gespeichert. Für Videoaufnahmen ohne Vorfall reichen meist 72 Stunden.",
+   "keys": [
+    "speicherdauer",
+    "dauer der speicherung",
+    "72 stunden"
+   ],
+   "ref": "§ 4 Abs. 5 BDSG; Art. 5 Abs. 1 lit. e DSGVO"
+  },
+  {
+   "id": "G089",
+   "area": 2,
+   "term": "Verantwortliche",
+   "genus": "der",
+   "leicht": "Die Stelle, die über Zweck und Mittel der Datenverarbeitung entscheidet. Meist ist das die Firma, nicht der einzelne Mitarbeiter.",
+   "keys": [
+    "verantwortliche"
+   ],
+   "ref": "Art. 4 Nr. 7 DSGVO"
+  },
+  {
+   "id": "G090",
+   "area": 2,
+   "term": "Verarbeitung",
+   "genus": "die",
+   "leicht": "Jeder Umgang mit Daten. Beispiele sind Erheben, Speichern, Weitergeben und Löschen.",
+   "keys": [
+    "verarbeit"
+   ],
+   "ref": "Art. 4 Nr. 2 DSGVO"
+  },
+  {
+   "id": "G091",
+   "area": 2,
+   "term": "Vertraulichkeit",
+   "genus": "die",
+   "leicht": "Nur befugte Personen dürfen Daten sehen. Du schützt Daten vor fremden Blicken und vor unbefugtem Zugriff.",
+   "keys": [
+    "vertraulich"
+   ],
+   "ref": "Art. 5 Abs. 1 lit. f, Art. 32 DSGVO"
+  },
+  {
+   "id": "G092",
+   "area": 2,
+   "term": "Videoüberwachung",
+   "genus": "die",
+   "leicht": "Kameras beobachten oder filmen einen Bereich. Das ist Datenverarbeitung und nur mit Rechtsgrundlage und Hinweis erlaubt.",
+   "keys": [
+    "videoüberwach",
+    "videoaufnahme",
+    "kamera",
+    "beweissicherung"
+   ],
+   "ref": "§ 4 BDSG; Art. 6 Abs. 1 lit. f DSGVO"
+  },
+  {
+   "id": "G093",
+   "area": 2,
+   "term": "Widerruf",
+   "genus": "der",
+   "leicht": "Du nimmst deine Einwilligung zurück. Das geht jederzeit und gilt ab dann für die Zukunft.",
+   "keys": [
+    "widerruf"
+   ],
+   "ref": "Art. 7 Abs. 3 DSGVO"
+  },
+  {
+   "id": "G094",
+   "area": 2,
+   "term": "Zweckbindung",
+   "genus": "die",
+   "leicht": "Du darfst Daten nur für den festgelegten Zweck nutzen. Private Nutzung ist verboten.",
+   "keys": [
+    "zweckbindung"
+   ],
+   "ref": "Art. 5 Abs. 1 lit. b DSGVO"
+  },
+  {
+   "id": "G095",
+   "area": 3,
+   "term": "Aggressivnotstand",
+   "genus": "der",
+   "leicht": "Du beschädigst eine fremde, unbeteiligte Sache, um eine viel größere Gefahr abzuwenden. Der Eigentümer bekommt Schadensersatz.",
+   "keys": [
+    "aggressivnotstand",
+    "904 bgb"
+   ],
+   "ref": "§ 904 BGB"
+  },
+  {
+   "id": "G096",
+   "area": 3,
+   "term": "Anspruch",
+   "genus": "der",
+   "leicht": "Das Recht, von einer anderen Person etwas zu verlangen. Ein Beispiel ist die Bezahlung einer Rechnung.",
+   "keys": [
+    "anspruch"
+   ],
+   "ref": "§ 194 BGB"
+  },
+  {
+   "id": "G097",
+   "area": 3,
+   "term": "Anzeigepflicht",
+   "genus": "die",
+   "leicht": "Du musst etwas einer Stelle melden, zum Beispiel einen Fund oder einen Unfall. Das schreibt das Gesetz vor.",
+   "keys": [
+    "anzeigepflicht"
+   ],
+   "ref": "§ 965 BGB; § 193 SGB VII"
+  },
+  {
+   "id": "G098",
+   "area": 3,
+   "term": "Arbeitsvertrag",
+   "genus": "der",
+   "leicht": "Vertrag zwischen dir und deinem Arbeitgeber. Du arbeitest nach seinen Weisungen und bekommst Lohn.",
+   "keys": [
+    "arbeitsvertrag",
+    "arbeitsverhältnis"
+   ],
+   "ref": "§ 611a BGB"
+  },
+  {
+   "id": "G099",
+   "area": 3,
+   "term": "Aufsichtspflicht",
+   "genus": "die",
+   "leicht": "Eltern müssen auf ihre Kinder aufpassen. Verletzen sie diese Pflicht, können sie für Schäden haften.",
+   "keys": [
+    "aufsichtspflicht"
+   ],
+   "ref": "§ 832 BGB"
+  },
+  {
+   "id": "G100",
+   "area": 3,
+   "term": "beschränkte Geschäftsfähigkeit",
+   "genus": "die",
+   "leicht": "Kinder und Jugendliche von 7 bis 17 Jahren sind beschränkt geschäftsfähig. Für viele Verträge brauchen sie die Zustimmung der Eltern.",
+   "keys": [
+    "beschränkt geschäftsfähig",
+    "beschränkte geschäftsfähigkeit",
+    "beschränkten geschäftsfähigkeit"
+   ],
+   "ref": "§§ 106 ff. BGB"
+  },
+  {
+   "id": "G101",
+   "area": 3,
+   "term": "Besitz",
+   "genus": "der",
+   "leicht": "Du hast eine Sache tatsächlich in deiner Gewalt. Auch ein Dieb ist Besitzer, aber nicht Eigentümer.",
+   "keys": [
+    "besitzer",
+    "den besitz",
+    "des besitzes",
+    "besitz einer"
+   ],
+   "ref": "§ 854 BGB"
+  },
+  {
+   "id": "G102",
+   "area": 3,
+   "term": "Besitzdiener",
+   "genus": "der",
+   "leicht": "Du benutzt eine Sache für deinen Arbeitgeber nach seinen Weisungen, zum Beispiel ein Funkgerät. Besitzer ist der Arbeitgeber, nicht du.",
+   "keys": [
+    "besitzdiener"
+   ],
+   "ref": "§ 855 BGB"
+  },
+  {
+   "id": "G103",
+   "area": 3,
+   "term": "Besitzkehr",
+   "genus": "die",
+   "leicht": "Ein Täter hat dir eine Sache weggenommen. Du darfst sie ihm auf frischer Tat oder bei sofortiger Verfolgung mit Gewalt wieder abnehmen.",
+   "keys": [
+    "besitzkehr"
+   ],
+   "ref": "§ 859 Abs. 2 BGB"
+  },
+  {
+   "id": "G104",
+   "area": 3,
+   "term": "Besitzwehr",
+   "genus": "die",
+   "leicht": "Du darfst dich mit Gewalt gegen verbotene Eigenmacht wehren, solange sie dauert. Die Gewalt muss erforderlich sein.",
+   "keys": [
+    "besitzwehr"
+   ],
+   "ref": "§ 859 Abs. 1 BGB"
+  },
+  {
+   "id": "G105",
+   "area": 3,
+   "term": "Bewachungsvertrag",
+   "genus": "der",
+   "leicht": "Vertrag zwischen der Bewachungsfirma und dem Auftraggeber. Die Firma schuldet die Bewachung, der Auftraggeber die Vergütung.",
+   "keys": [
+    "bewachungsvertrag"
+   ],
+   "ref": "§ 611 BGB"
+  },
+  {
+   "id": "G106",
+   "area": 3,
+   "term": "BGB",
+   "genus": "",
+   "leicht": "Bürgerliches Gesetzbuch. Es regelt die Rechte zwischen privaten Personen, zum Beispiel Verträge, Eigentum und Schadensersatz.",
+   "keys": [
+    "bgb"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G107",
+   "area": 3,
+   "term": "Defensivnotstand",
+   "genus": "der",
+   "leicht": "Von einer Sache oder einem Tier geht eine Gefahr aus. Du darfst diese Sache beschädigen, wenn es nötig und nicht unverhältnismäßig ist.",
+   "keys": [
+    "defensivnotstand",
+    "228 bgb"
+   ],
+   "ref": "§ 228 BGB"
+  },
+  {
+   "id": "G108",
+   "area": 3,
+   "term": "Dienstvertrag",
+   "genus": "der",
+   "leicht": "Man schuldet eine Tätigkeit, aber keinen bestimmten Erfolg. Ein Bewachungsvertrag ist meist ein Dienstvertrag.",
+   "keys": [
+    "dienstvertrag"
+   ],
+   "ref": "§ 611 BGB"
+  },
+  {
+   "id": "G109",
+   "area": 3,
+   "term": "Eigentum",
+   "genus": "das",
+   "leicht": "Eine Sache gehört dir rechtlich. Der Eigentümer darf grundsätzlich mit ihr machen, was er will.",
+   "keys": [
+    "eigentum",
+    "eigentümer"
+   ],
+   "ref": "§ 903 BGB"
+  },
+  {
+   "id": "G110",
+   "area": 3,
+   "term": "Empfangsberechtigte",
+   "genus": "der",
+   "leicht": "Die Person, die eine Fundsache zurückbekommen darf, meist der Eigentümer. Meldet sie sich nicht, bekommt der Finder nach sechs Monaten das Eigentum.",
+   "keys": [
+    "empfangsberechtigt"
+   ],
+   "ref": "§§ 965, 973 BGB"
+  },
+  {
+   "id": "G111",
+   "area": 3,
+   "term": "Entlastungsbeweis",
+   "genus": "der",
+   "leicht": "Der Arbeitgeber beweist: Er hat den Mitarbeiter sorgfältig ausgewählt und angeleitet. Dann haftet er nicht nach § 831 BGB.",
+   "keys": [
+    "entlast"
+   ],
+   "ref": "§ 831 Abs. 1 Satz 2 BGB"
+  },
+  {
+   "id": "G112",
+   "area": 3,
+   "term": "Entsetzung",
+   "genus": "die",
+   "leicht": "Fremde haben dein Grundstück unerlaubt besetzt. Du darfst sie sofort danach wieder entfernen, mit nur so viel Gewalt wie nötig.",
+   "keys": [
+    "entsetzung"
+   ],
+   "ref": "§ 859 Abs. 3 BGB"
+  },
+  {
+   "id": "G113",
+   "area": 3,
+   "term": "Finderlohn",
+   "genus": "der",
+   "leicht": "Belohnung für den Finder. Sie beträgt 5 Prozent vom Wert bis 500 Euro und 3 Prozent vom Rest.",
+   "keys": [
+    "finderlohn"
+   ],
+   "ref": "§ 971 BGB"
+  },
+  {
+   "id": "G114",
+   "area": 3,
+   "term": "Fundsache",
+   "genus": "die",
+   "leicht": "Eine verlorene Sache, die jemand findet. Ist der Eigentümer unbekannt, meldet der Finder Funde über 10 Euro beim Fundbüro.",
+   "keys": [
+    "fundsache",
+    "fund ",
+    "fundbüro"
+   ],
+   "ref": "§§ 965, 966 BGB"
+  },
+  {
+   "id": "G115",
+   "area": 3,
+   "term": "Geschäftsfähigkeit",
+   "genus": "die",
+   "leicht": "Du kannst selbst wirksame Verträge schließen. Ab 18 Jahren bist du voll geschäftsfähig, unter 7 Jahren geschäftsunfähig.",
+   "keys": [
+    "geschäftsfähig",
+    "geschäftsunfähig"
+   ],
+   "ref": "§§ 104 ff. BGB"
+  },
+  {
+   "id": "G116",
+   "area": 3,
+   "term": "Geschäftsherr",
+   "genus": "der",
+   "leicht": "Der Arbeitgeber, der einen Gehilfen für eine Aufgabe einsetzt. Er haftet, wenn er sich nicht entlasten kann.",
+   "keys": [
+    "geschäftsherr"
+   ],
+   "ref": "§ 831 BGB"
+  },
+  {
+   "id": "G117",
+   "area": 3,
+   "term": "Haftung",
+   "genus": "die",
+   "leicht": "Du musst für einen Schaden einstehen und ihn bezahlen. Man sagt: Du haftest.",
+   "keys": [
+    "haftung",
+    "haftet",
+    "haften"
+   ],
+   "ref": "§§ 823, 831 BGB"
+  },
+  {
+   "id": "G118",
+   "area": 3,
+   "term": "Irrtum",
+   "genus": "der",
+   "leicht": "Du glaubst etwas, das nicht stimmt. Bei Selbsthilfe im Irrtum musst du den Schaden trotzdem ersetzen.",
+   "keys": [
+    "irrtum",
+    "irrig"
+   ],
+   "ref": "§ 231 BGB"
+  },
+  {
+   "id": "G119",
+   "area": 3,
+   "term": "Mieter",
+   "genus": "der",
+   "leicht": "Eine Person, die eine Wohnung gegen Geld nutzt. In der Mietwohnung hat der Mieter das Hausrecht, nicht der Vermieter.",
+   "keys": [
+    "mieter"
+   ],
+   "ref": "§§ 535, 858 ff. BGB"
+  },
+  {
+   "id": "G120",
+   "area": 3,
+   "term": "Minderjährige",
+   "genus": "der",
+   "leicht": "Ein Mensch unter 18 Jahren. Er ist noch nicht volljährig.",
+   "keys": [
+    "minderjährig"
+   ],
+   "ref": "§ 2 BGB"
+  },
+  {
+   "id": "G121",
+   "area": 3,
+   "term": "obrigkeitliche Hilfe",
+   "genus": "die",
+   "leicht": "Hilfe vom Staat, zum Beispiel von Polizei oder Gericht. Selbsthilfe ist nur erlaubt, wenn diese Hilfe nicht rechtzeitig kommt.",
+   "keys": [
+    "obrigkeitliche",
+    "staatliche hilfe"
+   ],
+   "ref": "§ 229 BGB"
+  },
+  {
+   "id": "G122",
+   "area": 3,
+   "term": "Rechtsfähigkeit",
+   "genus": "die",
+   "leicht": "Du kannst Rechte und Pflichten haben. Sie beginnt mit der Geburt.",
+   "keys": [
+    "rechtsfähig"
+   ],
+   "ref": "§ 1 BGB"
+  },
+  {
+   "id": "G123",
+   "area": 3,
+   "term": "Rechtsgut",
+   "genus": "das",
+   "leicht": "Ein Wert, den das Recht schützt. Beispiele sind Leben, Gesundheit, Freiheit und Eigentum.",
+   "keys": [
+    "rechtsgut",
+    "rechtsgüter"
+   ],
+   "ref": "§ 823 Abs. 1 BGB"
+  },
+  {
+   "id": "G124",
+   "area": 3,
+   "term": "Sache",
+   "genus": "die",
+   "leicht": "Ein Gegenstand, den man anfassen kann. Tiere sind keine Sachen, man behandelt sie rechtlich aber wie Sachen.",
+   "keys": [
+    "eine sache",
+    "fremde sache",
+    "fremden sache",
+    "der sache"
+   ],
+   "ref": "§§ 90, 90a BGB"
+  },
+  {
+   "id": "G125",
+   "area": 3,
+   "term": "Schadensersatz",
+   "genus": "der",
+   "leicht": "Wer einen Schaden verursacht, muss ihn wiedergutmachen. Er stellt den alten Zustand her oder zahlt Geld.",
+   "keys": [
+    "schadensersatz",
+    "ersatz des"
+   ],
+   "ref": "§§ 249, 823 BGB"
+  },
+  {
+   "id": "G126",
+   "area": 3,
+   "term": "Schmerzensgeld",
+   "genus": "das",
+   "leicht": "Geld als Ausgleich für Schmerzen oder seelisches Leid. Das gibt es zum Beispiel bei Verletzung von Körper, Gesundheit oder Freiheit.",
+   "keys": [
+    "schmerzensgeld"
+   ],
+   "ref": "§ 253 Abs. 2 BGB"
+  },
+  {
+   "id": "G127",
+   "area": 3,
+   "term": "Schuldner",
+   "genus": "der",
+   "leicht": "Eine Person, die einer anderen etwas schuldet, zum Beispiel Geld. Die andere Person heißt Gläubiger.",
+   "keys": [
+    "schuldner",
+    "gläubiger",
+    "verpflichtete"
+   ],
+   "ref": "§ 241 BGB"
+  },
+  {
+   "id": "G128",
+   "area": 3,
+   "term": "Selbsthilfe",
+   "genus": "die",
+   "leicht": "Du sicherst selbst deinen Anspruch, weil Polizei oder Gericht nicht rechtzeitig helfen können. Du darfst zum Beispiel einen fluchtverdächtigen Schuldner festhalten.",
+   "keys": [
+    "selbsthilfe"
+   ],
+   "ref": "§§ 229–231 BGB"
+  },
+  {
+   "id": "G129",
+   "area": 3,
+   "term": "Sicherheitsarrest",
+   "genus": "der",
+   "leicht": "Ein Gericht ordnet an, dass ein Schuldner festgehalten wird. Nach einer Festnahme durch Selbsthilfe muss man ihn beim Amtsgericht beantragen.",
+   "keys": [
+    "sicherheitsarrest",
+    "amtsgericht"
+   ],
+   "ref": "§ 230 Abs. 3 BGB"
+  },
+  {
+   "id": "G130",
+   "area": 3,
+   "term": "Taschengeldparagraph",
+   "genus": "der",
+   "leicht": "Ein Minderjähriger kauft etwas mit seinem Taschengeld und bezahlt sofort. Dann gilt der Vertrag auch ohne Zustimmung der Eltern.",
+   "keys": [
+    "taschengeld"
+   ],
+   "ref": "§ 110 BGB"
+  },
+  {
+   "id": "G131",
+   "area": 3,
+   "term": "Unterlassungsanspruch",
+   "genus": "der",
+   "leicht": "Der Eigentümer darf verlangen, dass eine Störung aufhört und nicht wiederkommt. Darauf beruht zum Beispiel ein Hausverbot.",
+   "keys": [
+    "unterlassung"
+   ],
+   "ref": "§ 1004 BGB"
+  },
+  {
+   "id": "G132",
+   "area": 3,
+   "term": "verbotene Eigenmacht",
+   "genus": "die",
+   "leicht": "Jemand nimmt dir eine Sache weg oder stört deinen Besitz gegen deinen Willen. Das Gesetz erlaubt es ihm nicht.",
+   "keys": [
+    "eigenmacht"
+   ],
+   "ref": "§ 858 BGB"
+  },
+  {
+   "id": "G133",
+   "area": 3,
+   "term": "Vermögensschaden",
+   "genus": "der",
+   "leicht": "Ein Schaden an Geld oder Wert, zum Beispiel ein finanzieller Verlust. Schmerzen sind dagegen kein Vermögensschaden.",
+   "keys": [
+    "vermögensschaden",
+    "vermögensschäden"
+   ],
+   "ref": "§ 253 BGB"
+  },
+  {
+   "id": "G134",
+   "area": 3,
+   "term": "Verrichtungsgehilfe",
+   "genus": "der",
+   "leicht": "Eine Person arbeitet nach den Weisungen einer anderen, zum Beispiel ein angestellter Sicherheitsmitarbeiter. Für seine Schäden im Dienst kann der Arbeitgeber haften.",
+   "keys": [
+    "verrichtungsgehilfe"
+   ],
+   "ref": "§ 831 BGB"
+  },
+  {
+   "id": "G135",
+   "area": 3,
+   "term": "Verschulden",
+   "genus": "das",
+   "leicht": "Du hast vorsätzlich oder fahrlässig gehandelt. Dann bist du für den Schaden verantwortlich.",
+   "keys": [
+    "verschulde",
+    "schuldhaft"
+   ],
+   "ref": "§ 276 BGB"
+  },
+  {
+   "id": "G136",
+   "area": 3,
+   "term": "Vertrag",
+   "genus": "der",
+   "leicht": "Zwei Seiten einigen sich durch Angebot und Annahme. Viele Verträge gelten auch mündlich.",
+   "keys": [
+    "vertrag"
+   ],
+   "ref": "§§ 145 ff. BGB"
+  },
+  {
+   "id": "G137",
+   "area": 3,
+   "term": "Volljährigkeit",
+   "genus": "die",
+   "leicht": "Du bist 18 Jahre alt oder älter. Dann bist du voll geschäftsfähig.",
+   "keys": [
+    "volljährig"
+   ],
+   "ref": "§ 2 BGB"
+  },
+  {
+   "id": "G138",
+   "area": 3,
+   "term": "Werkvertrag",
+   "genus": "der",
+   "leicht": "Man schuldet ein fertiges Ergebnis, zum Beispiel eine Reparatur. Das ist anders als beim Dienstvertrag.",
+   "keys": [
+    "werkvertrag"
+   ],
+   "ref": "§ 631 BGB"
+  },
+  {
+   "id": "G139",
+   "area": 3,
+   "term": "widerrechtlich",
+   "genus": "",
+   "leicht": "Gegen das Recht. Es gibt keinen Grund, der die Handlung erlaubt.",
+   "keys": [
+    "widerrechtlich"
+   ],
+   "ref": "§ 823 Abs. 1 BGB"
+  },
+  {
+   "id": "G140",
+   "area": 4,
+   "term": "Amtsanmaßung",
+   "genus": "die",
+   "leicht": "Jemand gibt sich unbefugt als Polizist oder Beamter aus und handelt wie ein Amtsträger. Das ist strafbar.",
+   "keys": [
+    "amtsanmaßung"
+   ],
+   "ref": "§ 132 StGB"
+  },
+  {
+   "id": "G141",
+   "area": 4,
+   "term": "Angriff",
+   "genus": "der",
+   "leicht": "Ein Mensch bedroht oder verletzt deine Rechte, zum Beispiel Körper oder Eigentum. Ein Tier kann keinen Angriff im Sinne der Notwehr machen.",
+   "keys": [
+    "angriff",
+    "angreif"
+   ],
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "G142",
+   "area": 4,
+   "term": "Anstiftung / Beihilfe",
+   "genus": "die",
+   "leicht": "Anstiftung: Du bringst einen anderen zu seiner Tat. Beihilfe: Du hilfst einem anderen bei seiner Tat.",
+   "keys": [
+    "anstift",
+    "beihilfe"
+   ],
+   "ref": "§§ 26, 27 StGB"
+  },
+  {
+   "id": "G143",
+   "area": 4,
+   "term": "Antragsdelikt",
+   "genus": "das",
+   "leicht": "Eine Straftat, die nur oder meist nur auf Strafantrag verfolgt wird. Beispiele sind Hausfriedensbruch und Beleidigung.",
+   "keys": [
+    "antragsdelikt",
+    "auf antrag"
+   ],
+   "ref": "§§ 77 ff. StGB"
+  },
+  {
+   "id": "G144",
+   "area": 4,
+   "term": "auf frischer Tat",
+   "genus": "",
+   "leicht": "Der Täter wird während der Tat oder direkt danach am Tatort oder in der Nähe angetroffen. Oder man verfolgt ihn sofort.",
+   "keys": [
+    "frischer tat"
+   ],
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "G145",
+   "area": 4,
+   "term": "Bedrohung",
+   "genus": "die",
+   "leicht": "Jemand droht einem anderen ernsthaft mit einem Verbrechen, zum Beispiel: Ich bringe dich um! Das ist strafbar.",
+   "keys": [
+    "bedrohung"
+   ],
+   "ref": "§ 241 StGB"
+  },
+  {
+   "id": "G146",
+   "area": 4,
+   "term": "Beleidigung",
+   "genus": "die",
+   "leicht": "Jemand zeigt einem anderen mit Worten oder Gesten Missachtung, zum Beispiel mit einem Schimpfwort. Sie wird meist nur auf Strafantrag verfolgt.",
+   "keys": [
+    "beleidig"
+   ],
+   "ref": "§§ 185, 194 StGB"
+  },
+  {
+   "id": "G147",
+   "area": 4,
+   "term": "Bericht",
+   "genus": "der",
+   "leicht": "Ein schriftlicher Text über einen Vorfall. Er beantwortet sachlich die W-Fragen: Wer? Was? Wann? Wo? Wie?",
+   "keys": [
+    "bericht"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G148",
+   "area": 4,
+   "term": "Betrug",
+   "genus": "der",
+   "leicht": "Der Täter täuscht jemanden und bekommt so dessen Geld oder Vermögen. Das Opfer hat danach einen Schaden.",
+   "keys": [
+    "betrug"
+   ],
+   "ref": "§ 263 StGB"
+  },
+  {
+   "id": "G149",
+   "area": 4,
+   "term": "Beweismittel",
+   "genus": "das",
+   "leicht": "Etwas, das eine Tat beweisen kann, zum Beispiel ein Werkzeug, ein Video oder ein Zeuge. Es bleibt unverändert, bis die Polizei es sichert.",
+   "keys": [
+    "beweismittel"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G150",
+   "area": 4,
+   "term": "Diebstahl",
+   "genus": "der",
+   "leicht": "Jemand nimmt eine fremde bewegliche Sache weg. Er will sie rechtswidrig für sich oder andere behalten.",
+   "keys": [
+    "dieb",
+    "wegnahme",
+    "weggenommen"
+   ],
+   "ref": "§ 242 StGB"
+  },
+  {
+   "id": "G151",
+   "area": 4,
+   "term": "entschuldigende Notstand",
+   "genus": "der",
+   "leicht": "Du begehst eine Tat gegen eine Gefahr für Leben, Körper oder Freiheit. Die Tat bleibt rechtswidrig, aber du handelst ohne Schuld.",
+   "keys": [
+    "entschuldigende",
+    "entschuldigt"
+   ],
+   "ref": "§ 35 StGB"
+  },
+  {
+   "id": "G152",
+   "area": 4,
+   "term": "Fahrlässigkeit",
+   "genus": "die",
+   "leicht": "Du bist unvorsichtig und achtest nicht auf die nötige Sorgfalt. Wer so handelt, handelt fahrlässig.",
+   "keys": [
+    "fahrlässig",
+    "unachtsam",
+    "sorgfalt"
+   ],
+   "ref": "§ 15 StGB; § 276 BGB"
+  },
+  {
+   "id": "G153",
+   "area": 4,
+   "term": "Fluchtverdacht",
+   "genus": "der",
+   "leicht": "Es gibt Anzeichen, dass der Täter weglaufen will. Das ist ein Grund für die vorläufige Festnahme.",
+   "keys": [
+    "fluchtverdacht",
+    "flucht verdächtig",
+    "fluchtverdächtig"
+   ],
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "G154",
+   "area": 4,
+   "term": "Freiheitsberaubung",
+   "genus": "die",
+   "leicht": "Jemand sperrt einen Menschen ein oder hält ihn ohne Recht fest. Das ist strafbar.",
+   "keys": [
+    "freiheitsberaubung"
+   ],
+   "ref": "§ 239 StGB"
+  },
+  {
+   "id": "G155",
+   "area": 4,
+   "term": "Freiheitsstrafe",
+   "genus": "die",
+   "leicht": "Der Täter kommt als Strafe ins Gefängnis. Manchmal setzt das Gericht die Strafe zur Bewährung aus.",
+   "keys": [
+    "freiheitsstrafe"
+   ],
+   "ref": "§ 38 StGB"
+  },
+  {
+   "id": "G156",
+   "area": 4,
+   "term": "Führen einer Waffe",
+   "genus": "das",
+   "leicht": "Du hast eine Waffe bei dir und kannst sie benutzen. Das gilt außerhalb deiner Wohnung, deiner Geschäftsräume, deines eingezäunten Grundstücks oder einer Schießstätte.",
+   "keys": [
+    "führen von",
+    "führen einer",
+    "geführt werden"
+   ],
+   "ref": "Anlage 1 Abschnitt 2 Nr. 4 WaffG"
+  },
+  {
+   "id": "G157",
+   "area": 4,
+   "term": "gefährliche Körperverletzung",
+   "genus": "die",
+   "leicht": "Eine Körperverletzung mit besonderer Gefahr, zum Beispiel mit Waffe, gefährlichem Werkzeug oder zu mehreren. Sie wird härter bestraft.",
+   "keys": [
+    "gefährliche körperverletzung",
+    "gefährlichen körperverletzung",
+    "gefährlichen werkzeug",
+    "gefährliches werkzeug"
+   ],
+   "ref": "§ 224 StGB"
+  },
+  {
+   "id": "G158",
+   "area": 4,
+   "term": "gegenwärtig",
+   "genus": "",
+   "leicht": "Der Angriff oder die Gefahr passiert gerade, steht direkt bevor oder dauert noch an. Ein beendeter Angriff ist nicht mehr gegenwärtig.",
+   "keys": [
+    "gegenwärtig"
+   ],
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "G159",
+   "area": 4,
+   "term": "Geldstrafe",
+   "genus": "die",
+   "leicht": "Der Täter muss als Strafe Geld an den Staat zahlen. Das ist etwas anderes als eine Geldbuße.",
+   "keys": [
+    "geldstrafe"
+   ],
+   "ref": "§ 40 StGB"
+  },
+  {
+   "id": "G160",
+   "area": 4,
+   "term": "Gewahrsam",
+   "genus": "der",
+   "leicht": "Du hast tatsächlich die Herrschaft über eine Sache. Du kannst über sie bestimmen, zum Beispiel weil sie in deiner Tasche ist.",
+   "keys": [
+    "gewahrsam"
+   ],
+   "ref": "§ 242 StGB"
+  },
+  {
+   "id": "G161",
+   "area": 4,
+   "term": "Hausfriedensbruch",
+   "genus": "der",
+   "leicht": "Jemand dringt unerlaubt in eine Wohnung, Firma oder ein eingezäuntes Gelände ein. Oder er bleibt dort trotz Aufforderung des Berechtigten.",
+   "keys": [
+    "hausfriedensbruch"
+   ],
+   "ref": "§ 123 StGB"
+  },
+  {
+   "id": "G162",
+   "area": 4,
+   "term": "kleine Waffenschein",
+   "genus": "der",
+   "leicht": "Erlaubnis zum Führen von Schreckschuss-, Reizstoff- und Signalwaffen mit PTB-Zeichen. Für Kauf und Besitz ab 18 Jahren brauchst du ihn nicht.",
+   "keys": [
+    "kleinen waffenschein",
+    "schreckschuss",
+    "ptb"
+   ],
+   "ref": "§ 10 Abs. 4 WaffG"
+  },
+  {
+   "id": "G163",
+   "area": 4,
+   "term": "Körperverletzung",
+   "genus": "die",
+   "leicht": "Jemand verletzt einen anderen Menschen oder schadet seiner Gesundheit. Das ist strafbar, auch schon der Versuch.",
+   "keys": [
+    "körperverletzung"
+   ],
+   "ref": "§ 223 StGB"
+  },
+  {
+   "id": "G164",
+   "area": 4,
+   "term": "Mittäter",
+   "genus": "der",
+   "leicht": "Mehrere Personen begehen eine Tat gemeinsam. Jeder wird als Täter bestraft.",
+   "keys": [
+    "mittäter"
+   ],
+   "ref": "§ 25 Abs. 2 StGB"
+  },
+  {
+   "id": "G165",
+   "area": 4,
+   "term": "Nothilfe",
+   "genus": "die",
+   "leicht": "Du verteidigst eine andere Person gegen einen gegenwärtigen rechtswidrigen Angriff. Das ist Notwehr für andere.",
+   "keys": [
+    "nothilfe"
+   ],
+   "ref": "§ 32 StGB; § 227 BGB"
+  },
+  {
+   "id": "G166",
+   "area": 4,
+   "term": "Nötigung",
+   "genus": "die",
+   "leicht": "Jemand zwingt einen anderen rechtswidrig mit Gewalt oder ernster Drohung zu etwas. Ein Beispiel ist eine erzwungene Taschenkontrolle ohne Verdacht.",
+   "keys": [
+    "nötigung"
+   ],
+   "ref": "§ 240 StGB"
+  },
+  {
+   "id": "G167",
+   "area": 4,
+   "term": "Notwehr",
+   "genus": "die",
+   "leicht": "Du darfst dich wehren, wenn dich jemand jetzt rechtswidrig angreift. Die Abwehr muss nötig sein.",
+   "keys": [
+    "notwehr",
+    "gebotenheit"
+   ],
+   "ref": "§ 32 StGB; § 227 BGB"
+  },
+  {
+   "id": "G168",
+   "area": 4,
+   "term": "Notwehrexzess",
+   "genus": "der",
+   "leicht": "Du wehrst dich zu stark, weil du verwirrt bist, Angst hast oder erschrickst. Dann wirst du nicht bestraft.",
+   "keys": [
+    "notwehrexzess",
+    "grenzen der notwehr"
+   ],
+   "ref": "§ 33 StGB"
+  },
+  {
+   "id": "G169",
+   "area": 4,
+   "term": "Offizialdelikt",
+   "genus": "das",
+   "leicht": "Eine Straftat, die Polizei und Staatsanwaltschaft von Amts wegen verfolgen. Ein Strafantrag ist nicht nötig.",
+   "keys": [
+    "offizialdelikt",
+    "von amts wegen"
+   ],
+   "ref": "§ 152 Abs. 2 StPO"
+  },
+  {
+   "id": "G170",
+   "area": 4,
+   "term": "Raub",
+   "genus": "der",
+   "leicht": "Diebstahl mit Gewalt gegen eine Person oder mit Drohung für Leib oder Leben. Raub ist ein Verbrechen.",
+   "keys": [
+    "raub (",
+    "raub ist",
+    "beim raub",
+    "der raub"
+   ],
+   "ref": "§ 249 StGB"
+  },
+  {
+   "id": "G171",
+   "area": 4,
+   "term": "räuberische Diebstahl",
+   "genus": "der",
+   "leicht": "Ein Dieb wird auf frischer Tat erwischt und wendet Gewalt an, um die Beute zu behalten. Er wird wie ein Räuber bestraft.",
+   "keys": [
+    "räuberisch"
+   ],
+   "ref": "§ 252 StGB"
+  },
+  {
+   "id": "G172",
+   "area": 4,
+   "term": "rechtfertigende Notstand",
+   "genus": "der",
+   "leicht": "Du verletzt ein Recht, um eine Gefahr abzuwenden, zum Beispiel für ein Leben. Das gerettete Interesse muss wesentlich wichtiger sein.",
+   "keys": [
+    "rechtfertigende",
+    "abwägung"
+   ],
+   "ref": "§ 34 StGB"
+  },
+  {
+   "id": "G173",
+   "area": 4,
+   "term": "Rechtfertigungsgrund",
+   "genus": "der",
+   "leicht": "Ein Grund, der eine Tat erlaubt, zum Beispiel Notwehr. Dann ist die Tat nicht rechtswidrig.",
+   "keys": [
+    "rechtfertigungsgr",
+    "gerechtfertigt"
+   ],
+   "ref": "§§ 32, 34 StGB"
+  },
+  {
+   "id": "G174",
+   "area": 4,
+   "term": "rechtswidrig",
+   "genus": "",
+   "leicht": "Die Handlung verstößt gegen das Recht. Es gibt keinen Rechtfertigungsgrund wie Notwehr.",
+   "keys": [
+    "rechtswidrig"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G175",
+   "area": 4,
+   "term": "Reizstoffsprühgerät",
+   "genus": "das",
+   "leicht": "Ein Spray mit Reizstoff, zum Beispiel Pfefferspray. Im Dienst darfst du es nur mit Zustimmung deines Arbeitgebers führen.",
+   "keys": [
+    "reizstoff"
+   ],
+   "ref": "§ 17 Abs. 1 BewachV"
+  },
+  {
+   "id": "G176",
+   "area": 4,
+   "term": "Rücktritt",
+   "genus": "der",
+   "leicht": "Der Täter hört freiwillig mit der Tat auf. Dann wird er für den Versuch nicht bestraft.",
+   "keys": [
+    "rücktritt",
+    "zurückgetreten"
+   ],
+   "ref": "§ 24 StGB"
+  },
+  {
+   "id": "G177",
+   "area": 4,
+   "term": "Sachbeschädigung",
+   "genus": "die",
+   "leicht": "Jemand beschädigt oder zerstört eine fremde Sache. Auch Graffiti kann eine Sachbeschädigung sein.",
+   "keys": [
+    "sachbeschädigung"
+   ],
+   "ref": "§ 303 StGB"
+  },
+  {
+   "id": "G178",
+   "area": 4,
+   "term": "Schuldfähigkeit",
+   "genus": "die",
+   "leicht": "Der Täter kann Unrecht erkennen und sich danach richten. Kinder unter 14 Jahren sind schuldunfähig.",
+   "keys": [
+    "schuldfähig",
+    "schuldunfähig",
+    "ohne schuld"
+   ],
+   "ref": "§§ 19, 20 StGB"
+  },
+  {
+   "id": "G179",
+   "area": 4,
+   "term": "Schusswaffe",
+   "genus": "die",
+   "leicht": "Eine Waffe, mit der man Geschosse abfeuert, zum Beispiel eine Pistole. Für Besitz und Führen braucht man eine Erlaubnis.",
+   "keys": [
+    "schusswaffe"
+   ],
+   "ref": "§ 1 Abs. 2 WaffG"
+  },
+  {
+   "id": "G180",
+   "area": 4,
+   "term": "Staatsanwaltschaft",
+   "genus": "die",
+   "leicht": "Eine Behörde, die Straftaten verfolgt und vor Gericht anklagt. Sie arbeitet eng mit der Polizei zusammen.",
+   "keys": [
+    "staatsanwaltschaft"
+   ],
+   "ref": "§ 152 StPO"
+  },
+  {
+   "id": "G181",
+   "area": 4,
+   "term": "StGB",
+   "genus": "",
+   "leicht": "Strafgesetzbuch. Dort steht, welche Taten strafbar sind und welche Strafen es gibt.",
+   "keys": [
+    "stgb"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G182",
+   "area": 4,
+   "term": "StPO",
+   "genus": "",
+   "leicht": "Strafprozessordnung. Sie regelt das Strafverfahren, zum Beispiel Festnahme, Strafanzeige und Zeugen.",
+   "keys": [
+    "stpo"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G183",
+   "area": 4,
+   "term": "Strafantrag",
+   "genus": "der",
+   "leicht": "Das Opfer erklärt: Ich will, dass der Täter bestraft wird. Dafür hat es drei Monate Zeit, ab Kenntnis von Tat und Täter.",
+   "keys": [
+    "strafantrag",
+    "der verletzte"
+   ],
+   "ref": "§§ 77, 77b StGB"
+  },
+  {
+   "id": "G184",
+   "area": 4,
+   "term": "Strafanzeige",
+   "genus": "die",
+   "leicht": "Du meldest der Polizei oder Staatsanwaltschaft eine mögliche Straftat. Das darf jeder Mensch.",
+   "keys": [
+    "strafanzeige",
+    "anzeige erstatte"
+   ],
+   "ref": "§ 158 StPO"
+  },
+  {
+   "id": "G185",
+   "area": 4,
+   "term": "strafbar",
+   "genus": "",
+   "leicht": "Für diese Handlung kann ein Gericht dich bestrafen. Das muss vorher in einem Gesetz stehen.",
+   "keys": [
+    "strafbar"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G186",
+   "area": 4,
+   "term": "Straftat",
+   "genus": "die",
+   "leicht": "Eine Tat, für die das Strafgesetz eine Strafe vorsieht. Es gibt Verbrechen und Vergehen.",
+   "keys": [
+    "straftat"
+   ],
+   "ref": "§ 12 StGB"
+  },
+  {
+   "id": "G187",
+   "area": 4,
+   "term": "Täter",
+   "genus": "der",
+   "leicht": "Die Person, die eine Straftat selbst oder durch einen anderen begeht. Begehen mehrere die Tat gemeinsam, sind sie Mittäter.",
+   "keys": [
+    "täter"
+   ],
+   "ref": "§ 25 StGB"
+  },
+  {
+   "id": "G188",
+   "area": 4,
+   "term": "Tatort",
+   "genus": "der",
+   "leicht": "Der Ort, an dem eine Straftat passiert ist. Du sperrst ihn ab und veränderst keine Spuren, bis die Polizei kommt.",
+   "keys": [
+    "tatort",
+    "spuren"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G189",
+   "area": 4,
+   "term": "unterlassene Hilfeleistung",
+   "genus": "die",
+   "leicht": "Bei einem Unglück musst du helfen, wenn es nötig und zumutbar ist. Wer nicht hilft, kann sich strafbar machen.",
+   "keys": [
+    "unterlassene",
+    "323c",
+    "hilfe leisten"
+   ],
+   "ref": "§ 323c StGB"
+  },
+  {
+   "id": "G190",
+   "area": 4,
+   "term": "Unterschlagung",
+   "genus": "die",
+   "leicht": "Jemand hat eine fremde Sache schon bei sich und macht sie rechtswidrig zu seiner eigenen, zum Beispiel durch Verkaufen. Ist sie ihm anvertraut, heißt das veruntreuende Unterschlagung.",
+   "keys": [
+    "unterschlagung"
+   ],
+   "ref": "§ 246 StGB"
+  },
+  {
+   "id": "G191",
+   "area": 4,
+   "term": "verbotene Waffe",
+   "genus": "die",
+   "leicht": "Diese Waffen darf niemand erwerben oder besitzen. Beispiele sind Schlagring, Butterflymesser und Wurfstern.",
+   "keys": [
+    "verbotene waffe",
+    "verbotenen waffe",
+    "verbotener gegenstand"
+   ],
+   "ref": "§ 2 Abs. 3 WaffG; Anlage 2 WaffG"
+  },
+  {
+   "id": "G192",
+   "area": 4,
+   "term": "Verbrechen",
+   "genus": "das",
+   "leicht": "Eine schwere Straftat mit einer Mindeststrafe von einem Jahr Freiheitsstrafe. Beispiele sind Raub und Totschlag.",
+   "keys": [
+    "verbrechen",
+    "mindeststrafe"
+   ],
+   "ref": "§ 12 Abs. 1 StGB"
+  },
+  {
+   "id": "G193",
+   "area": 4,
+   "term": "Vergehen",
+   "genus": "das",
+   "leicht": "Eine leichtere Straftat mit geringerer Mindeststrafe oder Geldstrafe. Beispiele sind Diebstahl und Beleidigung.",
+   "keys": [
+    "vergehen"
+   ],
+   "ref": "§ 12 Abs. 2 StGB"
+  },
+  {
+   "id": "G194",
+   "area": 4,
+   "term": "verhältnismäßig",
+   "genus": "",
+   "leicht": "Eine Maßnahme ist angemessen und nicht übertrieben. Der Schaden steht im richtigen Verhältnis zum Ziel.",
+   "keys": [
+    "verhältnismäßig",
+    "außer verhältnis",
+    "missverhältnis"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G195",
+   "area": 4,
+   "term": "Versuch",
+   "genus": "der",
+   "leicht": "Der Täter beginnt direkt mit der Tat, aber die Tat wird nicht fertig. Bei Verbrechen ist der Versuch immer strafbar.",
+   "keys": [
+    "versuch"
+   ],
+   "ref": "§§ 22, 23 StGB"
+  },
+  {
+   "id": "G196",
+   "area": 4,
+   "term": "vorläufige Festnahme",
+   "genus": "die",
+   "leicht": "Jeder darf einen Täter auf frischer Tat kurz festhalten, wenn er fliehen will oder seine Identität unklar ist. Du übergibst ihn sofort der Polizei.",
+   "keys": [
+    "festnahme",
+    "festgenommen",
+    "festnehmen"
+   ],
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "G197",
+   "area": 4,
+   "term": "Vorsatz",
+   "genus": "der",
+   "leicht": "Du weißt, was du tust, und du willst es. Wer so handelt, handelt vorsätzlich.",
+   "keys": [
+    "vorsatz",
+    "vorsätzlich",
+    "billigend"
+   ],
+   "ref": "§ 15 StGB"
+  },
+  {
+   "id": "G198",
+   "area": 4,
+   "term": "Waffe",
+   "genus": "die",
+   "leicht": "Ein Gegenstand, der zum Angriff oder zur Verteidigung bestimmt ist, zum Beispiel Schusswaffe oder Schlagring. Für Messer gibt es eigene Verbote beim Führen.",
+   "keys": [
+    "waffe"
+   ],
+   "ref": "§ 1 Abs. 2 WaffG; § 42a WaffG"
+  },
+  {
+   "id": "G199",
+   "area": 4,
+   "term": "Waffenschein",
+   "genus": "der",
+   "leicht": "Eine Erlaubnis, eine Schusswaffe außerhalb der eigenen Räume bei sich zu tragen. Für Erwerb und Besitz braucht man die Waffenbesitzkarte.",
+   "keys": [
+    "waffenschein",
+    "waffenbesitzkarte"
+   ],
+   "ref": "§ 10 Abs. 4 WaffG"
+  },
+  {
+   "id": "G200",
+   "area": 4,
+   "term": "WaffG",
+   "genus": "",
+   "leicht": "Waffengesetz. Es regelt Erwerb, Besitz und Führen von Waffen.",
+   "keys": [
+    "waffg",
+    "waffengesetz"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G201",
+   "area": 4,
+   "term": "Zeuge",
+   "genus": "der",
+   "leicht": "Eine Person, die etwas gesehen oder gehört hat. Vor Gericht muss sie kommen und die Wahrheit sagen, außer sie hat ein Verweigerungsrecht.",
+   "keys": [
+    "ein zeuge",
+    "zeugen sind",
+    "zeugen bitten",
+    "verweigerungsrecht"
+   ],
+   "ref": "§ 48 StPO"
+  },
+  {
+   "id": "G202",
+   "area": 4,
+   "term": "zumutbar",
+   "genus": "",
+   "leicht": "Man kann es von dir erwarten. Du musst dich dafür nicht selbst in große Gefahr bringen.",
+   "keys": [
+    "zumutbar"
+   ],
+   "ref": "§ 323c StGB"
+  },
+  {
+   "id": "G203",
+   "area": 5,
+   "term": "Alleinarbeit",
+   "genus": "die",
+   "leicht": "Du arbeitest allein, ohne dass andere dich sehen oder hören. Bei Gefahr muss eine Überwachung sicherstellen, dass Hilfe kommt.",
+   "keys": [
+    "alleinarbeit",
+    "nachts allein",
+    "rundgang allein"
+   ],
+   "ref": "§ 8 Abs. 2 DGUV Vorschrift 1"
+  },
+  {
+   "id": "G204",
+   "area": 5,
+   "term": "Arbeitsschutz",
+   "genus": "der",
+   "leicht": "Alle Maßnahmen, die Beschäftigte bei der Arbeit vor Unfällen und Krankheiten schützen. Arbeitgeber und Beschäftigte müssen mitmachen.",
+   "keys": [
+    "arbeitsschutz",
+    "arbschg"
+   ],
+   "ref": "ArbSchG"
+  },
+  {
+   "id": "G205",
+   "area": 5,
+   "term": "arbeitsunfähig",
+   "genus": "",
+   "leicht": "Du kannst wegen Krankheit oder Verletzung nicht arbeiten. Ein Arzt stellt das fest.",
+   "keys": [
+    "arbeitsunfähig"
+   ],
+   "ref": "§ 193 SGB VII"
+  },
+  {
+   "id": "G206",
+   "area": 5,
+   "term": "Arbeitsunfall",
+   "genus": "der",
+   "leicht": "Ein Unfall bei deiner versicherten Arbeit, zum Beispiel auf einem Kontrollgang. Die Unfallversicherung hilft und zahlt.",
+   "keys": [
+    "arbeitsunfall",
+    "arbeitsunfäll"
+   ],
+   "ref": "§ 8 SGB VII"
+  },
+  {
+   "id": "G207",
+   "area": 5,
+   "term": "befähigt",
+   "genus": "",
+   "leicht": "Du kannst eine Aufgabe körperlich und fachlich sicher erledigen. Nur geeignete und befähigte Personen darf der Unternehmer einsetzen.",
+   "keys": [
+    "befähigt"
+   ],
+   "ref": "§ 7 DGUV Vorschrift 1; § 3 DGUV Vorschrift 23"
+  },
+  {
+   "id": "G208",
+   "area": 5,
+   "term": "berauschenden Mittel",
+   "genus": "die (Pl.)",
+   "leicht": "Stoffe wie Alkohol oder Drogen, die Wahrnehmung und Reaktion stören. Im Dienst sind sie verboten.",
+   "keys": [
+    "berauschend",
+    "alkohol"
+   ],
+   "ref": "§ 5 DGUV Vorschrift 23; § 15 DGUV Vorschrift 1"
+  },
+  {
+   "id": "G209",
+   "area": 5,
+   "term": "Berufsgenossenschaft",
+   "genus": "die",
+   "leicht": "Die gesetzliche Unfallversicherung für die Firmen einer Branche. Sie hilft nach Arbeitsunfällen und erlässt Unfallverhütungsvorschriften.",
+   "keys": [
+    "berufsgenossenschaft"
+   ],
+   "ref": "§§ 114, 15 SGB VII"
+  },
+  {
+   "id": "G210",
+   "area": 5,
+   "term": "DGUV",
+   "genus": "",
+   "leicht": "Deutsche Gesetzliche Unfallversicherung. Das ist der Verband der Berufsgenossenschaften und Unfallkassen.",
+   "keys": [
+    "dguv"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G211",
+   "area": 5,
+   "term": "DGUV Vorschrift 1",
+   "genus": "die",
+   "leicht": "Unfallverhütungsvorschrift mit Grundregeln für alle Betriebe. Sie regelt zum Beispiel Unterweisung, PSA und Erste Hilfe.",
+   "keys": [
+    "dguv vorschrift 1"
+   ],
+   "ref": "DGUV Vorschrift 1"
+  },
+  {
+   "id": "G212",
+   "area": 5,
+   "term": "DGUV Vorschrift 23",
+   "genus": "die",
+   "leicht": "Die Unfallverhütungsvorschrift für Wach- und Sicherungsdienste. Sie gilt für Unternehmer und Beschäftigte.",
+   "keys": [
+    "dguv vorschrift 23"
+   ],
+   "ref": "DGUV Vorschrift 23"
+  },
+  {
+   "id": "G213",
+   "area": 5,
+   "term": "Diensthund",
+   "genus": "der",
+   "leicht": "Ein Hund, der im Wachdienst arbeitet. Er muss grundsätzlich geprüft sein, und nur ein befähigter Hundeführer darf ihn führen.",
+   "keys": [
+    "diensthund"
+   ],
+   "ref": "§ 12 DGUV Vorschrift 23"
+  },
+  {
+   "id": "G214",
+   "area": 5,
+   "term": "Durchgangsarzt",
+   "genus": "der",
+   "leicht": "Ein besonderer Arzt für Arbeitsunfälle, auch D-Arzt genannt. Die Unfallversicherung hat ihn zugelassen.",
+   "keys": [
+    "durchgangsarzt",
+    "d-arzt"
+   ],
+   "ref": "§ 34 SGB VII"
+  },
+  {
+   "id": "G215",
+   "area": 5,
+   "term": "Erste Hilfe",
+   "genus": "die",
+   "leicht": "Die ersten Maßnahmen bei einem Unfall oder Notfall, bis der Rettungsdienst kommt. Jeder muss helfen, soweit es zumutbar ist.",
+   "keys": [
+    "erste hilfe",
+    "erste-hilfe",
+    "verbandbuch"
+   ],
+   "ref": "§§ 24–26 DGUV Vorschrift 1; § 323c StGB"
+  },
+  {
+   "id": "G216",
+   "area": 5,
+   "term": "Ersthelfer",
+   "genus": "der",
+   "leicht": "Eine ausgebildete Person im Betrieb, die bei Verletzungen Erste Hilfe leistet. Der Unternehmer muss für genug Ersthelfer sorgen.",
+   "keys": [
+    "ersthelfer"
+   ],
+   "ref": "§ 26 DGUV Vorschrift 1"
+  },
+  {
+   "id": "G217",
+   "area": 5,
+   "term": "Gefährdungsbeurteilung",
+   "genus": "die",
+   "leicht": "Der Arbeitgeber prüft, welche Gefahren es am Arbeitsplatz gibt. Dann legt er Schutzmaßnahmen fest.",
+   "keys": [
+    "gefährdungsbeurteilung",
+    "gefährdungen"
+   ],
+   "ref": "§ 5 ArbSchG; § 6 DGUV Vorschrift 23"
+  },
+  {
+   "id": "G218",
+   "area": 5,
+   "term": "gesetzliche Unfallversicherung",
+   "genus": "die",
+   "leicht": "Sie schützt Beschäftigte bei Arbeitsunfällen und Wegeunfällen. Die Beiträge zahlt allein der Arbeitgeber.",
+   "keys": [
+    "unfallversicherung"
+   ],
+   "ref": "§ 150 SGB VII"
+  },
+  {
+   "id": "G219",
+   "area": 5,
+   "term": "Hundeführer",
+   "genus": "der",
+   "leicht": "Eine befähigte Person, die einen geprüften Diensthund führt. Sie muss den Hund sicher beherrschen.",
+   "keys": [
+    "hundeführer"
+   ],
+   "ref": "§ 12 DGUV Vorschrift 23"
+  },
+  {
+   "id": "G220",
+   "area": 5,
+   "term": "Kontrollmeldung",
+   "genus": "die",
+   "leicht": "Du meldest dich in festen Abständen bei der Zentrale. Bleibt die Meldung aus, muss die Zentrale Hilfe schicken.",
+   "keys": [
+    "kontrollmeldung"
+   ],
+   "ref": "DGUV Vorschrift 23"
+  },
+  {
+   "id": "G221",
+   "area": 5,
+   "term": "Mangel",
+   "genus": "der",
+   "leicht": "Ein Fehler oder Schaden an Geräten oder am Arbeitsplatz. Du meldest ihn sofort, wenn du ihn nicht selbst beheben darfst.",
+   "keys": [
+    "mangel",
+    "mängel"
+   ],
+   "ref": "§ 16 DGUV Vorschrift 1"
+  },
+  {
+   "id": "G222",
+   "area": 5,
+   "term": "Personen-Notsignal-Anlage",
+   "genus": "die",
+   "leicht": "Ein Gerät für allein arbeitende Personen. Es sendet bei Gefahr automatisch oder per Knopfdruck einen Alarm an eine Zentrale.",
+   "keys": [
+    "notsignal"
+   ],
+   "ref": "DGUV Regel 112-139"
+  },
+  {
+   "id": "G223",
+   "area": 5,
+   "term": "PSA",
+   "genus": "",
+   "leicht": "Persönliche Schutzausrüstung, zum Beispiel Warnweste, Sicherheitsschuhe und Schutzhandschuhe. Der Arbeitgeber stellt sie kostenlos zur Verfügung.",
+   "keys": [
+    "psa",
+    "schutzausrüstung",
+    "bestimmungsgemäß"
+   ],
+   "ref": "§§ 29, 30 DGUV Vorschrift 1"
+  },
+  {
+   "id": "G224",
+   "area": 5,
+   "term": "SGB VII",
+   "genus": "",
+   "leicht": "Siebtes Buch Sozialgesetzbuch. Es regelt die gesetzliche Unfallversicherung.",
+   "keys": [
+    "sgb vii"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G225",
+   "area": 5,
+   "term": "stabile Seitenlage",
+   "genus": "die",
+   "leicht": "Du legst eine bewusstlose Person auf die Seite, damit sie frei atmen kann. Das machst du, wenn sie normal atmet.",
+   "keys": [
+    "seitenlage",
+    "bewusstlos"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G226",
+   "area": 5,
+   "term": "Unfallanzeige",
+   "genus": "die",
+   "leicht": "Der Unternehmer meldet einen Unfall binnen drei Tagen der Berufsgenossenschaft, wenn jemand mehr als drei Tage arbeitsunfähig ist. Tödliche Unfälle meldet er sofort.",
+   "keys": [
+    "unfallanzeige",
+    "unfall der berufsgenossenschaft"
+   ],
+   "ref": "§ 193 SGB VII"
+  },
+  {
+   "id": "G227",
+   "area": 5,
+   "term": "Unternehmer",
+   "genus": "der",
+   "leicht": "Im Arbeitsschutz der Chef der Firma. Er ist für die Sicherheit seiner Beschäftigten verantwortlich.",
+   "keys": [
+    "unternehmer"
+   ],
+   "ref": "DGUV Vorschrift 1"
+  },
+  {
+   "id": "G228",
+   "area": 5,
+   "term": "Unterweisung",
+   "genus": "die",
+   "leicht": "Der Arbeitgeber erklärt dir Gefahren und Schutzmaßnahmen. Das passiert vor Arbeitsbeginn und danach mindestens einmal im Jahr.",
+   "keys": [
+    "unterweis",
+    "unterwies"
+   ],
+   "ref": "§ 12 ArbSchG; § 4 DGUV Vorschrift 1"
+  },
+  {
+   "id": "G229",
+   "area": 5,
+   "term": "UVV",
+   "genus": "",
+   "leicht": "Unfallverhütungsvorschrift. Sie enthält Regeln, damit bei der Arbeit keine Unfälle passieren.",
+   "keys": [
+    "uvv",
+    "unfallverhütungsvorschrift"
+   ],
+   "ref": "§ 15 SGB VII"
+  },
+  {
+   "id": "G230",
+   "area": 5,
+   "term": "VBG",
+   "genus": "",
+   "leicht": "Verwaltungs-Berufsgenossenschaft. Sie ist die zuständige Unfallversicherung für Wach- und Sicherungsfirmen.",
+   "keys": [
+    "vbg"
+   ],
+   "ref": "§§ 114, 121 SGB VII"
+  },
+  {
+   "id": "G231",
+   "area": 5,
+   "term": "Versicherten",
+   "genus": "die (Pl.)",
+   "leicht": "Personen, die in der gesetzlichen Unfallversicherung versichert sind, vor allem Beschäftigte. Auch sie müssen die Unfallverhütungsvorschriften einhalten.",
+   "keys": [
+    "versicherte"
+   ],
+   "ref": "§§ 2, 15 SGB VII"
+  },
+  {
+   "id": "G232",
+   "area": 5,
+   "term": "Warnkleidung",
+   "genus": "die",
+   "leicht": "Gut sichtbare Kleidung in Leuchtfarben, zum Beispiel eine Warnweste. Du trägst sie bei Arbeiten im Straßenverkehr oder auf Parkplätzen.",
+   "keys": [
+    "warnkleidung",
+    "warnweste"
+   ],
+   "ref": "§§ 29, 30 DGUV Vorschrift 1"
+  },
+  {
+   "id": "G233",
+   "area": 5,
+   "term": "Wegeunfall",
+   "genus": "der",
+   "leicht": "Ein Unfall auf dem direkten Weg zur Arbeit oder nach Hause. Er ist gesetzlich versichert, private Umwege meist nicht.",
+   "keys": [
+    "wegeunf",
+    "weg zur",
+    "weg von der wohnung"
+   ],
+   "ref": "§ 8 Abs. 2 SGB VII"
+  },
+  {
+   "id": "G234",
+   "area": 6,
+   "term": "AGG",
+   "genus": "",
+   "leicht": "Allgemeines Gleichbehandlungsgesetz. Es schützt vor Benachteiligung, zum Beispiel wegen Herkunft, Geschlecht, Religion, Behinderung oder Alter.",
+   "keys": [
+    "gleichbehandlungsgesetz",
+    "dem agg"
+   ],
+   "ref": "§§ 1, 19 AGG"
+  },
+  {
+   "id": "G235",
+   "area": 6,
+   "term": "aktive Zuhören",
+   "genus": "das",
+   "leicht": "Du hörst aufmerksam zu, fragst nach und fasst das Gehörte mit eigenen Worten zusammen. So zeigst du echtes Interesse.",
+   "keys": [
+    "aktiv zuh",
+    "aktiven zuh",
+    "paraphras"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G236",
+   "area": 6,
+   "term": "Appell",
+   "genus": "der",
+   "leicht": "Das will der Sender beim Empfänger erreichen. Beispiel: Sorgen Sie dafür, dass es schneller geht!",
+   "keys": [
+    "appell"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G237",
+   "area": 6,
+   "term": "Assistenzhund",
+   "genus": "der",
+   "leicht": "Ein ausgebildeter Hund, der einem Menschen mit Behinderung hilft, zum Beispiel ein Blindenführhund. Er darf grundsätzlich auch dort hinein, wo Hunde verboten sind.",
+   "keys": [
+    "führhund",
+    "assistenzhund"
+   ],
+   "ref": "§ 12e BGG"
+  },
+  {
+   "id": "G238",
+   "area": 6,
+   "term": "Benachteiligung",
+   "genus": "die",
+   "leicht": "Eine Person wird ohne sachlichen Grund schlechter behandelt als andere. Man sagt auch Diskriminierung.",
+   "keys": [
+    "benachteilig",
+    "diskrimin",
+    "art. 3 abs. 3"
+   ],
+   "ref": "§ 1 AGG; Art. 3 Abs. 3 GG"
+  },
+  {
+   "id": "G239",
+   "area": 6,
+   "term": "Blickkontakt",
+   "genus": "der",
+   "leicht": "Du schaust deinem Gesprächspartner in die Augen. Das zeigt Interesse, kann aber in manchen Kulturen anders wirken.",
+   "keys": [
+    "blickkontakt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G240",
+   "area": 6,
+   "term": "das Gesicht wahren",
+   "genus": "",
+   "leicht": "Das Gegenüber kann nachgeben, ohne sich vor anderen zu schämen. Du bietest ihm einen Ausweg ohne Bloßstellung.",
+   "keys": [
+    "gesicht wahren",
+    "bloßstell",
+    "bloßzustellen"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G241",
+   "area": 6,
+   "term": "Deeskalation",
+   "genus": "die",
+   "leicht": "Du senkst die Spannung in einem Konflikt, zum Beispiel durch Ruhe und Abstand. Je früher, desto besser.",
+   "keys": [
+    "deeskal"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G242",
+   "area": 6,
+   "term": "Du-Botschaft",
+   "genus": "die",
+   "leicht": "Du sprichst über den anderen und machst ihm oft einen Vorwurf. Beispiel: Sie sind rücksichtslos! Das wirkt wie ein Angriff.",
+   "keys": [
+    "du-botschaft",
+    "vorwurf"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G243",
+   "area": 6,
+   "term": "Eigensicherung",
+   "genus": "die",
+   "leicht": "Du schützt dich selbst bei der Arbeit. Deine eigene Sicherheit hat Vorrang, bei Gefahr holst du Unterstützung.",
+   "keys": [
+    "eigensicherung"
+   ],
+   "ref": "DGUV Vorschrift 23"
+  },
+  {
+   "id": "G244",
+   "area": 6,
+   "term": "Einlasskontrolle",
+   "genus": "die",
+   "leicht": "Am Eingang prüfst du, wer hinein darf, zum Beispiel Tickets oder Taschen. Bei privaten Kontrollen braucht es das Einverständnis der Person.",
+   "keys": [
+    "einlass"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G245",
+   "area": 6,
+   "term": "Einverständnis",
+   "genus": "das",
+   "leicht": "Eine Person sagt Ja und ist mit etwas einverstanden. Ohne Einverständnis darfst du sie nicht abtasten.",
+   "keys": [
+    "einverständnis",
+    "zustimmung"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G246",
+   "area": 6,
+   "term": "Erscheinungsbild",
+   "genus": "das",
+   "leicht": "So siehst du aus und so trittst du auf, zum Beispiel Kleidung und Haltung. Ein gepflegtes Erscheinungsbild schafft Vertrauen.",
+   "keys": [
+    "erscheinungsbild",
+    "auftreten"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G247",
+   "area": 6,
+   "term": "Eskalation",
+   "genus": "die",
+   "leicht": "Ein Konflikt wird Schritt für Schritt schlimmer. Glasl beschreibt neun Stufen bis zum gemeinsamen Untergang.",
+   "keys": [
+    "eskalationsmodell",
+    "eskalationsstufe",
+    "eskalieren"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G248",
+   "area": 6,
+   "term": "ethnische Herkunft",
+   "genus": "die",
+   "leicht": "Die Zugehörigkeit zu einem Volk oder einer Kultur, auch die Hautfarbe spielt hier eine Rolle. Niemand darf deswegen benachteiligt werden.",
+   "keys": [
+    "ethnische",
+    "hautfarbe"
+   ],
+   "ref": "§ 1 AGG"
+  },
+  {
+   "id": "G249",
+   "area": 6,
+   "term": "Eustress / Distress",
+   "genus": "der",
+   "leicht": "Eustress ist positiver Stress, der dich antreibt. Distress ist negativer Stress, der dich belastet.",
+   "keys": [
+    "eustress",
+    "distress"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G250",
+   "area": 6,
+   "term": "geschlossene Frage",
+   "genus": "die",
+   "leicht": "Auf diese Frage antwortet man mit Ja oder Nein. Beispiel: Ist das Ihre Tasche?",
+   "keys": [
+    "geschlossene frage"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G251",
+   "area": 6,
+   "term": "Gestik",
+   "genus": "die",
+   "leicht": "Bewegungen mit Händen und Armen beim Sprechen. Auch sie senden eine Botschaft.",
+   "keys": [
+    "gestik",
+    "gesten"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G252",
+   "area": 6,
+   "term": "Gruppendruck",
+   "genus": "der",
+   "leicht": "Die Gruppe beeinflusst, wie sich der Einzelne verhält. In der Gruppe sinken oft die Hemmungen.",
+   "keys": [
+    "gruppendruck",
+    "hemmschwelle"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G253",
+   "area": 6,
+   "term": "Halo-Effekt",
+   "genus": "der",
+   "leicht": "Ein Wahrnehmungsfehler: Ein auffälliges Merkmal bestimmt den ganzen Eindruck. Beispiel: Ein teurer Anzug wirkt ehrlich.",
+   "keys": [
+    "halo-effekt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G254",
+   "area": 6,
+   "term": "Handlungsalternative",
+   "genus": "die",
+   "leicht": "Du gibst dem Gegenüber eine Wahl zwischen erlaubten Möglichkeiten. Dann fühlt es sich weniger gezwungen.",
+   "keys": [
+    "handlungsalternative",
+    "wahlmöglichkeit"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G255",
+   "area": 6,
+   "term": "hörgeschädigt",
+   "genus": "",
+   "leicht": "Eine Person hört schlecht oder gar nicht. Du sprichst deutlich, schaust sie an oder schreibst etwas auf.",
+   "keys": [
+    "hörgeschädigt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G256",
+   "area": 6,
+   "term": "Ich-Botschaft",
+   "genus": "die",
+   "leicht": "Du sprichst über deine eigene Wahrnehmung und dein Gefühl, ohne Vorwurf. Beispiel: Ich mache mir Sorgen, weil sich jemand verletzen könnte.",
+   "keys": [
+    "ich-botschaft"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G257",
+   "area": 6,
+   "term": "interkulturelle Kompetenz",
+   "genus": "die",
+   "leicht": "Du gehst mit Menschen aus anderen Kulturen respektvoll und erfolgreich um. Du akzeptierst Unterschiede und prüfst dein eigenes Verhalten.",
+   "keys": [
+    "interkulturell"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G258",
+   "area": 6,
+   "term": "Jugendliche",
+   "genus": "der",
+   "leicht": "Eine Person von 14 bis 17 Jahren. Für Jugendliche gilt im Strafrecht das Jugendgerichtsgesetz.",
+   "keys": [
+    "jugendliche"
+   ],
+   "ref": "§ 1 JGG"
+  },
+  {
+   "id": "G259",
+   "area": 6,
+   "term": "Kommunikation",
+   "genus": "die",
+   "leicht": "Menschen tauschen Informationen aus, mit Worten oder ohne Worte. Man kann nicht nicht kommunizieren.",
+   "keys": [
+    "kommuni"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G260",
+   "area": 6,
+   "term": "Konflikt",
+   "genus": "der",
+   "leicht": "Unterschiedliche Interessen, Ziele oder Bedürfnisse treffen aufeinander. Sie passen scheinbar nicht zusammen.",
+   "keys": [
+    "konflikt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G261",
+   "area": 6,
+   "term": "Körpersprache",
+   "genus": "die",
+   "leicht": "Dein Körper zeigt etwas ohne Worte, zum Beispiel durch Haltung, Hände und Blick. Offene Hände wirken nicht bedrohlich.",
+   "keys": [
+    "körpersprache",
+    "körperhaltung"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G262",
+   "area": 6,
+   "term": "Kundenorientierung",
+   "genus": "die",
+   "leicht": "Du richtest dein Verhalten an den berechtigten Wünschen von Auftraggeber, Besuchern und Beschäftigten aus. Du bist freundlich, hilfst und informierst.",
+   "keys": [
+    "kundenorientier"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G263",
+   "area": 6,
+   "term": "Menschen mit Behinderung",
+   "genus": "die (Pl.)",
+   "leicht": "Menschen mit einer dauerhaften körperlichen, geistigen oder seelischen Einschränkung. Du sprichst sie direkt an und bietest Hilfe an, ohne sie aufzudrängen.",
+   "keys": [
+    "behinderung"
+   ],
+   "ref": "§ 1 AGG; Art. 3 Abs. 3 GG"
+  },
+  {
+   "id": "G264",
+   "area": 6,
+   "term": "Mimik",
+   "genus": "die",
+   "leicht": "Die Bewegungen im Gesicht, zum Beispiel Lächeln oder Stirnrunzeln. Sie zeigen Gefühle.",
+   "keys": [
+    "mimik"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G265",
+   "area": 6,
+   "term": "nonverbale Kommunikation",
+   "genus": "die",
+   "leicht": "Verständigung ohne Worte. Beispiele sind Mimik, Gestik, Körperhaltung und Abstand.",
+   "keys": [
+    "nonverbal"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G266",
+   "area": 6,
+   "term": "offene Frage",
+   "genus": "die",
+   "leicht": "Eine Frage mit einem W-Wort, zum Beispiel: Was ist passiert? Man kann sie nicht nur mit Ja oder Nein beantworten.",
+   "keys": [
+    "offene frage",
+    "w-frage"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G267",
+   "area": 6,
+   "term": "Panik",
+   "genus": "die",
+   "leicht": "Große Angst, bei der Menschen kopflos flüchten. Sie überträgt sich in einer Menschenmenge schnell auf andere.",
+   "keys": [
+    "panik"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G268",
+   "area": 6,
+   "term": "Rückmeldung",
+   "genus": "die",
+   "leicht": "Der Empfänger zeigt dem Sender, wie er die Nachricht verstanden hat. Man sagt auch Feedback.",
+   "keys": [
+    "rückmeldung",
+    "feedback"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G269",
+   "area": 6,
+   "term": "Sachinhalt",
+   "genus": "der",
+   "leicht": "Die reine Information einer Nachricht, also die Fakten. Beispiel: Vor dem Eingang warten viele Menschen.",
+   "keys": [
+    "sachinhalt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G270",
+   "area": 6,
+   "term": "Selbstkundgabe",
+   "genus": "die",
+   "leicht": "Der Sender zeigt etwas über sich selbst, zum Beispiel seine Gefühle. Man sagt auch Selbstoffenbarung.",
+   "keys": [
+    "selbstkundgabe",
+    "selbstoffenbarung"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G271",
+   "area": 6,
+   "term": "Sender-Empfänger-Modell",
+   "genus": "das",
+   "leicht": "Ein Sender schickt eine Nachricht, ein Empfänger nimmt sie auf und deutet sie. Dabei kann es Missverständnisse geben.",
+   "keys": [
+    "sender"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G272",
+   "area": 6,
+   "term": "Sicherheitsabstand",
+   "genus": "der",
+   "leicht": "Du hältst mehr als eine Armlänge Abstand zu einer aufgebrachten Person. So hast du Zeit zum Reagieren.",
+   "keys": [
+    "abstand",
+    "distanz"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G273",
+   "area": 6,
+   "term": "Stereotyp",
+   "genus": "das",
+   "leicht": "Ein vereinfachtes Bild von einer Gruppe von Menschen. Man glaubt, alle in der Gruppe sind gleich.",
+   "keys": [
+    "stereotyp"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G274",
+   "area": 6,
+   "term": "Stress",
+   "genus": "der",
+   "leicht": "Körper und Kopf reagieren auf Druck oder Gefahr. Puls und Blutdruck steigen, der Blick wird eng.",
+   "keys": [
+    "stress",
+    "tunnelblick",
+    "nachsorge"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G275",
+   "area": 6,
+   "term": "Vier-Seiten-Modell",
+   "genus": "das",
+   "leicht": "Jede Nachricht hat vier Seiten: Sachinhalt, Selbstkundgabe, Beziehung und Appell. Das Modell ist von Schulz von Thun.",
+   "keys": [
+    "vier-seiten",
+    "vier seiten",
+    "schulz von thun"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G276",
+   "area": 6,
+   "term": "Vorurteil",
+   "genus": "das",
+   "leicht": "Eine feste Meinung über eine Person oder Gruppe, ohne sie zu prüfen. Vorurteile können zu unfairer Behandlung führen.",
+   "keys": [
+    "vorurteil"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G277",
+   "area": 6,
+   "term": "Wahrnehmung",
+   "genus": "die",
+   "leicht": "Du nimmst etwas mit deinen Sinnen auf und deutest es. Sie kann falsch sein, zum Beispiel wegen Stress oder Müdigkeit.",
+   "keys": [
+    "wahrnehm",
+    "wahrgenommen"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G278",
+   "area": 6,
+   "term": "Wortführer",
+   "genus": "der",
+   "leicht": "Die Person, die in einer Gruppe spricht und die anderen beeinflusst. Du sprichst sie ruhig und respektvoll an.",
+   "keys": [
+    "wortführer"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G279",
+   "area": 7,
+   "term": "Außenhautüberwachung",
+   "genus": "die",
+   "leicht": "Melder an Türen, Fenstern und Wänden eines Gebäudes. Sie melden schon den Versuch, einzudringen.",
+   "keys": [
+    "außenhaut"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G280",
+   "area": 7,
+   "term": "biometrische Merkmal",
+   "genus": "das",
+   "leicht": "Ein Körpermerkmal, an dem man eine Person erkennt. Beispiele sind Fingerabdruck, Gesicht oder Iris.",
+   "keys": [
+    "biometrisch"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G281",
+   "area": 7,
+   "term": "BMA",
+   "genus": "",
+   "leicht": "Brandmeldeanlage. Sie erkennt Brände und meldet sie, zum Beispiel an die Feuerwehr.",
+   "keys": [
+    "brandmeldeanlage"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G282",
+   "area": 7,
+   "term": "Brandklasse",
+   "genus": "die",
+   "leicht": "Einteilung der Brände nach dem brennenden Stoff: A fest, B flüssig, C Gas, D Metall, F Speisefett. Danach wählst du den Feuerlöscher.",
+   "keys": [
+    "brandklasse",
+    "klasse b",
+    "klasse d",
+    "fettbrand"
+   ],
+   "ref": "DIN EN 2"
+  },
+  {
+   "id": "G283",
+   "area": 7,
+   "term": "Brandschutzordnung",
+   "genus": "die",
+   "leicht": "Regeln zum Brandschutz in einem Gebäude, in drei Teilen. Teil A ist ein Aushang für alle Personen.",
+   "keys": [
+    "brandschutzordnung"
+   ],
+   "ref": "DIN 14096"
+  },
+  {
+   "id": "G284",
+   "area": 7,
+   "term": "EMA",
+   "genus": "",
+   "leicht": "Einbruchmeldeanlage. Sie meldet, wenn jemand unbefugt in ein Gebäude oder einen Raum eindringt.",
+   "keys": [
+    "einbruchmeldeanlage"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G285",
+   "area": 7,
+   "term": "Fallenüberwachung",
+   "genus": "die",
+   "leicht": "Melder an Stellen, an denen ein Täter sehr wahrscheinlich vorbeigeht. Beispiele sind Flure oder Treppen.",
+   "keys": [
+    "fallenüberwachung"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G286",
+   "area": 7,
+   "term": "Falschalarm",
+   "genus": "der",
+   "leicht": "Ein Alarm ohne echte Gefahr, zum Beispiel durch Bedienfehler oder einen defekten Melder. Du nimmst trotzdem jeden Alarm zuerst ernst.",
+   "keys": [
+    "falschalarm",
+    "fehlalarm"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G287",
+   "area": 7,
+   "term": "Feuerlöscher",
+   "genus": "der",
+   "leicht": "Ein Gerät zum Löschen kleiner Brände. Du greifst das Feuer mit dem Wind an.",
+   "keys": [
+    "feuerlöscher",
+    "erstick"
+   ],
+   "ref": "DIN EN 3"
+  },
+  {
+   "id": "G288",
+   "area": 7,
+   "term": "Feuerwehrschlüsseldepot (FSD)",
+   "genus": "das",
+   "leicht": "Ein kleiner Tresor außen am Gebäude mit einem Objektschlüssel. Bei Brandalarm kommt die Feuerwehr so ohne Gewalt hinein.",
+   "keys": [
+    "feuerwehrschlüsseldepot",
+    "fsd"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G289",
+   "area": 7,
+   "term": "Flucht- und Rettungsweg",
+   "genus": "der",
+   "leicht": "Ein Weg, auf dem Menschen im Notfall schnell nach draußen kommen. Er muss immer frei bleiben.",
+   "keys": [
+    "fluchtweg",
+    "rettungsweg"
+   ],
+   "ref": "ASR A2.3"
+  },
+  {
+   "id": "G290",
+   "area": 7,
+   "term": "Gefahrenmeldeanlage (GMA)",
+   "genus": "die",
+   "leicht": "Oberbegriff für Anlagen, die Gefahren erkennen und melden. Beispiele sind EMA, ÜMA und BMA.",
+   "keys": [
+    "gefahrenmeldeanlage"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G291",
+   "area": 7,
+   "term": "Generalhauptschlüssel",
+   "genus": "der",
+   "leicht": "Ein Schlüssel, der alle Schlösser einer Schließanlage öffnet. Hauptschlüssel öffnen nur eine Gruppe von Türen.",
+   "keys": [
+    "generalhauptschlüssel"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G292",
+   "area": 7,
+   "term": "Handfeuermelder",
+   "genus": "der",
+   "leicht": "Ein meist roter Melder an der Wand. Du löst ihn von Hand aus, wenn du einen Brand entdeckst.",
+   "keys": [
+    "handfeuermelder"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G293",
+   "area": 7,
+   "term": "Kohlendioxid (CO2)",
+   "genus": "das",
+   "leicht": "Ein Gas zum Löschen, zum Beispiel bei elektronischen Geräten. In kleinen Räumen besteht Erstickungsgefahr.",
+   "keys": [
+    "kohlendioxid",
+    "co2"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G294",
+   "area": 7,
+   "term": "Magnetkontakt",
+   "genus": "der",
+   "leicht": "Ein Melder an Türen und Fenstern. Er meldet, wenn jemand die Tür oder das Fenster öffnet.",
+   "keys": [
+    "magnetkontakt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G295",
+   "area": 7,
+   "term": "mechanische Sicherung",
+   "genus": "die",
+   "leicht": "Bauteile wie Gitter, Schlösser und einbruchhemmende Türen. Sie halten Täter auf und verzögern das Eindringen.",
+   "keys": [
+    "mechanische",
+    "widerstand"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G296",
+   "area": 7,
+   "term": "Melder",
+   "genus": "der",
+   "leicht": "Ein Gerät, das eine Gefahr erkennt, zum Beispiel Rauch, Wärme oder Bewegung. Es gibt die Meldung an die Anlage weiter.",
+   "keys": [
+    "melder"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G297",
+   "area": 7,
+   "term": "Notausgang",
+   "genus": "der",
+   "leicht": "Eine Tür für den Notfall. Sie muss frei bleiben und sich von innen jederzeit leicht öffnen lassen.",
+   "keys": [
+    "notausg"
+   ],
+   "ref": "ASR A2.3"
+  },
+  {
+   "id": "G298",
+   "area": 7,
+   "term": "Notruf",
+   "genus": "der",
+   "leicht": "Ein Anruf bei 110 (Polizei) oder 112 (Feuerwehr und Rettungsdienst). Du sagst, wo und was passiert ist, und wartest auf Rückfragen.",
+   "keys": [
+    "notruf",
+    "rettungsdienst"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G299",
+   "area": 7,
+   "term": "NSL",
+   "genus": "",
+   "leicht": "Notruf- und Serviceleitstelle. Diese Stelle ist immer besetzt, empfängt Alarme und leitet Maßnahmen ein.",
+   "keys": [
+    "nsl",
+    "serviceleitstelle"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G300",
+   "area": 7,
+   "term": "PIR-Melder",
+   "genus": "der",
+   "leicht": "Passiv-Infrarot-Bewegungsmelder. Er erkennt die Wärme von Menschen, die sich bewegen.",
+   "keys": [
+    "passiv-infrarot",
+    "(pir)",
+    "pir-melder"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G301",
+   "area": 7,
+   "term": "Rauchmelder",
+   "genus": "der",
+   "leicht": "Ein automatischer Brandmelder, der Rauch erkennt. Er meldet Brände schon sehr früh.",
+   "keys": [
+    "rauchmelder"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G302",
+   "area": 7,
+   "term": "scharf / unscharf",
+   "genus": "",
+   "leicht": "Scharf: Die Einbruchmeldeanlage löst bei einer Meldung Alarm aus. Unscharf: Einbruchmeldungen lösen keinen Alarm aus.",
+   "keys": [
+    "scharf geschaltet",
+    "scharfen zustand",
+    "unscharf",
+    "scharf schalten"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G303",
+   "area": 7,
+   "term": "Schließanlage",
+   "genus": "die",
+   "leicht": "Alle Schlösser und Schlüssel eines Gebäudes, die zusammen geplant sind. Ein verlorener Objektschlüssel ist ein großes Risiko.",
+   "keys": [
+    "schließanlage",
+    "objektschlüssel"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G304",
+   "area": 7,
+   "term": "stille Alarm",
+   "genus": "der",
+   "leicht": "Der Alarm ist vor Ort nicht hörbar. Er geht direkt an eine Stelle, die Hilfe holt.",
+   "keys": [
+    "stiller alarm",
+    "stille alarm"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G305",
+   "area": 7,
+   "term": "Täuschungsalarm",
+   "genus": "der",
+   "leicht": "Ein Melder reagiert auf etwas, das der Gefahr ähnlich ist. Beispiel: Ein Rauchmelder meldet Wasserdampf.",
+   "keys": [
+    "täuschungsalarm"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G306",
+   "area": 7,
+   "term": "ÜMA",
+   "genus": "",
+   "leicht": "Überfallmeldeanlage. Bei einem Überfall löst man sie meist von Hand aus, oft als stillen Alarm.",
+   "keys": [
+    "überfallmeldeanlage",
+    "üma"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G307",
+   "area": 7,
+   "term": "Verbrennungsdreieck",
+   "genus": "das",
+   "leicht": "Für ein Feuer braucht man drei Dinge gleichzeitig: brennbaren Stoff, Sauerstoff und Zündenergie. Fehlt eines, geht das Feuer aus.",
+   "keys": [
+    "verbrennungsdreieck",
+    "zündenergie"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G308",
+   "area": 7,
+   "term": "Vereinzelungsanlage",
+   "genus": "die",
+   "leicht": "Ein Drehkreuz oder eine Schleuse. Sie lässt pro Berechtigung nur eine Person durch.",
+   "keys": [
+    "vereinzelung"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G309",
+   "area": 7,
+   "term": "Verschlussüberwachung",
+   "genus": "die",
+   "leicht": "Ein Melder prüft, ob eine Tür wirklich abgeschlossen ist. Ein Beispiel ist der Riegelkontakt.",
+   "keys": [
+    "verschlussüberwachung",
+    "riegelkontakt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G310",
+   "area": 7,
+   "term": "Wächterkontrollsystem",
+   "genus": "das",
+   "leicht": "Ein System speichert beim Rundgang, wann du welche Kontrollpunkte erreicht hast. So kann man Rundgänge nachweisen.",
+   "keys": [
+    "wächterkontroll",
+    "kontrollpunkt"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G311",
+   "area": 7,
+   "term": "Wärmemelder",
+   "genus": "der",
+   "leicht": "Ein automatischer Brandmelder für hohe Temperaturen oder schnellen Temperaturanstieg. Er passt gut in Küchen.",
+   "keys": [
+    "wärmemelder"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G312",
+   "area": 7,
+   "term": "Zutrittskontrolle",
+   "genus": "die",
+   "leicht": "Ein System prüft, wer einen Bereich betreten darf. Das geht mit Wissen (PIN), Besitz (Karte) oder Körpermerkmalen.",
+   "keys": [
+    "zutrittskontroll"
+   ],
+   "ref": ""
+  },
+  {
+   "id": "G313",
+   "area": 7,
+   "term": "Zwangsläufigkeit",
+   "genus": "die",
+   "leicht": "Schutz vor Bedienfehlern bei der EMA. Du kannst nur scharf schalten, wenn alle Melder in Ruhe sind, und betrittst den Bereich nicht aus Versehen.",
+   "keys": [
+    "zwangsläufigkeit"
+   ],
+   "ref": ""
+  }
+ ]
+}
