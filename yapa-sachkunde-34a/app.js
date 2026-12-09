@@ -34,6 +34,27 @@
     a.questions.forEach(function (q) { q.area = a.area; Q[q.id] = q; ALL.push(q); });
   });
 
+  // ---------- Glossar (Leichtes Deutsch + 8 Sprachen) ----------
+  var LANGS = [
+    { k: "en", name: "Englisch", own: "English" },
+    { k: "fr", name: "Französisch", own: "Français" },
+    { k: "tr", name: "Türkisch", own: "Türkçe" },
+    { k: "ar", name: "Arabisch", own: "العربية", rtl: true },
+    { k: "fa", name: "Farsi", own: "فارسی", rtl: true },
+    { k: "es", name: "Spanisch", own: "Español" },
+    { k: "ps", name: "Paschtu", own: "پښتو", rtl: true },
+    { k: "bg", name: "Bulgarisch", own: "Български" }
+  ];
+  var GLOSS = (window.GLOSSAR && window.GLOSSAR.terms) || [];
+  function qText(q) { return (q.q + " " + q.options.join(" ") + " " + q.explain).toLowerCase(); }
+  function termsIn(text) { return GLOSS.filter(function (t) { return t.keys.some(function (k) { return text.indexOf(k) >= 0; }); }); }
+  var moduleTermsCache = {};
+  function moduleTerms(n) {
+    if (!moduleTermsCache[n]) moduleTermsCache[n] = termsIn(TESTS[n - 1].map(function (it) { return qText(Q[it.id]); }).join(" \n "))
+      .sort(function (a, b) { return a.term.localeCompare(b.term, "de"); });
+    return moduleTermsCache[n];
+  }
+
   // ---------- Zufall (deterministisch für Tests) ----------
   function rng(seed) {
     var s = seed >>> 0;
@@ -88,6 +109,42 @@
   var app = document.getElementById("app");
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function paras(t) { return String(t || "").split(/\n\s*\n/).map(function (p) { return "<p>" + esc(p.trim()).replace(/\n/g, "<br>") + "</p>"; }).join(""); }
+  function langOf(k) { for (var i = 0; i < LANGS.length; i++) if (LANGS[i].k === k) return LANGS[i]; return LANGS[0]; }
+  function curLang() { return langOf(S.lang || "en"); }
+  function langSelect() {
+    return '<label class="small langsel"><span>Sprache:</span> <select id="lang">' + LANGS.map(function (l) {
+      return '<option value="' + l.k + '"' + (l.k === curLang().k ? " selected" : "") + ">" + esc(l.name + " – " + l.own) + "</option>";
+    }).join("") + '<option value="all"' + (S.lang === "all" ? " selected" : "") + ">Alle Sprachen</option></select></label>";
+  }
+  function trBlock(t, l) {
+    var x = t.tr && t.tr[l.k];
+    if (!x) return "";
+    return '<div class="trans" lang="' + l.k + '" dir="' + (l.rtl ? "rtl" : "ltr") + '"><span class="pill lang">' + esc(l.own) + "</span> <b>" + esc(x.t) + "</b> – " + esc(x.d) + "</div>";
+  }
+  function glossCard(t) {
+    var langs = S.lang === "all" ? LANGS : [curLang()];
+    return '<div class="gterm" data-s="' + esc((t.term + " " + t.leicht).toLowerCase()) + '"><div class="row"><b class="gword">' + (t.genus ? '<span class="muted">' + esc(t.genus) + "</span> " : "") + esc(t.term) + "</b>" +
+      '<button class="say" data-say="' + esc(t.term) + '" title="Aussprache anhören" aria-label="' + esc(t.term) + ' anhören">▶</button><div class="spacer"></div><span class="pill">SG ' + t.area + "</span></div>" +
+      '<div class="leicht"><span class="pill ok">Leichtes Deutsch</span> ' + esc(t.leicht) + "</div>" +
+      langs.map(function (l) { return trBlock(t, l); }).join("") +
+      (t.ref ? '<div class="small muted">' + esc(t.ref) + "</div>" : "") + "</div>";
+  }
+  function sayDe(text) {
+    if (!window.speechSynthesis) return;
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text); u.lang = "de-DE"; u.rate = 0.9;
+    var de = speechSynthesis.getVoices().filter(function (x) { return /^de/i.test(x.lang); })[0]; if (de) u.voice = de;
+    speechSynthesis.speak(u);
+  }
+  function bindGloss(redraw) {
+    on("#lang", "change", function () { S.lang = this.value; save(); redraw(); });
+    on("[data-say]", "click", function () { sayDe(this.getAttribute("data-say")); });
+    on("#gsearch", "input", function () {
+      var v = this.value.trim().toLowerCase(), shown = 0;
+      app.querySelectorAll(".gterm").forEach(function (el) { var ok = !v || el.getAttribute("data-s").indexOf(v) >= 0 || el.textContent.toLowerCase().indexOf(v) >= 0; el.style.display = ok ? "" : "none"; if (ok) shown++; });
+      var c = document.getElementById("gcount"); if (c) c.textContent = shown + " Begriffe";
+    });
+  }
   function areaOf(n) { for (var i = 0; i < BANK.length; i++) if (BANK[i].area === n) return BANK[i]; return null; }
   function sameSet(a, b) { if (a.length !== b.length) return false; var x = a.slice().sort(), y = b.slice().sort(); for (var i = 0; i < x.length; i++) if (x[i] !== y[i]) return false; return true; }
   function pct(a, b) { return b ? Math.round(100 * a / b) : 0; }
@@ -281,6 +338,10 @@
     var pool, title;
     if (key === "alle") { pool = ALL; title = "Gemischtes Training"; }
     else if (key === "fehler") { pool = Object.keys(S.wrong).map(function (id) { return Q[id]; }).filter(Boolean); title = "Fehlertraining"; }
+    else if (/^t\d+$/.test(key)) {
+      var tn = +key.slice(1); if (!(tn >= 1 && tn <= CFG.tests)) return notFound();
+      return runPractice(key, TESTS[tn - 1].map(function (it) { return { q: Q[it.id], order: it.order }; }), "Übungsmodus Test " + tn, "#modul-" + tn, "tests");
+    }
     else { var a = areaOf(+key); if (!a) return notFound(); pool = a.questions; title = "Üben: " + SHORT[a.area]; }
     if (!pool.length) {
       view('<div class="card empty"><h2>Keine Fragen vorhanden</h2><p class="muted">Deine Fehlerliste ist leer. Super!</p><a class="btn" href="#lernen">Zum Training</a></div>', key === "fehler" ? "fehler" : "lernen");
@@ -292,21 +353,26 @@
       return w(x) - w(y);
     });
     var list = weighted.slice(0, Math.min(CFG.practiceSize, pool.length)).map(function (q) { return { q: q, order: shuffle([0, 1, 2, 3]) }; });
+    runPractice(key, list, title, key === "fehler" ? "#fehler" : key === "alle" ? "#lernen" : "#lernen-" + key, key === "fehler" ? "fehler" : "lernen");
+  }
+
+  function runPractice(key, list, title, back, nav) {
     var idx = 0, right = 0, sel = [], checked = false;
+    var isModule = /^t\d+$/.test(key);
 
     function draw() {
       var it = list[idx], q = it.q;
       var ok = checked ? sameSet(sel, q.correct) : null;
-      var html = '<div class="exam-head"><a href="' + (key === "fehler" ? "#fehler" : key === "alle" ? "#lernen" : "#lernen-" + key) + '" class="small">← Zurück</a><div class="spacer"></div>' +
+      var html = '<div class="exam-head"><a href="' + back + '" class="small">← Zurück</a><div class="spacer"></div>' +
         '<span class="pill">' + esc(title) + '</span><span class="pill ok">' + right + " richtig</span></div>" +
         '<div class="bar" style="margin-bottom:12px"><span style="width:' + pct(idx + (checked ? 1 : 0), list.length) + '%"></span></div>' +
         '<div class="card qcard"><div class="meta"><strong>Frage ' + (idx + 1) + " / " + list.length + '</strong><span class="pill">Sachgebiet ' + q.area + "</span>" + hint(q) + "</div>" +
         '<div class="qtext">' + esc(q.q) + "</div>" + renderOptions(q, it.order, sel, checked) +
-        (checked ? explainBox(q, ok) : "") +
+        (checked ? explainBox(q, ok) + qTerms(q) : "") +
         '<div class="exam-foot">' + (checked
           ? '<button class="btn orange" id="next">' + (idx === list.length - 1 ? "Auswertung" : "Nächste Frage →") + "</button>"
           : '<button class="btn" id="check"' + (sel.length ? "" : " disabled") + ">Antwort prüfen</button>") + "</div></div>";
-      view(html, key === "fehler" ? "fehler" : "lernen");
+      view(html, nav);
       on(".opt", "click", function () { if (checked) return; sel = toggle(sel, +this.getAttribute("data-orig"), q); draw(); });
       on("#check", "click", function () {
         checked = true; var good = sameSet(sel, q.correct); if (good) right++; track(q.id, good); save(); draw();
@@ -320,10 +386,82 @@
       view('<div class="card empty"><h1>' + (p >= 50 ? "Gut gemacht!" : "Weiter üben!") + "</h1>" +
         '<div class="ring" style="--p:' + p + ";--c:" + (p >= 50 ? "var(--ok)" : "var(--bad)") + ';margin:14px auto"><div>' + p + " %</div></div>" +
         "<p>" + right + " von " + list.length + " Fragen richtig.</p>" +
-        '<div class="row" style="justify-content:center"><button class="btn orange" id="again">Neue Runde</button>' +
-        (Object.keys(S.wrong).length ? '<a class="btn" href="#ueben-fehler">Fehler wiederholen</a>' : "") +
-        '<a class="btn ghost" href="#lernen">Trainingsseiten</a></div></div>', key === "fehler" ? "fehler" : "lernen");
+        '<div class="row" style="justify-content:center">' +
+        (isModule ? '<a class="btn orange" href="#test-' + key.slice(1) + '">Jetzt Test ' + key.slice(1) + ' schreiben</a><button class="btn" id="again">Übung wiederholen</button><a class="btn ghost" href="#modul-' + key.slice(1) + '">Zum Modul</a>'
+          : '<button class="btn orange" id="again">Neue Runde</button>' + (Object.keys(S.wrong).length ? '<a class="btn" href="#ueben-fehler">Fehler wiederholen</a>' : "") + '<a class="btn ghost" href="#lernen">Trainingsseiten</a>') +
+        "</div></div>", nav);
       on("#again", "click", function () { pagePractice(key); });
+    }
+    draw();
+  }
+
+  function qTerms(q) {
+    var ts = termsIn(qText(q)); if (!ts.length) return "";
+    var l = curLang();
+    return '<details class="qterms"><summary>Begriffe in dieser Frage (' + ts.length + ") – Leichtes Deutsch und " + esc(l.name) + "</summary>" +
+      ts.map(function (t) { return '<div class="qt"><b>' + esc(t.term) + "</b>: " + esc(t.leicht) + trBlock(t, l) + "</div>"; }).join("") + "</details>";
+  }
+
+  // ---------- Trainingsmodul je Test ----------
+  function pageModule(n) {
+    if (!(n >= 1 && n <= CFG.tests)) return notFound();
+    var terms = moduleTerms(n), r = S.tests[n];
+    var byArea = {}; TESTS[n - 1].forEach(function (it) { var a = Q[it.id].area; byArea[a] = (byArea[a] || 0) + 1; });
+    function draw() {
+      var html = '<a href="#tests" class="small no-print">← Alle Tests</a><h1>Trainingsmodul zu Test ' + n + "</h1>" +
+        '<p class="muted">Bereite dich gezielt auf Test ' + n + " vor. Lerne zuerst die Fachbegriffe, wiederhole sie mit Lernkarten und übe dann alle " + TESTS[n - 1].length + " Fragen mit Lösung. Danach schreibst du den Test unter Prüfungsbedingungen.</p>" +
+        '<div class="steps no-print"><a class="step" href="#modul-' + n + '" data-jump="glossar"><b>1</b><span>Glossar<br><small>' + terms.length + ' Begriffe</small></span></a>' +
+        '<a class="step" href="#modulkarten-' + n + '"><b>2</b><span>Lernkarten<br><small>Begriffe wiederholen</small></span></a>' +
+        '<a class="step" href="#modulueben-' + n + '"><b>3</b><span>Übungsmodus<br><small>' + TESTS[n - 1].length + ' Fragen mit Lösung</small></span></a>' +
+        '<a class="step orange" href="#test-' + n + '"><b>4</b><span>Test ' + n + "<br><small>" + (r ? "Bestwert " + r.best + " %" : testMinutes(TESTS[n - 1].length) + " Minuten") + "</small></span></a></div>" +
+        '<div class="card small" style="margin:12px 0"><strong>Inhalt von Test ' + n + ":</strong> " + Object.keys(byArea).sort().map(function (a) { return esc(SHORT[a]) + " (" + byArea[a] + ")"; }).join(" · ") + "</div>" +
+        '<h2 id="glossar">Glossar zu Test ' + n + "</h2>" +
+        '<div class="row no-print" style="margin-bottom:10px">' + langSelect() + '<input id="gsearch" type="search" placeholder="Begriff suchen …" aria-label="Begriff suchen"><span class="small muted" id="gcount">' + terms.length + ' Begriffe</span><div class="spacer"></div><button class="btn sm ghost" onclick="window.print()">Glossar drucken</button></div>' +
+        '<div class="gloss">' + terms.map(glossCard).join("") + "</div>" +
+        '<div class="row no-print" style="margin-top:16px"><a class="btn" href="#modulkarten-' + n + '">Weiter: Lernkarten</a><a class="btn orange" href="#modulueben-' + n + '">Übungsmodus starten</a></div>';
+      view(html, "tests");
+      bindGloss(draw);
+      on("[data-jump]", "click", function (e) { e.preventDefault(); var el = document.getElementById(this.getAttribute("data-jump")); if (el) el.scrollIntoView({ behavior: "smooth" }); });
+    }
+    draw();
+  }
+
+  function pageModuleCards(n) {
+    if (!(n >= 1 && n <= CFG.tests)) return notFound();
+    var terms = shuffle(moduleTerms(n)), i = 0;
+    function draw() {
+      if (!terms.length) { view('<p class="empty">Keine Lernkarten vorhanden.</p>', "tests"); return; }
+      var t = terms[i], l = curLang(), langs = S.lang === "all" ? LANGS : [l];
+      view('<a href="#modul-' + n + '" class="small">← Zum Trainingsmodul</a><h1>Lernkarten zu Test ' + n + "</h1>" +
+        '<div class="row" style="margin-bottom:10px"><span class="muted">Karte ' + (i + 1) + " von " + terms.length + '. Tippe auf die Karte, um sie umzudrehen.</span><div class="spacer"></div>' + langSelect() + "</div>" +
+        '<div class="flash wide" id="fc"><div class="flash-inner"><div class="flash-face flash-front">' + (t.genus ? '<small style="opacity:.7">' + esc(t.genus) + "</small>&nbsp;" : "") + esc(t.term) + '</div><div class="flash-face flash-back"><div><p><b>Leichtes Deutsch:</b> ' + esc(t.leicht) + "</p>" + langs.map(function (x) { return trBlock(t, x); }).join("") + "</div></div></div></div>" +
+        '<div class="row" style="justify-content:center;margin-top:16px"><button class="btn ghost" id="prev"' + (i === 0 ? " disabled" : "") + '>← Zurück</button><button class="btn ghost" id="say">▶ Anhören</button><button class="btn" id="flip">Umdrehen</button><button class="btn orange" id="next">' + (i === terms.length - 1 ? "Neu mischen" : "Weiter →") + "</button></div>" +
+        '<div class="row" style="justify-content:center;margin-top:16px"><a class="btn sm orange" href="#modulueben-' + n + '">Weiter: Übungsmodus</a></div>', "tests");
+      var fc = document.getElementById("fc");
+      fc.addEventListener("click", function () { fc.classList.toggle("flipped"); });
+      on("#flip", "click", function () { fc.classList.toggle("flipped"); });
+      on("#say", "click", function () { sayDe(t.term); });
+      on("#prev", "click", function () { if (i > 0) { i--; draw(); } });
+      on("#next", "click", function () { if (i < terms.length - 1) i++; else { terms = shuffle(terms); i = 0; } draw(); });
+      on("#lang", "change", function () { S.lang = this.value; save(); draw(); });
+    }
+    draw();
+  }
+
+  function pageGlossary() {
+    var area = 0;
+    function draw() {
+      var list = GLOSS.filter(function (t) { return !area || t.area === area; }).slice().sort(function (a, b) { return a.term.localeCompare(b.term, "de"); });
+      var html = "<h1>Glossar</h1>" +
+        '<p class="muted">Alle ' + GLOSS.length + " Fachbegriffe der Sachkundeprüfung: erklärt in leichtem Deutsch und übersetzt in " + LANGS.map(function (l) { return l.name; }).join(", ").replace(/, ([^,]*)$/, " und $1") + ".</p>" +
+        '<div class="row no-print" style="margin-bottom:10px">' + langSelect() +
+        '<label class="small langsel"><span>Sachgebiet:</span> <select id="garea"><option value="0">Alle</option>' + BANK.map(function (a) { return '<option value="' + a.area + '"' + (a.area === area ? " selected" : "") + ">" + a.area + ". " + esc(SHORT[a.area]) + "</option>"; }).join("") + "</select></label>" +
+        '<input id="gsearch" type="search" placeholder="Begriff suchen …" aria-label="Begriff suchen"><span class="small muted" id="gcount">' + list.length + " Begriffe</span></div>" +
+        '<div class="gloss">' + list.map(glossCard).join("") + "</div>" +
+        '<p class="small muted">Hinweis: Die Übersetzungen helfen beim Verstehen. In der Prüfung sind die deutschen Fachbegriffe maßgeblich.</p>';
+      view(html, "glossar");
+      bindGloss(draw);
+      on("#garea", "change", function () { area = +this.value; draw(); });
     }
     draw();
   }
@@ -346,7 +484,7 @@
   // ---------- 50 Tests ----------
   function pageTests() {
     var html = "<h1>50 Modelltests</h1>" +
-      '<p class="muted">Jeder Test enthält Fragen aus allen 7 Sachgebieten, hat ein Zeitlimit und wird am Ende ausgewertet. Bestanden ab ' + Math.round(CFG.passRate * 100) +
+      '<p class="muted"><strong>Zu jedem Test gibt es ein Trainingsmodul</strong> mit Glossar (leichtes Deutsch und 8 Sprachen), Lernkarten und Übungsmodus. Jeder Test enthält Fragen aus allen 7 Sachgebieten, hat ein Zeitlimit und wird am Ende ausgewertet. Bestanden ab ' + Math.round(CFG.passRate * 100) +
       " % der Punkte. Jeder Zehnerblock (Tests 1–10, 11–20 usw.) enthält alle " + ALL.length + " Fragen genau einmal. In jedem Block sind die Fragen neu zusammengestellt und die Antworten neu gemischt.</p>" +
       '<div class="notice small" style="margin-bottom:14px"><strong>Wertung in dieser App:</strong> Eine Frage zählt nur, wenn alle Antworten stimmen. Bei Fragen mit 2 richtigen Antworten müssen beide markiert sein. Die IHK kann Fragen unterschiedlich gewichten.<br><strong>Echte Prüfung:</strong> Sie hat einen schriftlichen und einen mündlichen Teil (§ 11 BewachV). Zum mündlichen Teil (etwa 15 Minuten pro Person) wird nur zugelassen, wer den schriftlichen Teil bestanden hat.</div>';
     for (var block = 0; block < CFG.tests / CFG.testsPerRound; block++) {
@@ -355,7 +493,8 @@
         var r = S.tests[n + 1], run = S.runs["t" + (n + 1)];
         var cls = run ? "running" : r ? (r.passed ? "passed" : "failed") : "";
         var status = run ? '<span class="pill or">läuft</span>' : r ? '<span class="pill ' + (r.passed ? "ok" : "bad") + '">Bestwert ' + r.best + " %</span>" : '<span class="pill">offen</span>';
-        html += '<a class="tile ' + cls + '" href="#test-' + (n + 1) + '"><b>Test ' + (n + 1) + '</b><span class="small muted">' + TESTS[n].length + " Fragen · " + testMinutes(TESTS[n].length) + " Min.</span>" + status + "</a>";
+        html += '<div class="tile ' + cls + '"><b>Test ' + (n + 1) + '</b><span class="small muted">' + TESTS[n].length + " Fragen · " + testMinutes(TESTS[n].length) + " Min.</span>" + status +
+          '<div class="tile-actions"><a class="btn sm ghost" href="#modul-' + (n + 1) + '">Modul</a><a class="btn sm" href="#test-' + (n + 1) + '">Test</a></div></div>';
       }
       html += "</div>";
     }
@@ -384,7 +523,7 @@
         "<li>Bei jeder Frage steht, ob <strong>1 oder 2 Antworten</strong> richtig sind.</li><li>Du kannst Fragen markieren und später zurückkehren.</li>" +
         "<li>Die Lösungen siehst du erst nach der Abgabe.</li></ul>" +
         (S.tests[n] && kind === "test" ? '<p class="muted">Letztes Ergebnis: ' + S.tests[n].last + " % · Bestwert: " + S.tests[n].best + " % · Versuche: " + S.tests[n].attempts + "</p>" : "") +
-        '<div class="row"><button class="btn orange" id="start">Test starten</button>' +
+        '<div class="row"><button class="btn orange" id="start">Test starten</button>' + (kind === "test" ? '<a class="btn ghost" href="#modul-' + n + '">Erst Trainingsmodul</a>' : "") +
         (kind === "test" && S.tests[n] && S.tests[n].review ? '<a class="btn ghost" href="#ergebnis-' + n + '">Letzte Auswertung</a>' : "") + "</div></div>";
       view(intro, kind === "test" ? "tests" : "home");
       on("#start", "click", function () {
@@ -520,6 +659,10 @@
       case "lernen": return arg ? pageLearn(+arg) : pageLearnIndex();
       case "karten": return pageCards(+arg);
       case "video": return pageVideo(+arg);
+      case "modul": return pageModule(+arg);
+      case "modulkarten": return pageModuleCards(+arg);
+      case "modulueben": return pagePractice("t" + (+arg));
+      case "glossar": return pageGlossary();
       case "ueben": return pagePractice(arg || "alle");
       case "fehler": return pageWrong();
       case "tests": return pageTests();
