@@ -22,6 +22,12 @@ Lern- und Prüfungstrainer von YAPA Germany e.V. für die IHK-Sachkundeprüfung 
   - bestanden ab 50 %
   - Auswertung nach Sachgebieten
   - Tests 1–10 decken zusammen den gesamten Pool ab, ebenso 11–20 usw.
+- **Trainingsmodul zu jedem der 50 Tests**:
+  - Glossar mit allen Fachbegriffen dieses Tests (107–137 Begriffe), nach Sachgebiet gruppiert, durchsuchbar, mit Aussprache
+  - Lernkarten zu den Begriffen
+  - Übungsmodus mit allen 40 Fragen des Tests, mit Lösung, Erklärung und den Begriffen der Frage in der gewählten Sprache
+  - danach der Test unter Prüfungsbedingungen
+- **Glossar**: 313 Fachbegriffe, erklärt in leichtem Deutsch und übersetzt in Englisch, Französisch, Türkisch, Arabisch, Farsi, Spanisch, Paschtu und Bulgarisch. Arabisch, Farsi und Paschtu werden von rechts nach links angezeigt. Zusätzlich als Word-Datei (`glossar/YAPA-Glossar-34a.docx`) und Tabelle (`glossar/YAPA-Glossar-34a.csv`).
 - **Prüfungssimulation**: 82 Fragen in 120 Minuten.
 - **Fehlerliste**: Eine Frage verschwindet erst, wenn sie zweimal richtig beantwortet wurde.
 - Der Fortschritt wird lokal im Browser gespeichert (localStorage).
@@ -31,6 +37,9 @@ Lern- und Prüfungstrainer von YAPA Germany e.V. für die IHK-Sachkundeprüfung 
 
 ## Videos einbinden
 In `app.js` bei `VIDEO_URLS` den Link eintragen (YouTube, Vimeo oder MP4), zum Beispiel `3: "https://youtu.be/XXXX"`. Danach neu packen.
+
+## Glossar bearbeiten
+Deutsche Begriffe, leichtes Deutsch und Suchwörter stehen in `data/glossar.json`, die Übersetzungen in `data/glossar_en.json`, `glossar_fr.json`, `glossar_tr.json`, `glossar_ar.json`, `glossar_fa.json`, `glossar_es.json`, `glossar_ps.json` und `glossar_bg.json`. `python3 build.py` prüft, dass jeder Begriff in jeder Sprache übersetzt ist und in der richtigen Schrift steht.
 
 ## Fragen bearbeiten
 1. Die Fragen stehen in `data/area1.json` … `area7.json`, die Videoskripte in `data/video1.json` … `video7.json`.

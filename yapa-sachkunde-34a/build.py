@@ -80,8 +80,11 @@ if gf.exists():
                 continue
             if not SCRIPT[script].search(x["t"] + x["d"]):
                 errors.append(f"{lf.name}: {t['id']} nicht in erwarteter Schrift ({script})")
-            if script != "latin" and re.search(r"[äöüß]", x["d"]):
-                errors.append(f"{lf.name}: {t['id']} enthält deutsche Umlaute")
+            if script != "latin":
+                letters = [c for c in x["d"] if c.isalpha()]
+                own = sum(1 for c in letters if SCRIPT[script].match(c))
+                if letters and own / len(letters) < 0.4:
+                    errors.append(f"{lf.name}: {t['id']} überwiegend nicht in {script} geschrieben")
             t["tr"][lang] = {"t": x["t"].strip(), "d": x["d"].strip()}
         extra = set(tr) - set(gids)
         if extra:

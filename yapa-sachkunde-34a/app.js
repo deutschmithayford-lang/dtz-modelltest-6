@@ -224,8 +224,10 @@
     html += "<h2>So lernst du mit der App</h2><div class=\"grid g3\">" +
       card("1. Lernen", "Lies die Trainingsseite eines Sachgebiets und wiederhole die Fachbegriffe mit den Lernkarten.", "#lernen", "Trainingsseiten") +
       card("2. Üben", "Beantworte Fragen eines Sachgebiets. Nach jeder Antwort siehst du sofort die Lösung mit Erklärung.", "#lernen", "Sachgebiet wählen") +
-      card("3. Testen", "50 Modelltests mit Zeitlimit und Auswertung. Bestanden ab 50 % der Punkte.", "#tests", "Test starten") +
-      card("4. Fehler wiederholen", "Falsch beantwortete Fragen landen in deiner Fehlerliste" + (wrong ? " (aktuell " + wrong + ")" : "") + ".", "#fehler", "Fehler üben") +
+      card("3. Trainingsmodul", "Zu jedem der 50 Tests: Glossar in leichtem Deutsch und 8 Sprachen, Lernkarten und alle Fragen des Tests mit Lösung.", "#modul-1", "Modul 1 öffnen") +
+      card("4. Testen", "50 Modelltests mit Zeitlimit und Auswertung. Bestanden ab 50 % der Punkte.", "#tests", "Test starten") +
+      card("5. Fehler wiederholen", "Falsch beantwortete Fragen landen in deiner Fehlerliste" + (wrong ? " (aktuell " + wrong + ")" : "") + ".", "#fehler", "Fehler üben") +
+      card("Glossar", GLOSS.length + " Fachbegriffe in leichtem Deutsch, Englisch, Französisch, Türkisch, Arabisch, Farsi, Spanisch, Paschtu und Bulgarisch.", "#glossar", "Glossar öffnen") +
       "</div>";
 
     html += "<h2>Die 7 Sachgebiete</h2>" + areaCards();
