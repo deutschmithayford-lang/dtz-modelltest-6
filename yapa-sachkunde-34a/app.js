@@ -173,7 +173,7 @@
 
     html += "<h2>Die 7 Sachgebiete</h2>" + areaCards();
     html += '<h2>Prüfungssimulation</h2><div class="card row"><div style="flex:1;min-width:240px"><h3>Volle Prüfung: ' + CFG.simQuestions + " Fragen · " + CFG.simMinutes + " Minuten</h3>" +
-      '<p class="muted small">Zufällige Auswahl aus allen Sachgebieten. Mehrere IHKs geben für den schriftlichen Teil 120 Minuten an. Die Fragenzahl unterscheidet sich je nach IHK (72 oder 82). Informiere dich bei deiner IHK.</p></div>' +
+      '<p class="muted small">Zufällige Auswahl aus allen Sachgebieten. Mehrere IHKs geben für den schriftlichen Teil 120 Minuten an. Die Fragenzahl unterscheidet sich je nach IHK (72 oder 82). Danach folgt eine mündliche Prüfung. Informiere dich bei deiner IHK.</p></div>' +
       '<a class="btn orange" href="#simulation">Simulation starten</a></div>';
     html += '<p class="small muted" style="margin-top:18px">Dein Fortschritt wird nur in diesem Browser gespeichert. <button class="btn sm ghost" id="reset">Fortschritt zurücksetzen</button></p>';
     view(html, "home");
@@ -347,8 +347,8 @@
   function pageTests() {
     var html = "<h1>50 Modelltests</h1>" +
       '<p class="muted">Jeder Test enthält Fragen aus allen 7 Sachgebieten, hat ein Zeitlimit und wird am Ende ausgewertet. Bestanden ab ' + Math.round(CFG.passRate * 100) +
-      " % der Punkte. Die Tests 1–10 decken zusammen den gesamten Fragenpool ab. Die Tests 11–50 stellen die Fragen neu zusammen und mischen die Antworten neu.</p>" +
-      '<div class="notice small" style="margin-bottom:14px"><strong>Wertung:</strong> Eine Frage zählt nur, wenn alle Antworten stimmen. Bei Fragen mit 2 richtigen Antworten müssen beide markiert sein.</div>';
+      " % der Punkte. Jeder Zehnerblock (Tests 1–10, 11–20 usw.) enthält alle " + ALL.length + " Fragen genau einmal. In jedem Block sind die Fragen neu zusammengestellt und die Antworten neu gemischt.</p>" +
+      '<div class="notice small" style="margin-bottom:14px"><strong>Wertung in dieser App:</strong> Eine Frage zählt nur, wenn alle Antworten stimmen. Bei Fragen mit 2 richtigen Antworten müssen beide markiert sein. Die IHK kann Fragen unterschiedlich gewichten.<br><strong>Echte Prüfung:</strong> Sie hat einen schriftlichen und einen mündlichen Teil (§ 11 BewachV). Zum mündlichen Teil (etwa 15 Minuten pro Person) wird nur zugelassen, wer den schriftlichen Teil bestanden hat.</div>';
     for (var block = 0; block < CFG.tests / CFG.testsPerRound; block++) {
       html += "<h2>Tests " + (block * 10 + 1) + "–" + (block * 10 + 10) + '</h2><div class="tests">';
       for (var n = block * 10; n < block * 10 + 10 && n < CFG.tests; n++) {
