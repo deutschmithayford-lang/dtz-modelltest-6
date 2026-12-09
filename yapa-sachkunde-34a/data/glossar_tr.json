@@ -1,0 +1,1257 @@
+{
+ "lang": "tr",
+ "terms": {
+  "G001": {
+   "t": "Şart, ek koşul (Auflage)",
+   "d": "Bir izne eklenen ek bir koşul. Makam bunu kamuyu veya müşterileri (hizmet alanları) korumak için belirler."
+  },
+  "G002": {
+   "t": "Müşteri, hizmet alan (Auftraggeber)",
+   "d": "Güvenlik firmasını görevlendiren ve ona ödeme yapan müşteri. Örneğin ev hakkını (Hausrecht) devredebilir."
+  },
+  "G003": {
+   "t": "Yetki",
+   "d": "Belirli bir şeyi yapma hakkı. Yetki bir kanundan veya bir görevlendirmeden (sözleşmeden) gelir."
+  },
+  "G004": {
+   "t": "Yetkili",
+   "d": "Bir şeyi yapma hakkın var. Yetkisiz demek: Bu hakkın yok."
+  },
+  "G005": {
+   "t": "Kamu yetkisinin özel kişiye devri (Beleihung)",
+   "d": "Devlet, özel bir kişiye kamu (egemenlik) yetkileri verir. Bu sadece kanunla veya kanuni bir dayanakla olur, örneğin havalimanı güvenlik kontrollerinde."
+  },
+  "G006": {
+   "t": "İşletme ve ticari sır",
+   "d": "Bir firmanın gizli bilgileri, örneğin alarm kodları veya devriye saatleri. Yetkisiz kişiler bunları öğrenmemelidir."
+  },
+  "G007": {
+   "t": "Güvenlik görevlileri sicili (Bewacherregister)",
+   "d": "Güvenlik firmaları ve güvenlik görevlileri için Almanya çapında elektronik bir sicil. Firma, güvenlik görevlilerini göreve başlamadan önce oraya bildirmek zorundadır."
+  },
+  "G008": {
+   "t": "Özel güvenlik sektörü / koruma ve güvenlik işletmeciliği (Bewachungsgewerbe)",
+   "d": "Bir firma, para karşılığında başka kişilerin hayatını veya mülkiyetini korur. Bunun için bir izne ihtiyacı vardır."
+  },
+  "G009": {
+   "t": "BewachV (Güvenlik Hizmetleri Yönetmeliği)",
+   "d": "Güvenlik Hizmetleri Yönetmeliği. Güvenlik firmaları ve güvenlik görevlileri için ayrıntılı kurallar içerir, örneğin görev kimlik kartı ve görev talimatı hakkında."
+  },
+  "G010": {
+   "t": "Federal Merkez Sicil / adli sicil (Bundeszentralregister)",
+   "d": "Ceza mahkûmiyetlerinin kayıtlı olduğu devlet sicili. Makam, güvenilirliği kontrol ederken oraya sorar."
+  },
+  "G011": {
+   "t": "Görev talimatı (Dienstanweisung)",
+   "d": "İşverenin senin güvenlik görevin için yazılı kuralları. Bir kopyasını alırsın ve teslim aldığını imzanla onaylarsın."
+  },
+  "G012": {
+   "t": "Görev kimlik kartı (Dienstausweis)",
+   "d": "İşvereninden aldığın, fotoğraflı bir kimlik kartı. Görevde onu her zaman yanında taşımak zorundasın."
+  },
+  "G013": {
+   "t": "Görev kıyafeti, iş üniforması",
+   "d": "Görevde giydiğin kıyafet. Polis veya Alman ordusu (Bundeswehr) üniformasına benzememelidir."
+  },
+  "G014": {
+   "t": "Arama (üst veya konut araması)",
+   "d": "Bir evde veya bir kişinin üzerinde eşya aranır. Bu bir kamu (egemenlik) tedbiridir ve sadece kanunla izinlidir."
+  },
+  "G015": {
+   "t": "Gereklilik (zorunluluk ilkesi)",
+   "d": "Sadece gerçekten gerekli olanı yapabilirsin. Aynı derecede etkili birkaç araç varsa, en hafif olanı seçersin."
+  },
+  "G016": {
+   "t": "§ 34a GewO'ya göre izin (güvenlik işletmesi izni)",
+   "d": "Yetkili makam güvenlik işletmeciliğine izin vermek zorundadır. Bu izin olmadan firma güvenlik hizmeti veremez."
+  },
+  "G017": {
+   "t": "Kişi özgürlüğü",
+   "d": "Hiç kimse seni hukuki bir sebep olmadan alıkoyamaz veya kapatamaz. Bunu Anayasa (Grundgesetz) korur."
+  },
+  "G018": {
+   "t": "Özgürlükten yoksun bırakma",
+   "d": "Bir insan alıkonulur veya kapatılır. Uzun süreli özgürlükten yoksun bırakmaya sadece bir hâkim karar verir."
+  },
+  "G019": {
+   "t": "Tehlikenin önlenmesi (Gefahrenabwehr)",
+   "d": "Bir zararın meydana gelmesi önlenir. Bu, polisin ve asayiş (düzen) makamlarının görevidir."
+  },
+  "G020": {
+   "t": "İdari para cezası (Geldbuße)",
+   "d": "Bir kabahat durumunda makama ödenmesi gereken para. Buna Bußgeld da denir."
+  },
+  "G021": {
+   "t": "Düzenli mali durum",
+   "d": "Mali durumun düzgün. İflas (Insolvenz) işlemi varsa genellikle bu durum yoktur."
+  },
+  "G022": {
+   "t": "Kuvvetler ayrılığı",
+   "d": "Devlet gücünün üç bölümü vardır: yasama, yürütme (idare) ve yargı (mahkemeler). Böylece birbirlerini denetlerler."
+  },
+  "G023": {
+   "t": "Devletin güç kullanma tekeli (Gewaltmonopol)",
+   "d": "Hukuku uygulamak için sadece devlet güç kullanabilir. Bunu örneğin polis ve yargı yapar."
+  },
+  "G024": {
+   "t": "Ticari faaliyet, esnaflık (Gewerbe)",
+   "d": "Sürekli olarak yapılan bağımsız (serbest) bir iş. Bununla para kazanmak istenir."
+  },
+  "G025": {
+   "t": "İşletme sahibi, ticari faaliyet sahibi (Gewerbetreibende)",
+   "d": "Bu kişi bir ticari işletme yürütür, örneğin bir güvenlik şirketi. Patron odur ve sorumluluğu taşır."
+  },
+  "G026": {
+   "t": "Ticari olarak, meslek edinerek (gewerbsmäßig)",
+   "d": "Bir şeyi para kazanmak için düzenli olarak yaparsın. Tersi: özel olarak veya sadece bir kez yapmak."
+  },
+  "G027": {
+   "t": "GewO (Ticaret ve Sanayi Kanunu, Gewerbeordnung)",
+   "d": "Ticaret ve Sanayi Kanunu (Gewerbeordnung). Bu kanun ticari faaliyetleri düzenler; güvenlik işletmeciliği § 34a'da yer alır."
+  },
+  "G028": {
+   "t": "Büyük etkinlik",
+   "d": "Çok sayıda insanın katıldığı büyük bir etkinlik, örneğin bir konser. Giriş kontrolünde sadece yönetici personelin uzmanlık sınavına (Sachkundeprüfung) ihtiyacı vardır."
+  },
+  "G029": {
+   "t": "Anayasa (Grundgesetz)",
+   "d": "Almanya'nın anayasası. Temel haklar ve devlet için en önemli kurallar orada yazılıdır."
+  },
+  "G030": {
+   "t": "Temel haklar",
+   "d": "Anayasadaki önemli haklar, örneğin insan onuru ve özgürlük. Seni özellikle devlete karşı korurlar."
+  },
+  "G031": {
+   "t": "Sorumluluk sigortası (mali mesuliyet sigortası)",
+   "d": "Bir sigorta, başkalarına verdiğin zararları öder. Güvenlik firmalarının buna ihtiyacı vardır, örneğin kişilere verilen zararlar için en az 1 milyon Euro."
+  },
+  "G032": {
+   "t": "Ev hakkı, mülk üzerindeki karar hakkı (Hausrecht)",
+   "d": "Hak sahibi, bir binaya veya araziye kimin girebileceğine ve orada kalabileceğine karar verir. Bu hakkın kullanımını bir güvenlik hizmetine devredebilir."
+  },
+  "G033": {
+   "t": "Giriş yasağı (Hausverbot)",
+   "d": "Ev hakkı sahibi bir kişinin binaya girmesini yasaklar. Kamu kurumlarında bunun için nesnel (haklı) bir sebebe ihtiyaç vardır."
+  },
+  "G034": {
+   "t": "Kamu (egemenlik) yetkileri (hoheitliche Befugnisse)",
+   "d": "Devletin özel müdahale hakları, örneğin bir yerden uzaklaştırma veya arama. Özel güvenlik görevlilerinin normalde bu hakları yoktur."
+  },
+  "G035": {
+   "t": "Kimlik tespiti",
+   "d": "Bir kişinin kim olduğu tespit edilir, örneğin kimlik kartıyla. Zor kullanarak bunu sadece polis yapabilir."
+  },
+  "G036": {
+   "t": "IHK (Sanayi ve Ticaret Odası)",
+   "d": "Sanayi ve Ticaret Odası (Industrie- und Handelskammer). Bilgilendirme eğitimini (Unterrichtung) ve uzmanlık sınavını (Sachkundeprüfung) yapar."
+  },
+  "G037": {
+   "t": "Herkese tanınan haklar (Jedermannrechte)",
+   "d": "Bu haklar her insanda vardır, güvenlik personelinde de. Örnekler: meşru müdafaa, zaruret hâli, ihkak-ı hak (kendi hakkını kendin koruma) ve geçici yakalama."
+  },
+  "G038": {
+   "t": "Kontrol turu, devriye",
+   "d": "Bir yolu yürüyerek her şeyin yolunda olup olmadığını kontrol edersin. Bunun için başka kelimeler: tur (Rundgang) veya devriye (Streife)."
+  },
+  "G039": {
+   "t": "Mağaza dedektifi",
+   "d": "Mağazaları hırsızlara karşı koruyan kişi. Bunun için uzmanlık sınavı (Sachkundeprüfung) gerekir."
+  },
+  "G040": {
+   "t": "Kanunilik ilkesi (Legalitätsprinzip)",
+   "d": "Yeterli ipucu varsa polis ve savcılık suçları kovuşturmak zorundadır. Serbestçe karar veremezler."
+  },
+  "G041": {
+   "t": "Yönetici görev",
+   "d": "Diğer güvenlik görevlilerini yönetirsin ve sorumluluğun vardır. Bazı alanlarda o zaman uzmanlık sınavına (Sachkundeprüfung) ihtiyacın olur."
+  },
+  "G042": {
+   "t": "İnsan onuru",
+   "d": "Her insanın bir değeri vardır ve ona saygıyla davranılmalıdır. Hiç kimse bu onuru zedeleyemez."
+  },
+  "G043": {
+   "t": "Planlanan suçları ihbar etmeme",
+   "d": "Birinin ağır bir suç planladığını, örneğin bir cinayet, inandırıcı şekilde öğreniyorsun. O zaman polise veya tehdit altındaki kişilere zamanında haber vermek zorundasın."
+  },
+  "G044": {
+   "t": "Koruma alanı, nesne (Objekt)",
+   "d": "Koruduğun bina veya arazi. Bunun korunmasına tesis koruması (Objektschutz) denir."
+  },
+  "G045": {
+   "t": "Kamu düzeni",
+   "d": "İyi bir arada yaşam için yazılı olmayan kurallar. İnsanların çoğu bu kuralları gerekli görür."
+  },
+  "G046": {
+   "t": "Kamu güvenliği",
+   "d": "Tüm kanunların, her insanın haklarının ve devletin korunması. Örnekler: hayat, sağlık ve mülkiyet."
+  },
+  "G047": {
+   "t": "Kamuya açık trafik alanı",
+   "d": "Herkesin kullanabildiği yollar ve meydanlar. Oralarda ve alışveriş merkezlerinde kontrol turları için uzmanlık sınavına (Sachkundeprüfung) ihtiyacın var."
+  },
+  "G048": {
+   "t": "Takdir ilkesi (Opportunitätsprinzip)",
+   "d": "Makam bir ihlali kovuşturup kovuşturmayacağına kendisi karar verebilir. Bu, kabahatler için geçerlidir."
+  },
+  "G049": {
+   "t": "Asayiş (düzen) makamı (Ordnungsbehörde)",
+   "d": "Bir idari daire, örneğin zabıta / düzen dairesi (Ordnungsamt). Kamu güvenliği ve düzenine yönelik tehlikeleri önler."
+  },
+  "G050": {
+   "t": "Kabahat (Ordnungswidrigkeit)",
+   "d": "Suç olmayan bir kural ihlali. Sonucu idari para cezasıdır (Geldbuße), örneğin yanlış park etmede."
+  },
+  "G051": {
+   "t": "Bir yerden uzaklaştırma (Platzverweis)",
+   "d": "Polis veya zabıta bir kişiyi bir yerden uzaklaştırır. Özel güvenlik görevlileri sadece ev hakkı (Hausrecht) ile gitmeyi talep edebilir."
+  },
+  "G052": {
+   "t": "Polis memuru",
+   "d": "Devlet adına polis teşkilatında çalışan kişi. Kamu (egemenlik) yetkileri vardır, güvenlik personelinin ise yoktur."
+  },
+  "G053": {
+   "t": "Kesinleşmiş (rechtskräftig)",
+   "d": "Bir karar kesin olarak geçerlidir. Artık hiç kimse onu üst bir mahkemede değiştiremez."
+  },
+  "G054": {
+   "t": "Uzmanlık sınavı (Sachkundeprüfung)",
+   "d": "IHK'da yazılı ve sözlü bölümü olan bir sınav. Belirli işler için buna ihtiyacın var, örneğin mağaza dedektifi olarak."
+  },
+  "G055": {
+   "t": "Bilgilendirme eğitimi (Unterrichtung)",
+   "d": "IHK'da en az 40 ders saatinden (her biri 45 dakika) oluşan bir kurs. Uzmanlık sınavındaki gibi bir sınav yoktur, sonunda bir belge alırsın."
+  },
+  "G056": {
+   "t": "Konut dokunulmazlığı",
+   "d": "Evin özel olarak korunur. Başkaları evine sadece senin izninle veya kanuni bir sebeple girebilir."
+  },
+  "G057": {
+   "t": "Gecikmeksizin, derhal (unverzüglich)",
+   "d": "Hemen ve gereksiz ara vermeden harekete geçersin. Sebepsiz yere beklemezsin."
+  },
+  "G058": {
+   "t": "Sır saklama yükümlülüğü",
+   "d": "Görevden öğrendiğin gizli bilgileri başkalarına anlatamazsın. Bu, aile ve arkadaşlar için de, işin bitmesinden sonra da geçerlidir."
+  },
+  "G059": {
+   "t": "Güvenlik görevlisi (Wachperson)",
+   "d": "Güvenlik sektöründe koruma görevleri yapan kişi. En azından bilgilendirme eğitimine (Unterrichtung) ihtiyacı vardır."
+  },
+  "G060": {
+   "t": "Kurum içi (fabrika) güvenliği (Werkschutz)",
+   "d": "Bir firma kendi arazisini kendi çalışanlarıyla korur. Bunun için § 34a GewO'ya göre izne ihtiyacı yoktur."
+  },
+  "G061": {
+   "t": "Caiz, hukuken izinli (zulässig)",
+   "d": "Bir şey hukuken izinlidir. Caiz değil (unzulässig) demek: İzinli değildir."
+  },
+  "G062": {
+   "t": "Yetkili makam",
+   "d": "Bir konudan sorumlu olan daire. İzin için bu genellikle ticaret dairesi (Gewerbeamt) veya zabıta / düzen dairesidir (Ordnungsamt)."
+  },
+  "G063": {
+   "t": "Güvenilirlik (Zuverlässigkeit)",
+   "d": "Makam, sana güvenilip güvenilemeyeceğini kontrol eder. Belirli suçlardan mahkûm olan kişi genellikle güvenilir değildir."
+  },
+  "G064": {
+   "t": "Anonim",
+   "d": "Hangi kişiden söz edildiği anlaşılamaz. Anonim veriler kişisel veri değildir."
+  },
+  "G065": {
+   "t": "Denetim makamı (veri koruma denetim makamı)",
+   "d": "Veri korumayı denetleyen bir devlet kurumu. Herkes oraya şikâyette bulunabilir."
+  },
+  "G066": {
+   "t": "Bilgi alma hakkı",
+   "d": "Herkes, kendisi hakkında hangi verilerin kayıtlı olduğunu sorabilir. Sorumlu kişi gecikmeksizin, en geç bir ay içinde cevap verir."
+  },
+  "G067": {
+   "t": "BDSG (Federal Veri Koruma Kanunu)",
+   "d": "Federal Veri Koruma Kanunu (Bundesdatenschutzgesetz). Almanya'da DSGVO'yu tamamlar, örneğin video gözetiminde."
+  },
+  "G068": {
+   "t": "Meşru menfaat",
+   "d": "İyi ve hukuken tanınmış bir sebep, örneğin hırsızlığa karşı korunma. İlgili kişinin menfaatleri daha ağır basmamalıdır."
+  },
+  "G069": {
+   "t": "Özel nitelikli kişisel veriler",
+   "d": "Özellikle mahrem veriler, örneğin sağlık, din veya etnik köken hakkında. Bunlar özellikle sıkı şekilde korunur."
+  },
+  "G070": {
+   "t": "Ziyaretçi listesi",
+   "d": "Ziyaretçilerin verilerinin bulunduğu bir liste, örneğin isim ve saat. Diğer ziyaretçiler bu kayıtları görmemelidir."
+  },
+  "G071": {
+   "t": "İlgili kişi (veri sahibi)",
+   "d": "Verileri söz konusu olan insan. Onun hakları vardır, örneğin bilgi alma ve silme hakkı."
+  },
+  "G072": {
+   "t": "Veri minimizasyonu (veri en aza indirme)",
+   "d": "Sadece amaç için gerekli olduğu kadar veri toplanır. Daha fazla veri yasaktır."
+  },
+  "G073": {
+   "t": "Veri ihlali (Datenpanne)",
+   "d": "Veriler kaybolur veya yetkisiz kişiler onları görür. Bunu hemen bildirirsin, çünkü sorumlu kişi bunu çoğunlukla 72 saat içinde denetim makamına bildirmek zorundadır."
+  },
+  "G074": {
+   "t": "DSGVO (AB Genel Veri Koruma Tüzüğü, GDPR)",
+   "d": "AB'nin Genel Veri Koruma Tüzüğü. 2018'den beri tüm AB ülkelerinde doğrudan geçerlidir ve kişisel verileri korur."
+  },
+  "G075": {
+   "t": "Rıza (açık onay)",
+   "d": "İlgili kişi veri işlenmesine gönüllü, bilgilendirilmiş ve açık bir şekilde evet der. Susmak rıza değildir."
+  },
+  "G076": {
+   "t": "Sağlık verileri",
+   "d": "Bir insanın hastalıkları veya sağlığı hakkındaki bilgiler. Bunlar özel olarak korunan verilere dahildir."
+  },
+  "G077": {
+   "t": "Uyarı levhası, bilgilendirme tabelası",
+   "d": "Gözetlenen alanın önünde bir tabela. Video gözetimini ve sorumlunun adını ve iletişim bilgilerini gösterir."
+  },
+  "G078": {
+   "t": "Mahremiyet alanı (en özel alan)",
+   "d": "Bir insanın tamamen özel alanı, örneğin tuvalet veya soyunma odası. Orada video gözetimi yasaktır."
+  },
+  "G079": {
+   "t": "Silme (verilerin silinmesi)",
+   "d": "Kayıtlı veriler kalıcı olarak kaldırılır. Veriler amaç için artık gerekli değilse bu yapılmak zorundadır."
+  },
+  "G080": {
+   "t": "Gerçek kişi",
+   "d": "Bir insan. Firmalar ve dernekler gerçek kişi değildir."
+  },
+  "G081": {
+   "t": "Alenen söylenmemiş söz (özel konuşma)",
+   "d": "Herkese yönelik olmayan özel bir konuşma. Bunun gizlice ses kaydını yapmak suçtur."
+  },
+  "G082": {
+   "t": "Kamuya açık alan",
+   "d": "Herkesin girebildiği bir yer, örneğin bir mağaza veya bir tren istasyonu. Orada video gözetimi için sıkı kurallar geçerlidir."
+  },
+  "G083": {
+   "t": "Nüfus cüzdanı, kimlik kartı (Personalausweis)",
+   "d": "Almanlar için resmî kimlik kartı. Hiç kimse onu teslim etmeni isteyemez; fotokopisi ise sadece senin onayınla izinlidir."
+  },
+  "G084": {
+   "t": "Kişisel veriler",
+   "d": "Kimliği belli veya belirlenebilir bir insan hakkındaki tüm bilgiler. Örnekler: isim, video görüntüsü veya araç plakası."
+  },
+  "G085": {
+   "t": "Hesap verme yükümlülüğü",
+   "d": "Sorumlu kişi, veri korumaya uyduğunu kanıtlayabilmelidir. Bunu örneğin bir belgelendirme (dokümantasyon) ile yapar."
+  },
+  "G086": {
+   "t": "Hukuki dayanak",
+   "d": "Kanunda bir şeye izin veren bir kural. Hukuki dayanak olmadan veri işlenmesi yasaktır."
+  },
+  "G087": {
+   "t": "Saklama süresinin sınırlandırılması",
+   "d": "Veriler sadece amaç için gerektiği sürece kayıtlı kalır. Sonra silinirler."
+  },
+  "G088": {
+   "t": "Saklama süresi",
+   "d": "Verilerin ne kadar süre kayıtlı kaldığı. Olay olmayan video kayıtları için çoğunlukla 72 saat yeterlidir."
+  },
+  "G089": {
+   "t": "Veri sorumlusu (Verantwortliche)",
+   "d": "Veri işlemenin amacına ve araçlarına karar veren birim. Çoğunlukla bu, tek tek çalışan değil, firmadır."
+  },
+  "G090": {
+   "t": "(Veri) işleme",
+   "d": "Verilerle yapılan her türlü işlem. Örnekler: toplamak, kaydetmek, başkasına vermek ve silmek."
+  },
+  "G091": {
+   "t": "Gizlilik",
+   "d": "Verileri sadece yetkili kişiler görebilir. Verileri yabancı bakışlardan ve yetkisiz erişimden korursun."
+  },
+  "G092": {
+   "t": "Video gözetimi",
+   "d": "Kameralar bir alanı izler veya kaydeder. Bu bir veri işlemedir ve sadece hukuki dayanakla ve uyarı levhasıyla izinlidir."
+  },
+  "G093": {
+   "t": "Geri alma (rızanın geri alınması, Widerruf)",
+   "d": "Rızanı geri alırsın. Bu her zaman mümkündür ve o andan itibaren gelecek için geçerlidir."
+  },
+  "G094": {
+   "t": "Amaçla sınırlılık",
+   "d": "Verileri sadece belirlenmiş amaç için kullanabilirsin. Özel (kişisel) kullanım yasaktır."
+  },
+  "G095": {
+   "t": "Saldırgan zaruret hâli (Aggressivnotstand)",
+   "d": "Çok daha büyük bir tehlikeyi önlemek için başkasına ait, olayla ilgisi olmayan bir eşyaya zarar verirsin. Eşyanın sahibi tazminat alır."
+  },
+  "G096": {
+   "t": "Talep hakkı, alacak hakkı (Anspruch)",
+   "d": "Başka bir kişiden bir şey isteme hakkı. Örnek: bir faturanın ödenmesi."
+  },
+  "G097": {
+   "t": "Bildirim yükümlülüğü (Anzeigepflicht)",
+   "d": "Bir şeyi bir birime bildirmek zorundasın, örneğin bulunmuş bir eşyayı veya bir kazayı. Bunu kanun emreder."
+  },
+  "G098": {
+   "t": "İş sözleşmesi",
+   "d": "Seninle işverenin arasındaki sözleşme. Onun talimatlarına göre çalışırsın ve ücret alırsın."
+  },
+  "G099": {
+   "t": "Gözetim yükümlülüğü",
+   "d": "Ebeveynler çocuklarına göz kulak olmak zorundadır. Bu yükümlülüğü ihlal ederlerse zararlardan sorumlu olabilirler."
+  },
+  "G100": {
+   "t": "Sınırlı ehliyet (sınırlı fiil ehliyeti)",
+   "d": "7 ile 17 yaş arasındaki çocukların ve gençlerin sınırlı ehliyeti vardır. Birçok sözleşme için ebeveynlerin onayına ihtiyaç duyarlar."
+  },
+  "G101": {
+   "t": "Zilyetlik (Besitz)",
+   "d": "Bir eşya fiilen senin hâkimiyetindedir. Bir hırsız da zilyettir, ama malik (sahip) değildir."
+  },
+  "G102": {
+   "t": "Zilyet yardımcısı (Besitzdiener)",
+   "d": "Bir eşyayı işverenin için, onun talimatlarına göre kullanırsın, örneğin bir telsiz. Zilyet sen değil, işverendir."
+  },
+  "G103": {
+   "t": "Zilyetliğin zorla geri alınması (Besitzkehr)",
+   "d": "Bir fail senden bir eşyayı aldı. Suçüstü hâlinde veya hemen takip ederken onu failden zor kullanarak geri alabilirsin."
+  },
+  "G104": {
+   "t": "Zilyetliğin savunulması (Besitzwehr)",
+   "d": "Yasak kendiliğinden el atmaya (verbotene Eigenmacht) karşı, o sürdüğü müddetçe zor kullanarak kendini savunabilirsin. Kullanılan zor gerekli olmalıdır."
+  },
+  "G105": {
+   "t": "Güvenlik hizmeti sözleşmesi (Bewachungsvertrag)",
+   "d": "Güvenlik firması ile müşteri (Auftraggeber) arasındaki sözleşme. Firma korumayı (güvenlik hizmetini), müşteri ise ücreti borçludur."
+  },
+  "G106": {
+   "t": "BGB (Alman Medeni Kanunu)",
+   "d": "Medeni Kanun (Bürgerliches Gesetzbuch). Özel kişiler arasındaki hakları düzenler, örneğin sözleşmeler, mülkiyet ve tazminat."
+  },
+  "G107": {
+   "t": "Savunma amaçlı zaruret hâli (Defensivnotstand)",
+   "d": "Bir eşyadan veya bir hayvandan tehlike gelir. Gerekliyse ve orantısız değilse bu eşyaya zarar verebilirsin."
+  },
+  "G108": {
+   "t": "Hizmet sözleşmesi (Dienstvertrag)",
+   "d": "Bir faaliyet borçlanılır, ama belirli bir sonuç borçlanılmaz. Güvenlik hizmeti sözleşmesi çoğunlukla bir hizmet sözleşmesidir."
+  },
+  "G109": {
+   "t": "Mülkiyet (Eigentum)",
+   "d": "Bir eşya hukuken sana aittir. Malik (sahip) prensip olarak onunla istediğini yapabilir."
+  },
+  "G110": {
+   "t": "Teslim almaya yetkili kişi (Empfangsberechtigte)",
+   "d": "Bulunmuş bir eşyayı geri almaya hakkı olan kişi, çoğunlukla malik (sahip). Bu kişi ortaya çıkmazsa, bulan kişi altı ay sonra mülkiyeti kazanır."
+  },
+  "G111": {
+   "t": "Kurtuluş kanıtı (Entlastungsbeweis)",
+   "d": "İşveren şunu kanıtlar: Çalışanı özenle seçmiş ve yönlendirmiştir. O zaman § 831 BGB'ye göre sorumlu olmaz."
+  },
+  "G112": {
+   "t": "Taşınmaz zilyetliğinin geri alınması (Entsetzung)",
+   "d": "Yabancılar arazini izinsiz işgal etti. Hemen ardından onları tekrar uzaklaştırabilirsin, sadece gerektiği kadar zor kullanarak."
+  },
+  "G113": {
+   "t": "Bulma ödülü (Finderlohn)",
+   "d": "Bulan kişiye verilen ödül. Değerin 500 Euro'ya kadar olan kısmı için yüzde 5, geri kalanı için yüzde 3'tür."
+  },
+  "G114": {
+   "t": "Bulunmuş eşya (Fundsache)",
+   "d": "Birinin bulduğu kaybolmuş bir eşya. Sahibi bilinmiyorsa, bulan kişi 10 Euro'nun üzerindeki buluntuları kayıp eşya bürosuna bildirir."
+  },
+  "G115": {
+   "t": "Fiil ehliyeti, hukuki işlem ehliyeti (Geschäftsfähigkeit)",
+   "d": "Kendin geçerli sözleşmeler yapabilirsin. 18 yaşından itibaren tam ehliyetlisin, 7 yaşın altında ehliyetsizsin."
+  },
+  "G116": {
+   "t": "Adam çalıştıran, istihdam eden (Geschäftsherr)",
+   "d": "Bir iş için yardımcı kullanan işveren. Sorumluluktan kurtulamazsa sorumlu olur."
+  },
+  "G117": {
+   "t": "Sorumluluk, tazmin yükümlülüğü (Haftung)",
+   "d": "Bir zarardan sorumlu olmak ve onu ödemek zorundasın. Şöyle denir: Sen sorumlusun."
+  },
+  "G118": {
+   "t": "Yanılma (Irrtum)",
+   "d": "Doğru olmayan bir şeye inanırsın. Yanılarak kendiliğinden hak almada (Selbsthilfe) zararı yine de tazmin etmek zorundasın."
+  },
+  "G119": {
+   "t": "Kiracı",
+   "d": "Bir evi para karşılığında kullanan kişi. Kiralık evde ev hakkı (Hausrecht) ev sahibinin değil, kiracınındır."
+  },
+  "G120": {
+   "t": "Reşit olmayan (küçük)",
+   "d": "18 yaşından küçük bir insan. Henüz reşit değildir."
+  },
+  "G121": {
+   "t": "Resmî (devlet) yardım",
+   "d": "Devletten gelen yardım, örneğin polisten veya mahkemeden. Kendiliğinden hak alma (Selbsthilfe) sadece bu yardım zamanında gelmezse izinlidir."
+  },
+  "G122": {
+   "t": "Hak ehliyeti (Rechtsfähigkeit)",
+   "d": "Hak ve yükümlülüklere sahip olabilirsin. Doğumla başlar."
+  },
+  "G123": {
+   "t": "Hukuki değer, korunan hukuki yarar (Rechtsgut)",
+   "d": "Hukukun koruduğu bir değer. Örnekler: hayat, sağlık, özgürlük ve mülkiyet."
+  },
+  "G124": {
+   "t": "Eşya (Sache)",
+   "d": "Dokunulabilen bir nesne. Hayvanlar eşya değildir, ama hukuken eşya gibi muamele görürler."
+  },
+  "G125": {
+   "t": "Tazminat (maddi tazminat, Schadensersatz)",
+   "d": "Bir zarara sebep olan kişi onu gidermek zorundadır. Eski durumu yeniden sağlar veya para öder."
+  },
+  "G126": {
+   "t": "Manevi tazminat (Schmerzensgeld)",
+   "d": "Acı veya ruhsal ıstırap için telafi olarak ödenen para. Örneğin vücut, sağlık veya özgürlük zarar gördüğünde verilir."
+  },
+  "G127": {
+   "t": "Borçlu",
+   "d": "Başka birine bir şey, örneğin para borçlu olan kişi. Diğer kişiye alacaklı denir."
+  },
+  "G128": {
+   "t": "Kendiliğinden hak alma, ihkak-ı hak (Selbsthilfe)",
+   "d": "Polis veya mahkeme zamanında yardım edemediği için talebini kendin güvence altına alırsın. Örneğin kaçma şüphesi olan bir borçluyu tutabilirsin."
+  },
+  "G129": {
+   "t": "Kişisel ihtiyati tedbir / teminat hapsi (Sicherheitsarrest)",
+   "d": "Bir mahkeme bir borçlunun alıkonulmasına karar verir. Kendiliğinden hak alma (Selbsthilfe) yoluyla yakalamadan sonra bunu sulh mahkemesinden (Amtsgericht) talep etmek gerekir."
+  },
+  "G130": {
+   "t": "Harçlık maddesi (Taschengeldparagraph)",
+   "d": "Reşit olmayan biri harçlığıyla bir şey satın alır ve hemen öder. O zaman sözleşme ebeveynlerin onayı olmadan da geçerlidir."
+  },
+  "G131": {
+   "t": "Men (durdurma) talebi (Unterlassungsanspruch)",
+   "d": "Malik, bir rahatsızlığın son bulmasını ve tekrarlanmamasını isteyebilir. Örneğin giriş yasağı (Hausverbot) buna dayanır."
+  },
+  "G132": {
+   "t": "Yasak kendiliğinden el atma (verbotene Eigenmacht)",
+   "d": "Biri senin rızana karşı senden bir eşya alır veya zilyetliğini bozar. Kanun buna izin vermez."
+  },
+  "G133": {
+   "t": "Malvarlığı zararı (maddi zarar)",
+   "d": "Para veya değer üzerindeki bir zarar, örneğin mali bir kayıp. Acılar ise malvarlığı zararı değildir."
+  },
+  "G134": {
+   "t": "İstihdam edilen yardımcı (Verrichtungsgehilfe)",
+   "d": "Bir kişi bir başkasının talimatlarına göre çalışır, örneğin çalışan bir güvenlik görevlisi. Onun görev sırasında verdiği zararlardan işveren sorumlu olabilir."
+  },
+  "G135": {
+   "t": "Kusur (Verschulden)",
+   "d": "Kasıtlı veya taksirli (dikkatsizce) hareket ettin. O zaman zarardan sorumlusun."
+  },
+  "G136": {
+   "t": "Sözleşme",
+   "d": "İki taraf, teklif ve kabul ile anlaşır. Birçok sözleşme sözlü olarak da geçerlidir."
+  },
+  "G137": {
+   "t": "Reşit olma, ergin olma (Volljährigkeit)",
+   "d": "18 yaşında veya daha büyüksün. O zaman tam ehliyetlisin."
+  },
+  "G138": {
+   "t": "Eser sözleşmesi (Werkvertrag)",
+   "d": "Tamamlanmış bir sonuç borçlanılır, örneğin bir tamir. Bu, hizmet sözleşmesinden farklıdır."
+  },
+  "G139": {
+   "t": "Hukuka aykırı, haksız (widerrechtlich)",
+   "d": "Hukuka karşı. Eyleme izin veren hiçbir sebep yoktur."
+  },
+  "G140": {
+   "t": "Kamu görevinin usulsüz üstlenilmesi (Amtsanmaßung)",
+   "d": "Biri yetkisiz olarak kendini polis veya memur gibi tanıtır ve bir kamu görevlisi gibi davranır. Bu suçtur."
+  },
+  "G141": {
+   "t": "Saldırı",
+   "d": "Bir insan senin haklarını tehdit eder veya zedeler, örneğin vücudunu veya mülkiyetini. Bir hayvan, meşru müdafaa anlamında saldırı yapamaz."
+  },
+  "G142": {
+   "t": "Azmettirme / yardım etme (Anstiftung / Beihilfe)",
+   "d": "Azmettirme: Başka birini onun suçunu işlemeye yöneltirsin. Yardım etme: Başka birine onun suçunda yardım edersin."
+  },
+  "G143": {
+   "t": "Şikâyete bağlı suç (Antragsdelikt)",
+   "d": "Sadece veya çoğunlukla sadece şikâyet (Strafantrag) üzerine kovuşturulan suç. Örnekler: konut dokunulmazlığının ihlali (Hausfriedensbruch) ve hakaret."
+  },
+  "G144": {
+   "t": "Suçüstü (auf frischer Tat)",
+   "d": "Fail, suç sırasında veya hemen sonrasında suç yerinde veya yakınında yakalanır. Ya da hemen takip edilir."
+  },
+  "G145": {
+   "t": "Tehdit (Bedrohung)",
+   "d": "Biri başka birini ciddi şekilde bir cürümle (ağır suçla) tehdit eder, örneğin: Seni öldüreceğim! Bu suçtur."
+  },
+  "G146": {
+   "t": "Hakaret (Beleidigung)",
+   "d": "Biri sözlerle veya jestlerle başka birine aşağılama gösterir, örneğin bir küfürle. Çoğunlukla sadece şikâyet (Strafantrag) üzerine kovuşturulur."
+  },
+  "G147": {
+   "t": "Rapor",
+   "d": "Bir olay hakkında yazılı bir metin. Nesnel olarak \"W soruları\"nı cevaplar: Kim? Ne? Ne zaman? Nerede? Nasıl?"
+  },
+  "G148": {
+   "t": "Dolandırıcılık (Betrug)",
+   "d": "Fail birini aldatır ve böylece onun parasını veya malvarlığını elde eder. Mağdurun bundan sonra bir zararı olur."
+  },
+  "G149": {
+   "t": "Delil (Beweismittel)",
+   "d": "Bir suçu kanıtlayabilen bir şey, örneğin bir alet, bir video veya bir tanık. Polis onu güvence altına alana kadar değiştirilmeden kalır."
+  },
+  "G150": {
+   "t": "Hırsızlık (Diebstahl)",
+   "d": "Biri başkasına ait taşınır bir eşyayı alır. Onu hukuka aykırı şekilde kendisi veya başkaları için elinde tutmak ister."
+  },
+  "G151": {
+   "t": "Kusuru kaldıran zaruret hâli (entschuldigender Notstand)",
+   "d": "Hayata, vücuda veya özgürlüğe yönelik bir tehlikeye karşı bir fiil işlersin. Fiil hukuka aykırı kalır, ama kusursuz hareket etmiş olursun."
+  },
+  "G152": {
+   "t": "Taksir (Fahrlässigkeit)",
+   "d": "Dikkatsizsin ve gerekli özeni göstermezsin. Böyle hareket eden kişi taksirli hareket eder."
+  },
+  "G153": {
+   "t": "Kaçma şüphesi",
+   "d": "Failin kaçmak istediğine dair belirtiler vardır. Bu, geçici yakalama için bir sebeptir."
+  },
+  "G154": {
+   "t": "Kişiyi hürriyetinden yoksun kılma (Freiheitsberaubung)",
+   "d": "Biri bir insanı kapatır veya hakkı olmadan alıkoyar. Bu suçtur."
+  },
+  "G155": {
+   "t": "Hapis cezası",
+   "d": "Fail ceza olarak hapse girer. Mahkeme bazen cezanın infazını erteler (Bewährung)."
+  },
+  "G156": {
+   "t": "Silah taşıma (Führen einer Waffe)",
+   "d": "Silah yanındadır ve onu kullanabilirsin. Bu, evinin, iş yerinin, çitle çevrili arazinin veya bir atış alanının dışında geçerlidir."
+  },
+  "G157": {
+   "t": "Nitelikli (tehlikeli) yaralama",
+   "d": "Özel bir tehlike içeren yaralama, örneğin silahla, tehlikeli bir aletle veya birkaç kişi birlikte. Daha ağır cezalandırılır."
+  },
+  "G158": {
+   "t": "Mevcut, hâlihazırda süren (gegenwärtig)",
+   "d": "Saldırı veya tehlike şu anda oluyor, hemen gerçekleşmek üzere veya hâlâ devam ediyor. Bitmiş bir saldırı artık mevcut değildir."
+  },
+  "G159": {
+   "t": "Adli para cezası (Geldstrafe)",
+   "d": "Fail ceza olarak devlete para ödemek zorundadır. Bu, idari para cezasından (Geldbuße) farklı bir şeydir."
+  },
+  "G160": {
+   "t": "Fiilî hâkimiyet (Gewahrsam)",
+   "d": "Bir eşya üzerinde fiilen hâkimiyetin vardır. Onun hakkında karar verebilirsin, örneğin çünkü çantandadır."
+  },
+  "G161": {
+   "t": "Konut dokunulmazlığının ihlali (Hausfriedensbruch)",
+   "d": "Biri izinsiz olarak bir eve, bir firmaya veya çitle çevrili bir alana girer. Ya da hak sahibinin talebine rağmen orada kalır."
+  },
+  "G162": {
+   "t": "Küçük silah ruhsatı (kleiner Waffenschein)",
+   "d": "PTB işaretli kurusıkı, biber gazı (tahriş edici madde) ve işaret silahlarını taşıma izni. 18 yaşından itibaren satın alma ve bulundurma için buna ihtiyacın yoktur."
+  },
+  "G163": {
+   "t": "Yaralama, vücut bütünlüğüne karşı suç (Körperverletzung)",
+   "d": "Biri başka bir insanı yaralar veya sağlığına zarar verir. Bu suçtur, teşebbüs bile."
+  },
+  "G164": {
+   "t": "Müşterek fail",
+   "d": "Birden fazla kişi bir suçu birlikte işler. Her biri fail olarak cezalandırılır."
+  },
+  "G165": {
+   "t": "Başkası için meşru müdafaa (Nothilfe)",
+   "d": "Başka bir kişiyi mevcut ve hukuka aykırı bir saldırıya karşı savunursun. Bu, başkaları için meşru müdafaadır."
+  },
+  "G166": {
+   "t": "Cebir, zorlama (Nötigung)",
+   "d": "Biri başka birini hukuka aykırı olarak zorla veya ciddi tehditle bir şeye zorlar. Örnek: şüphe olmadan zorla yapılan çanta kontrolü."
+  },
+  "G167": {
+   "t": "Meşru müdafaa (Notwehr)",
+   "d": "Biri sana şu anda hukuka aykırı şekilde saldırırsa kendini savunabilirsin. Savunma gerekli olmalıdır."
+  },
+  "G168": {
+   "t": "Meşru müdafaada sınırın aşılması (Notwehrexzess)",
+   "d": "Şaşkınlık, korku veya ürküntü nedeniyle kendini çok fazla savunursun. O zaman cezalandırılmazsın."
+  },
+  "G169": {
+   "t": "Re'sen kovuşturulan suç (Offizialdelikt)",
+   "d": "Polis ve savcılığın kendiliğinden (re'sen) kovuşturduğu suç. Şikâyet (Strafantrag) gerekmez."
+  },
+  "G170": {
+   "t": "Yağma (gasp, Raub)",
+   "d": "Bir kişiye karşı zor kullanarak veya vücut ya da hayat için tehdit ederek yapılan hırsızlık. Yağma bir cürümdür (ağır suç)."
+  },
+  "G171": {
+   "t": "Yağma niteliğinde hırsızlık (räuberischer Diebstahl)",
+   "d": "Bir hırsız suçüstü yakalanır ve ganimeti elinde tutmak için zor kullanır. Yağma (gasp) yapan biri gibi cezalandırılır."
+  },
+  "G172": {
+   "t": "Hukuka uygunluk sebebi olan zaruret hâli (rechtfertigender Notstand)",
+   "d": "Bir tehlikeyi önlemek için bir hakkı ihlal edersin, örneğin bir hayatı kurtarmak için. Kurtarılan yarar çok daha önemli olmalıdır."
+  },
+  "G173": {
+   "t": "Hukuka uygunluk sebebi",
+   "d": "Bir fiile izin veren bir sebep, örneğin meşru müdafaa. O zaman fiil hukuka aykırı değildir."
+  },
+  "G174": {
+   "t": "Hukuka aykırı (rechtswidrig)",
+   "d": "Eylem hukuka aykırıdır. Meşru müdafaa gibi bir hukuka uygunluk sebebi yoktur."
+  },
+  "G175": {
+   "t": "Biber gazı spreyi, tahriş edici sprey (Reizstoffsprühgerät)",
+   "d": "Tahriş edici madde içeren bir sprey, örneğin biber gazı. Görevde onu sadece işvereninin onayıyla taşıyabilirsin."
+  },
+  "G176": {
+   "t": "Gönüllü vazgeçme (Rücktritt)",
+   "d": "Fail suçu kendi isteğiyle bırakır. O zaman teşebbüs için cezalandırılmaz."
+  },
+  "G177": {
+   "t": "Mala zarar verme (Sachbeschädigung)",
+   "d": "Biri başkasına ait bir eşyaya zarar verir veya onu yok eder. Grafiti de mala zarar verme olabilir."
+  },
+  "G178": {
+   "t": "Kusur yeteneği, cezai ehliyet (Schuldfähigkeit)",
+   "d": "Fail haksızlığı anlayabilir ve davranışını buna göre yönlendirebilir. 14 yaşından küçük çocukların kusur yeteneği yoktur."
+  },
+  "G179": {
+   "t": "Ateşli silah",
+   "d": "Mermi atılan bir silah, örneğin bir tabanca. Bulundurmak ve taşımak için izin gerekir."
+  },
+  "G180": {
+   "t": "Savcılık (Staatsanwaltschaft)",
+   "d": "Suçları kovuşturan ve mahkemede dava açan bir makam. Polisle yakın çalışır."
+  },
+  "G181": {
+   "t": "StGB (Alman Ceza Kanunu)",
+   "d": "Ceza Kanunu (Strafgesetzbuch). Hangi fiillerin suç olduğu ve hangi cezaların bulunduğu orada yazılıdır."
+  },
+  "G182": {
+   "t": "StPO (Alman Ceza Muhakemesi Kanunu)",
+   "d": "Ceza Muhakemesi Kanunu (Strafprozessordnung). Ceza yargılamasını düzenler, örneğin yakalama, suç duyurusu ve tanıklar."
+  },
+  "G183": {
+   "t": "Şikâyet, ceza talebi (Strafantrag)",
+   "d": "Mağdur şunu beyan eder: Failin cezalandırılmasını istiyorum. Bunun için fiili ve faili öğrendiği andan itibaren üç ay süresi vardır."
+  },
+  "G184": {
+   "t": "Suç duyurusu (Strafanzeige)",
+   "d": "Muhtemel bir suçu polise veya savcılığa bildirirsin. Bunu herkes yapabilir."
+  },
+  "G185": {
+   "t": "Cezalandırılabilir, suç teşkil eden (strafbar)",
+   "d": "Bu eylem için bir mahkeme seni cezalandırabilir. Bunun önceden bir kanunda yazılı olması gerekir."
+  },
+  "G186": {
+   "t": "Suç (Straftat)",
+   "d": "Ceza kanununun ceza öngördüğü bir fiil. Cürümler (ağır suçlar) ve hafif suçlar vardır."
+  },
+  "G187": {
+   "t": "Fail",
+   "d": "Bir suçu kendisi veya başka biri aracılığıyla işleyen kişi. Birkaç kişi suçu birlikte işlerse, müşterek faildirler."
+  },
+  "G188": {
+   "t": "Olay yeri, suç yeri",
+   "d": "Bir suçun işlendiği yer. Polis gelene kadar orayı kapatırsın ve hiçbir izi değiştirmezsin."
+  },
+  "G189": {
+   "t": "Yardım etmeme (unterlassene Hilfeleistung)",
+   "d": "Bir kazada, gerekli ve senden beklenebilir ise yardım etmek zorundasın. Yardım etmeyen kişi suç işlemiş olabilir."
+  },
+  "G190": {
+   "t": "Haksız sahiplenme, emniyeti suistimal (Unterschlagung)",
+   "d": "Biri başkasına ait bir eşyayı zaten yanında bulundurur ve onu hukuka aykırı olarak kendisininmiş gibi sahiplenir, örneğin satarak. Eşya ona emanet edilmişse buna güveni kötüye kullanarak sahiplenme (veruntreuende Unterschlagung) denir."
+  },
+  "G191": {
+   "t": "Yasak silah",
+   "d": "Bu silahları hiç kimse edinemez veya bulunduramaz. Örnekler: muşta, kelebek bıçak ve fırlatma yıldızı."
+  },
+  "G192": {
+   "t": "Cürüm, ağır suç (Verbrechen)",
+   "d": "Asgari cezası bir yıl hapis cezası olan ağır bir suç. Örnekler: yağma (gasp) ve kasten öldürme (Totschlag)."
+  },
+  "G193": {
+   "t": "Hafif suç (Vergehen)",
+   "d": "Asgari cezası daha düşük olan veya para cezası öngörülen daha hafif bir suç. Örnekler: hırsızlık ve hakaret."
+  },
+  "G194": {
+   "t": "Orantılı (verhältnismäßig)",
+   "d": "Bir önlem uygundur ve abartılı değildir. Zarar, hedefle doğru bir orantı içindedir."
+  },
+  "G195": {
+   "t": "Teşebbüs (Versuch)",
+   "d": "Fail suça doğrudan başlar, ama suç tamamlanmaz. Cürümlerde (ağır suçlarda) teşebbüs her zaman cezalandırılır."
+  },
+  "G196": {
+   "t": "Geçici yakalama (vorläufige Festnahme)",
+   "d": "Herkes suçüstü yakalanan bir faili, kaçmak isterse veya kimliği belli değilse kısa süre tutabilir. Onu hemen polise teslim edersin."
+  },
+  "G197": {
+   "t": "Kast (Vorsatz)",
+   "d": "Ne yaptığını biliyorsun ve bunu istiyorsun. Böyle hareket eden kişi kasten hareket eder."
+  },
+  "G198": {
+   "t": "Silah",
+   "d": "Saldırı veya savunma için yapılmış bir nesne, örneğin ateşli silah veya muşta. Bıçaklar için taşımaya ilişkin ayrı yasaklar vardır."
+  },
+  "G199": {
+   "t": "Silah taşıma ruhsatı (Waffenschein)",
+   "d": "Bir ateşli silahı kendi mekânlarının dışında yanında taşıma izni. Edinme ve bulundurma için silah bulundurma kartı (Waffenbesitzkarte) gerekir."
+  },
+  "G200": {
+   "t": "WaffG (Alman Silah Kanunu)",
+   "d": "Silah Kanunu (Waffengesetz). Silahların edinilmesini, bulundurulmasını ve taşınmasını düzenler."
+  },
+  "G201": {
+   "t": "Tanık",
+   "d": "Bir şey görmüş veya duymuş olan kişi. Mahkemeye gelmek ve doğruyu söylemek zorundadır, tanıklıktan çekinme hakkı yoksa."
+  },
+  "G202": {
+   "t": "Beklenebilir, makul (zumutbar)",
+   "d": "Bu, senden beklenebilir. Bunun için kendini büyük bir tehlikeye sokmak zorunda değilsin."
+  },
+  "G203": {
+   "t": "Tek başına çalışma (Alleinarbeit)",
+   "d": "Başkalarının seni göremediği veya duyamadığı şekilde yalnız çalışırsın. Tehlike durumunda bir izleme sistemi yardımın gelmesini sağlamalıdır."
+  },
+  "G204": {
+   "t": "İş güvenliği (iş sağlığı ve güvenliği)",
+   "d": "Çalışanları işte kazalara ve hastalıklara karşı koruyan tüm önlemler. İşverenler ve çalışanlar buna katılmak zorundadır."
+  },
+  "G205": {
+   "t": "Çalışamaz durumda, iş göremez (arbeitsunfähig)",
+   "d": "Hastalık veya yaralanma nedeniyle çalışamazsın. Bunu bir doktor tespit eder."
+  },
+  "G206": {
+   "t": "İş kazası",
+   "d": "Sigortalı işin sırasında olan bir kaza, örneğin bir kontrol turunda. Kaza sigortası yardım eder ve öder."
+  },
+  "G207": {
+   "t": "Yetkin, ehil (befähigt)",
+   "d": "Bir görevi bedensel ve mesleki olarak güvenli şekilde yerine getirebilirsin. İşletme sahibi sadece uygun ve yetkin kişileri görevlendirebilir."
+  },
+  "G208": {
+   "t": "Sarhoş edici maddeler",
+   "d": "Algıyı ve tepkiyi bozan alkol veya uyuşturucu gibi maddeler. Görevde yasaktır."
+  },
+  "G209": {
+   "t": "Meslek birliği (kaza sigortası kurumu, Berufsgenossenschaft)",
+   "d": "Bir sektördeki firmalar için yasal kaza sigortası. İş kazalarından sonra yardım eder ve kazaları önleme yönetmelikleri çıkarır."
+  },
+  "G210": {
+   "t": "DGUV (Alman Yasal Kaza Sigortası Birliği)",
+   "d": "Alman Yasal Kaza Sigortası (Deutsche Gesetzliche Unfallversicherung). Meslek birliklerinin (Berufsgenossenschaften) ve kamu kaza sigortası kurumlarının (Unfallkassen) çatı birliğidir."
+  },
+  "G211": {
+   "t": "DGUV Yönetmeliği 1 (kaza önleme temel kuralları)",
+   "d": "Tüm işletmeler için temel kuralları içeren kaza önleme yönetmeliği. Örneğin iş güvenliği eğitimini (Unterweisung), kişisel koruyucu donanımı (PSA) ve ilk yardımı düzenler."
+  },
+  "G212": {
+   "t": "DGUV Yönetmeliği 23 (güvenlik hizmetleri için kaza önleme)",
+   "d": "Güvenlik ve koruma hizmetleri için kaza önleme yönetmeliği. İşletme sahipleri ve çalışanlar için geçerlidir."
+  },
+  "G213": {
+   "t": "Görev köpeği (Diensthund)",
+   "d": "Güvenlik hizmetinde çalışan bir köpek. Prensip olarak sınavdan geçmiş olmalıdır ve onu sadece yetkin bir köpek eğiticisi / idarecisi yönetebilir."
+  },
+  "G214": {
+   "t": "İş kazası uzman hekimi (Durchgangsarzt, D-Arzt)",
+   "d": "İş kazaları için özel bir doktor, D-Arzt da denir. Kaza sigortası onu yetkilendirmiştir."
+  },
+  "G215": {
+   "t": "İlk yardım",
+   "d": "Bir kazada veya acil durumda, kurtarma ekibi gelene kadar yapılan ilk önlemler. Herkes, kendisinden beklenebildiği ölçüde yardım etmek zorundadır."
+  },
+  "G216": {
+   "t": "İlk yardımcı (Ersthelfer)",
+   "d": "İşletmede yaralanmalarda ilk yardım yapan, eğitim almış kişi. İşletme sahibi yeterli sayıda ilk yardımcı olmasını sağlamak zorundadır."
+  },
+  "G217": {
+   "t": "Risk değerlendirmesi (Gefährdungsbeurteilung)",
+   "d": "İşveren, iş yerinde hangi tehlikelerin olduğunu kontrol eder. Sonra koruma önlemlerini belirler."
+  },
+  "G218": {
+   "t": "Yasal kaza sigortası",
+   "d": "Çalışanları iş kazalarında ve işe gidiş-geliş yolunda olan kazalarda korur. Primleri sadece işveren öder."
+  },
+  "G219": {
+   "t": "Köpek idarecisi (Hundeführer)",
+   "d": "Sınavdan geçmiş bir görev köpeğini yöneten yetkin kişi. Köpeği güvenli bir şekilde kontrol edebilmelidir."
+  },
+  "G220": {
+   "t": "Kontrol bildirimi (Kontrollmeldung)",
+   "d": "Belirli aralıklarla merkeze bildirimde bulunursun. Bildirim gelmezse merkez yardım göndermek zorundadır."
+  },
+  "G221": {
+   "t": "Kusur, arıza (Mangel)",
+   "d": "Cihazlarda veya iş yerinde bir hata veya hasar. Kendin gidermene izin yoksa onu hemen bildirirsin."
+  },
+  "G222": {
+   "t": "Kişisel acil durum sinyal cihazı (Personen-Notsignal-Anlage)",
+   "d": "Yalnız çalışan kişiler için bir cihaz. Tehlike anında otomatik olarak veya bir düğmeye basınca bir merkeze alarm gönderir."
+  },
+  "G223": {
+   "t": "PSA (Kişisel koruyucu donanım)",
+   "d": "Kişisel koruyucu donanım (Persönliche Schutzausrüstung), örneğin reflektörlü yelek, iş güvenliği ayakkabısı ve koruyucu eldiven. İşveren bunları ücretsiz sağlar."
+  },
+  "G224": {
+   "t": "SGB VII (Sosyal Kanun Kitabı, Yedinci Kitap)",
+   "d": "Sosyal Kanun Kitabı'nın (Sozialgesetzbuch) yedinci kitabı. Yasal kaza sigortasını düzenler."
+  },
+  "G225": {
+   "t": "Koma pozisyonu, yan yatış pozisyonu (stabile Seitenlage)",
+   "d": "Bilinci kapalı bir kişiyi rahat nefes alabilmesi için yan yatırırsın. Bunu, kişi normal nefes alıyorsa yaparsın."
+  },
+  "G226": {
+   "t": "Kaza bildirimi (Unfallanzeige)",
+   "d": "Biri üç günden fazla çalışamaz durumdaysa, işletme sahibi kazayı üç gün içinde meslek birliğine (Berufsgenossenschaft) bildirir. Ölümlü kazaları hemen bildirir."
+  },
+  "G227": {
+   "t": "İşletme sahibi, işveren (Unternehmer)",
+   "d": "İş güvenliğinde firmanın patronu. Çalışanlarının güvenliğinden sorumludur."
+  },
+  "G228": {
+   "t": "İş güvenliği eğitimi (Unterweisung)",
+   "d": "İşveren sana tehlikeleri ve koruma önlemlerini açıklar. Bu, işe başlamadan önce ve sonra en az yılda bir kez yapılır."
+  },
+  "G229": {
+   "t": "UVV (Kaza Önleme Yönetmeliği)",
+   "d": "Kaza önleme yönetmeliği (Unfallverhütungsvorschrift). İşte kaza olmaması için kurallar içerir."
+  },
+  "G230": {
+   "t": "VBG (İdari Meslek Birliği)",
+   "d": "İdari Meslek Birliği (Verwaltungs-Berufsgenossenschaft). Güvenlik ve koruma firmaları için yetkili kaza sigortası kurumudur."
+  },
+  "G231": {
+   "t": "Sigortalılar",
+   "d": "Yasal kaza sigortasında sigortalı olan kişiler, özellikle çalışanlar. Onlar da kaza önleme yönetmeliklerine uymak zorundadır."
+  },
+  "G232": {
+   "t": "Uyarı kıyafeti, yüksek görünürlüklü kıyafet",
+   "d": "Fosforlu renklerde, iyi görünen kıyafet, örneğin bir reflektörlü yelek. Bunu karayolu trafiğinde veya otoparklarda çalışırken giyersin."
+  },
+  "G233": {
+   "t": "Yol kazası (işe gidiş-geliş kazası, Wegeunfall)",
+   "d": "İşe veya eve giden doğrudan yolda olan bir kaza. Yasal olarak sigortalıdır, özel sebeplerle yapılan sapmalar çoğunlukla değildir."
+  },
+  "G234": {
+   "t": "AGG (Genel Eşit Muamele Kanunu)",
+   "d": "Genel Eşit Muamele Kanunu (Allgemeines Gleichbehandlungsgesetz). Örneğin köken, cinsiyet, din, engellilik veya yaş nedeniyle dezavantajlı duruma düşürülmeye (ayrımcılığa) karşı korur."
+  },
+  "G235": {
+   "t": "Aktif dinleme",
+   "d": "Dikkatle dinlersin, soru sorarsın ve duyduklarını kendi sözlerinle özetlersin. Böylece gerçek ilgi gösterirsin."
+  },
+  "G236": {
+   "t": "Çağrı, istek (Appell)",
+   "d": "Gönderenin alıcıda elde etmek istediği şey. Örnek: Daha hızlı olmasını sağlayın!"
+  },
+  "G237": {
+   "t": "Yardımcı köpek (Assistenzhund)",
+   "d": "Engelli bir insana yardım eden eğitimli bir köpek, örneğin bir rehber köpek. Prensip olarak köpeklerin yasak olduğu yerlere de girebilir."
+  },
+  "G238": {
+   "t": "Dezavantajlı duruma düşürme, ayrımcılık (Benachteiligung)",
+   "d": "Bir kişiye nesnel bir sebep olmadan diğerlerinden daha kötü davranılır. Buna ayrımcılık da denir."
+  },
+  "G239": {
+   "t": "Göz teması",
+   "d": "Konuştuğun kişinin gözlerine bakarsın. Bu ilgi gösterir, ama bazı kültürlerde farklı etki bırakabilir."
+  },
+  "G240": {
+   "t": "Yüzünü kurtarmak, onurunu korumak (das Gesicht wahren)",
+   "d": "Karşındaki kişi, başkalarının önünde utanmadan geri adım atabilir. Ona rezil olmadan bir çıkış yolu sunarsın."
+  },
+  "G241": {
+   "t": "Gerginliği azaltma (Deeskalation)",
+   "d": "Bir çatışmadaki gerginliği azaltırsın, örneğin sakin kalarak ve mesafe koyarak. Ne kadar erken, o kadar iyi."
+  },
+  "G242": {
+   "t": "Sen-mesajı (Du-Botschaft)",
+   "d": "Karşındaki hakkında konuşursun ve ona çoğu zaman suçlamada bulunursun. Örnek: Siz çok saygısızsınız! Bu bir saldırı gibi etki eder."
+  },
+  "G243": {
+   "t": "Kendi güvenliğini sağlama (Eigensicherung)",
+   "d": "İşte kendini korursun. Kendi güvenliğin önceliklidir, tehlike anında destek çağırırsın."
+  },
+  "G244": {
+   "t": "Giriş kontrolü (Einlasskontrolle)",
+   "d": "Girişte kimin içeri girebileceğini kontrol edersin, örneğin biletleri veya çantaları. Özel kontrollerde kişinin rızası gerekir."
+  },
+  "G245": {
+   "t": "Rıza, onay (Einverständnis)",
+   "d": "Bir kişi evet der ve bir şeyi kabul eder. Rızası olmadan onun üstünü yoklayamazsın."
+  },
+  "G246": {
+   "t": "Dış görünüş",
+   "d": "Nasıl göründüğün ve nasıl davrandığın, örneğin kıyafet ve duruş. Bakımlı bir dış görünüş güven oluşturur."
+  },
+  "G247": {
+   "t": "Tırmanma, gerginliğin artması (Eskalation)",
+   "d": "Bir çatışma adım adım kötüleşir. Glasl, birlikte yok oluşa kadar dokuz aşama tanımlar."
+  },
+  "G248": {
+   "t": "Etnik köken",
+   "d": "Bir halka veya bir kültüre ait olmak; burada ten rengi de rol oynar. Hiç kimse bu yüzden dezavantajlı duruma düşürülemez."
+  },
+  "G249": {
+   "t": "Pozitif stres / negatif stres (Eustress / Distress)",
+   "d": "Eustress, seni harekete geçiren pozitif strestir. Distress, sana yük olan negatif strestir."
+  },
+  "G250": {
+   "t": "Kapalı soru",
+   "d": "Bu soruya evet veya hayır ile cevap verilir. Örnek: Bu sizin çantanız mı?"
+  },
+  "G251": {
+   "t": "Jestler, el-kol hareketleri (Gestik)",
+   "d": "Konuşurken el ve kollarla yapılan hareketler. Onlar da bir mesaj gönderir."
+  },
+  "G252": {
+   "t": "Grup baskısı",
+   "d": "Grup, bireyin nasıl davrandığını etkiler. Grup içinde çekingenlikler çoğu zaman azalır."
+  },
+  "G253": {
+   "t": "Hale etkisi (Halo-Effekt)",
+   "d": "Bir algı hatası: Göze çarpan tek bir özellik tüm izlenimi belirler. Örnek: Pahalı bir takım elbise dürüst bir izlenim verir."
+  },
+  "G254": {
+   "t": "Alternatif seçenek (Handlungsalternative)",
+   "d": "Karşındaki kişiye izin verilen seçenekler arasında bir seçim hakkı verirsin. O zaman kendini daha az zorlanmış hisseder."
+  },
+  "G255": {
+   "t": "İşitme engelli",
+   "d": "Bir kişi kötü duyar veya hiç duymaz. Açık konuşursun, ona bakarsın veya bir şey yazarsın."
+  },
+  "G256": {
+   "t": "Ben-mesajı (Ich-Botschaft)",
+   "d": "Suçlamadan, kendi algın ve duygun hakkında konuşursun. Örnek: Birinin yaralanabileceğinden endişeleniyorum."
+  },
+  "G257": {
+   "t": "Kültürlerarası yetkinlik",
+   "d": "Başka kültürlerden insanlarla saygılı ve başarılı bir şekilde ilişki kurarsın. Farklılıkları kabul eder ve kendi davranışını gözden geçirirsin."
+  },
+  "G258": {
+   "t": "Genç (Jugendliche)",
+   "d": "14 ile 17 yaş arasındaki bir kişi. Gençler için ceza hukukunda Çocuk ve Gençlik Mahkemeleri Kanunu (Jugendgerichtsgesetz) geçerlidir."
+  },
+  "G259": {
+   "t": "İletişim",
+   "d": "İnsanlar sözlerle veya sözsüz bilgi alışverişi yapar. İletişim kurmamak mümkün değildir."
+  },
+  "G260": {
+   "t": "Çatışma",
+   "d": "Farklı çıkarlar, hedefler veya ihtiyaçlar karşı karşıya gelir. Bunlar görünüşte birbirine uymaz."
+  },
+  "G261": {
+   "t": "Beden dili",
+   "d": "Bedenin sözsüz bir şey gösterir, örneğin duruş, eller ve bakışla. Açık eller tehditkâr görünmez."
+  },
+  "G262": {
+   "t": "Müşteri odaklılık",
+   "d": "Davranışını müşterinin (Auftraggeber), ziyaretçilerin ve çalışanların haklı isteklerine göre ayarlarsın. Güler yüzlüsün, yardım eder ve bilgi verirsin."
+  },
+  "G263": {
+   "t": "Engelli insanlar",
+   "d": "Kalıcı bedensel, zihinsel veya ruhsal bir kısıtlaması olan insanlar. Onlarla doğrudan konuşursun ve yardımı dayatmadan teklif edersin."
+  },
+  "G264": {
+   "t": "Yüz ifadesi, mimik",
+   "d": "Yüzdeki hareketler, örneğin gülümseme veya kaş çatma. Duyguları gösterirler."
+  },
+  "G265": {
+   "t": "Sözsüz (sözel olmayan) iletişim",
+   "d": "Sözsüz anlaşma. Örnekler: yüz ifadesi, jestler, beden duruşu ve mesafe."
+  },
+  "G266": {
+   "t": "Açık uçlu soru",
+   "d": "Bir soru kelimesiyle (Almancada W-kelimesi) sorulan soru, örneğin: Ne oldu? Sadece evet veya hayır ile cevap verilemez."
+  },
+  "G267": {
+   "t": "Panik",
+   "d": "İnsanların paniğe kapılıp kontrolsüzce kaçtığı büyük korku. Bir kalabalıkta hızla diğerlerine yayılır."
+  },
+  "G268": {
+   "t": "Geri bildirim (Rückmeldung)",
+   "d": "Alıcı, mesajı nasıl anladığını gönderene gösterir. Buna feedback (geri bildirim) da denir."
+  },
+  "G269": {
+   "t": "Konu içeriği, olgusal içerik (Sachinhalt)",
+   "d": "Bir mesajın salt bilgisi, yani olgular. Örnek: Girişin önünde çok insan bekliyor."
+  },
+  "G270": {
+   "t": "Kendini ifade etme (Selbstkundgabe)",
+   "d": "Gönderen kendisi hakkında bir şey gösterir, örneğin duygularını. Buna kendini açma (Selbstoffenbarung) da denir."
+  },
+  "G271": {
+   "t": "Gönderici-alıcı modeli (Sender-Empfänger-Modell)",
+   "d": "Bir gönderici bir mesaj gönderir, bir alıcı onu alır ve yorumlar. Bu sırada yanlış anlamalar olabilir."
+  },
+  "G272": {
+   "t": "Güvenlik mesafesi",
+   "d": "Öfkeli bir kişiyle aranda bir kol boyundan fazla mesafe bırakırsın. Böylece tepki vermek için zamanın olur."
+  },
+  "G273": {
+   "t": "Stereotip, kalıp yargı",
+   "d": "Bir insan grubu hakkında basitleştirilmiş bir imaj. Gruptaki herkesin aynı olduğuna inanılır."
+  },
+  "G274": {
+   "t": "Stres",
+   "d": "Beden ve zihin baskıya veya tehlikeye tepki verir. Nabız ve tansiyon yükselir, görüş alanı daralır."
+  },
+  "G275": {
+   "t": "Dört taraf modeli (Vier-Seiten-Modell)",
+   "d": "Her mesajın dört tarafı vardır: konu içeriği, kendini ifade etme, ilişki ve çağrı (istek). Model Schulz von Thun'a aittir."
+  },
+  "G276": {
+   "t": "Önyargı",
+   "d": "Bir kişi veya grup hakkında, kontrol etmeden oluşturulmuş kesin bir görüş. Önyargılar adil olmayan muameleye yol açabilir."
+  },
+  "G277": {
+   "t": "Algı",
+   "d": "Bir şeyi duyularınla alırsın ve yorumlarsın. Algı yanlış olabilir, örneğin stres veya yorgunluk nedeniyle."
+  },
+  "G278": {
+   "t": "Sözcü, elebaşı (Wortführer)",
+   "d": "Bir grupta konuşan ve diğerlerini etkileyen kişi. Onunla sakin ve saygılı konuşursun."
+  },
+  "G279": {
+   "t": "Dış kabuk (çevre) izleme (Außenhautüberwachung)",
+   "d": "Bir binanın kapılarında, pencerelerinde ve duvarlarında bulunan dedektörler. İçeri girme teşebbüsünü bile bildirirler."
+  },
+  "G280": {
+   "t": "Biyometrik özellik",
+   "d": "Bir kişinin tanındığı bir vücut özelliği. Örnekler: parmak izi, yüz veya iris."
+  },
+  "G281": {
+   "t": "BMA (Yangın ihbar sistemi)",
+   "d": "Yangın ihbar (algılama) sistemi (Brandmeldeanlage). Yangınları algılar ve bildirir, örneğin itfaiyeye."
+  },
+  "G282": {
+   "t": "Yangın sınıfı",
+   "d": "Yangınların yanan maddeye göre sınıflandırılması: A katı, B sıvı, C gaz, D metal, F yemeklik yağ. Yangın söndürücüyü buna göre seçersin."
+  },
+  "G283": {
+   "t": "Yangından korunma talimatı (Brandschutzordnung)",
+   "d": "Bir binadaki yangından korunma kuralları, üç bölüm hâlinde. A bölümü herkes için asılan bir duyurudur."
+  },
+  "G284": {
+   "t": "EMA (Hırsız alarm sistemi)",
+   "d": "Hırsız (izinsiz giriş) alarm sistemi (Einbruchmeldeanlage). Biri bir binaya veya bir odaya izinsiz girdiğinde bildirir."
+  },
+  "G285": {
+   "t": "Tuzak izleme (Fallenüberwachung)",
+   "d": "Bir failin büyük olasılıkla geçeceği yerlerdeki dedektörler. Örnekler: koridorlar veya merdivenler."
+  },
+  "G286": {
+   "t": "Yanlış alarm (Falschalarm)",
+   "d": "Gerçek tehlike olmadan verilen alarm, örneğin kullanım hatası veya arızalı bir dedektör yüzünden. Yine de her alarmı önce ciddiye alırsın."
+  },
+  "G287": {
+   "t": "Yangın söndürücü",
+   "d": "Küçük yangınları söndürmek için bir cihaz. Ateşe rüzgârı arkana alarak müdahale edersin."
+  },
+  "G288": {
+   "t": "İtfaiye anahtar kasası (Feuerwehrschlüsseldepot, FSD)",
+   "d": "Binanın dışında, içinde bina anahtarı bulunan küçük bir kasa. Yangın alarmında itfaiye böylece zor kullanmadan içeri girer."
+  },
+  "G289": {
+   "t": "Kaçış ve kurtarma yolu",
+   "d": "Acil durumda insanların hızla dışarı çıkabildiği bir yol. Her zaman boş kalmalıdır."
+  },
+  "G290": {
+   "t": "Tehlike ihbar sistemi (Gefahrenmeldeanlage, GMA)",
+   "d": "Tehlikeleri algılayan ve bildiren sistemler için genel kavram. Örnekler: EMA, ÜMA ve BMA."
+  },
+  "G291": {
+   "t": "Genel ana anahtar (Generalhauptschlüssel)",
+   "d": "Bir kilit sistemindeki tüm kilitleri açan anahtar. Ana anahtarlar sadece bir kapı grubunu açar."
+  },
+  "G292": {
+   "t": "Yangın ihbar butonu (Handfeuermelder)",
+   "d": "Duvarda bulunan, çoğunlukla kırmızı bir ihbar cihazı. Bir yangın fark ettiğinde onu elle çalıştırırsın."
+  },
+  "G293": {
+   "t": "Karbondioksit (CO2)",
+   "d": "Söndürme için kullanılan bir gaz, örneğin elektronik cihazlarda. Küçük odalarda boğulma tehlikesi vardır."
+  },
+  "G294": {
+   "t": "Manyetik kontak",
+   "d": "Kapı ve pencerelerde bulunan bir dedektör. Biri kapıyı veya pencereyi açtığında bildirir."
+  },
+  "G295": {
+   "t": "Mekanik güvenlik önlemi",
+   "d": "Parmaklık, kilit ve hırsızlığa dayanıklı kapılar gibi yapı elemanları. Failleri durdurur ve içeri girmeyi geciktirir."
+  },
+  "G296": {
+   "t": "Dedektör, algılayıcı (Melder)",
+   "d": "Bir tehlikeyi algılayan cihaz, örneğin duman, ısı veya hareket. Bildirimi sisteme iletir."
+  },
+  "G297": {
+   "t": "Acil çıkış",
+   "d": "Acil durum için bir kapı. Boş kalmalı ve içeriden her zaman kolayca açılabilmelidir."
+  },
+  "G298": {
+   "t": "Acil çağrı (Notruf)",
+   "d": "110 (polis) veya 112 (itfaiye ve acil sağlık hizmeti) numarasının aranması. Nerede ve ne olduğunu söylersin ve ek soruları beklersin."
+  },
+  "G299": {
+   "t": "NSL (Acil çağrı ve hizmet merkezi)",
+   "d": "Acil çağrı ve hizmet merkezi (Notruf- und Serviceleitstelle). Bu merkezde her zaman personel vardır, alarmları alır ve önlemleri başlatır."
+  },
+  "G300": {
+   "t": "PIR dedektörü (pasif kızılötesi hareket dedektörü)",
+   "d": "Pasif kızılötesi hareket dedektörü. Hareket eden insanların ısısını algılar."
+  },
+  "G301": {
+   "t": "Duman dedektörü",
+   "d": "Dumanı algılayan otomatik bir yangın dedektörü. Yangınları çok erken bildirir."
+  },
+  "G302": {
+   "t": "Kurulu / devre dışı (scharf / unscharf)",
+   "d": "Kurulu (scharf): Hırsız alarm sistemi bir bildirimde alarm verir. Devre dışı (unscharf): Hırsızlık bildirimleri alarm vermez."
+  },
+  "G303": {
+   "t": "Kilit sistemi (Schließanlage)",
+   "d": "Bir binanın birlikte planlanmış tüm kilitleri ve anahtarları. Kaybolmuş bir bina anahtarı büyük bir risktir."
+  },
+  "G304": {
+   "t": "Sessiz alarm",
+   "d": "Alarm olay yerinde duyulmaz. Doğrudan yardım çağıran bir merkeze gider."
+  },
+  "G305": {
+   "t": "Aldatıcı alarm (Täuschungsalarm)",
+   "d": "Bir dedektör tehlikeye benzeyen bir şeye tepki verir. Örnek: Bir duman dedektörü su buharını bildirir."
+  },
+  "G306": {
+   "t": "ÜMA (Soygun / saldırı alarm sistemi)",
+   "d": "Soygun (saldırı) alarm sistemi (Überfallmeldeanlage). Bir soygunda çoğunlukla elle çalıştırılır, çoğu zaman sessiz alarm olarak."
+  },
+  "G307": {
+   "t": "Yangın üçgeni",
+   "d": "Bir yangın için aynı anda üç şey gerekir: yanıcı madde, oksijen ve tutuşturma enerjisi. Biri eksik olursa yangın söner."
+  },
+  "G308": {
+   "t": "Tekli geçiş sistemi (Vereinzelungsanlage)",
+   "d": "Bir turnike veya bir geçiş kabini (kilitli geçiş). Her yetki için sadece bir kişiyi geçirir."
+  },
+  "G309": {
+   "t": "Kilitlenme izleme (Verschlussüberwachung)",
+   "d": "Bir dedektör, bir kapının gerçekten kilitli olup olmadığını kontrol eder. Örnek: sürgü kontağı."
+  },
+  "G310": {
+   "t": "Bekçi kontrol sistemi (Wächterkontrollsystem)",
+   "d": "Bir sistem, tur sırasında hangi kontrol noktalarına ne zaman ulaştığını kaydeder. Böylece turlar kanıtlanabilir."
+  },
+  "G311": {
+   "t": "Isı dedektörü",
+   "d": "Yüksek sıcaklıklar veya hızlı sıcaklık artışı için otomatik bir yangın dedektörü. Mutfaklar için uygundur."
+  },
+  "G312": {
+   "t": "Geçiş kontrolü (Zutrittskontrolle)",
+   "d": "Bir sistem, bir alana kimin girebileceğini kontrol eder. Bu bilgiyle (PIN), sahip olunan bir şeyle (kart) veya vücut özellikleriyle olur."
+  },
+  "G313": {
+   "t": "Zorunlu işleyiş (Zwangsläufigkeit)",
+   "d": "EMA'da kullanım hatalarına karşı koruma. Sistemi sadece tüm dedektörler sakin durumdaysa kurabilirsin ve alana yanlışlıkla girmezsin."
+  }
+ }
+}
