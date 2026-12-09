@@ -417,7 +417,11 @@
         '<div class="card small" style="margin:12px 0"><strong>Inhalt von Test ' + n + ":</strong> " + Object.keys(byArea).sort().map(function (a) { return esc(SHORT[a]) + " (" + byArea[a] + ")"; }).join(" · ") + "</div>" +
         '<h2 id="glossar">Glossar zu Test ' + n + "</h2>" +
         '<div class="row no-print" style="margin-bottom:10px">' + langSelect() + '<input id="gsearch" type="search" placeholder="Begriff suchen …" aria-label="Begriff suchen"><span class="small muted" id="gcount">' + terms.length + ' Begriffe</span><div class="spacer"></div><button class="btn sm ghost" onclick="window.print()">Glossar drucken</button></div>' +
-        '<div class="gloss">' + terms.map(glossCard).join("") + "</div>" +
+        '<div class="chips no-print">' + BANK.map(function (a) { var c = terms.filter(function (t) { return t.area === a.area; }).length; return c ? '<a href="#modul-' + n + '" data-jump="ga' + a.area + '" class="pill">' + a.area + ". " + esc(SHORT[a.area]) + " (" + c + ")</a>" : ""; }).join("") + "</div>" +
+        BANK.map(function (a) {
+          var ts = terms.filter(function (t) { return t.area === a.area; });
+          return ts.length ? '<h3 class="garea" id="ga' + a.area + '">' + a.area + ". " + esc(SHORT[a.area]) + ' <span class="muted small">(' + ts.length + ' Begriffe)</span></h3><div class="gloss">' + ts.map(glossCard).join("") + "</div>" : "";
+        }).join("") +
         '<div class="row no-print" style="margin-top:16px"><a class="btn" href="#modulkarten-' + n + '">Weiter: Lernkarten</a><a class="btn orange" href="#modulueben-' + n + '">Übungsmodus starten</a></div>';
       view(html, "tests");
       bindGloss(draw);

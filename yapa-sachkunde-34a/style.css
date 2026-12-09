@@ -174,3 +174,8 @@ h3{font-size:1.08rem;margin:.2em 0 .4em;color:var(--navy)}
 .qt{padding:6px 0;border-top:1px solid var(--line);font-size:.92rem}
 .qt:first-of-type{border-top:0}
 @media print{.gloss{display:block}.gterm{box-shadow:none;margin-bottom:8px}}
+.tile .pill{align-self:flex-start}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+.chips .pill{text-decoration:none;padding:5px 10px}
+.chips .pill:hover{background:var(--orange);color:#fff}
+.garea{margin-top:18px;scroll-margin-top:80px}
