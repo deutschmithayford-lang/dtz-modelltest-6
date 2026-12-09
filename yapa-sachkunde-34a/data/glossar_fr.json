@@ -1,0 +1,1257 @@
+{
+ "lang": "fr",
+ "terms": {
+  "G001": {
+   "t": "Condition (assortie à une autorisation)",
+   "d": "Une condition supplémentaire liée à une autorisation. L’autorité la fixe pour protéger le public ou les donneurs d’ordre."
+  },
+  "G002": {
+   "t": "Donneur d’ordre (client)",
+   "d": "Le client qui charge l’entreprise de sécurité d’une mission et qui la paie. Il peut par exemple lui transférer son droit de décider qui peut entrer dans les lieux (Hausrecht)."
+  },
+  "G003": {
+   "t": "Pouvoir (habilitation)",
+   "d": "Un droit de faire une chose précise. Ce pouvoir vient d’une loi ou d’une mission."
+  },
+  "G004": {
+   "t": "habilité, autorisé",
+   "d": "Tu as le droit de faire quelque chose. Non autorisé veut dire : tu n’as pas ce droit."
+  },
+  "G005": {
+   "t": "Délégation de prérogatives de puissance publique à une personne privée (Beleihung)",
+   "d": "L’État donne des pouvoirs de puissance publique à une personne privée. C’est possible seulement par une loi ou sur une base légale, par exemple pour les contrôles de sûreté aérienne."
+  },
+  "G006": {
+   "t": "Secret d’affaires et secret commercial",
+   "d": "Des informations secrètes d’une entreprise, par exemple des codes d’alarme ou des horaires de ronde. Les personnes non autorisées ne doivent pas les connaître."
+  },
+  "G007": {
+   "t": "Registre des agents de sécurité (Bewacherregister)",
+   "d": "Un registre électronique national pour les entreprises de sécurité et les agents de sécurité. L’entreprise doit y déclarer les agents avant leur mission."
+  },
+  "G008": {
+   "t": "Activité de surveillance et de gardiennage (Bewachungsgewerbe)",
+   "d": "Une entreprise surveille contre de l’argent la vie ou les biens d’autres personnes. Pour cela, elle a besoin d’une autorisation."
+  },
+  "G009": {
+   "t": "BewachV (règlement sur les activités de surveillance, Bewachungsverordnung)",
+   "d": "Règlement sur les activités de surveillance. Il contient des règles précises pour les entreprises de sécurité et les agents de sécurité, par exemple sur la carte professionnelle et les consignes de service."
+  },
+  "G010": {
+   "t": "Casier judiciaire fédéral (Bundeszentralregister)",
+   "d": "Un registre de l’État avec les condamnations pénales. L’autorité le consulte quand elle vérifie la fiabilité."
+  },
+  "G011": {
+   "t": "Consignes de service (Dienstanweisung)",
+   "d": "Des règles écrites de l’employeur pour ton service de surveillance. Tu en reçois une copie et tu confirmes la réception par ta signature."
+  },
+  "G012": {
+   "t": "Carte professionnelle (carte de service)",
+   "d": "Une carte de ton employeur avec ta photo. Tu dois toujours l’avoir sur toi pendant le service."
+  },
+  "G013": {
+   "t": "Tenue de service",
+   "d": "Les vêtements que tu portes pendant le service. Ils ne doivent pas ressembler à un uniforme de la police ou de l’armée (Bundeswehr)."
+  },
+  "G014": {
+   "t": "Fouille / perquisition",
+   "d": "On cherche des objets dans un logement ou sur une personne. C’est une mesure de puissance publique, autorisée seulement par la loi."
+  },
+  "G015": {
+   "t": "Nécessité (principe du moyen le plus doux)",
+   "d": "Tu peux faire seulement ce qui est vraiment nécessaire. Parmi plusieurs moyens aussi efficaces, tu choisis le plus doux."
+  },
+  "G016": {
+   "t": "Autorisation selon le § 34a GewO",
+   "d": "L’autorité compétente doit autoriser l’activité de surveillance. Sans cette autorisation, l’entreprise n’a pas le droit de faire de la surveillance."
+  },
+  "G017": {
+   "t": "Liberté de la personne (liberté individuelle)",
+   "d": "Personne n’a le droit de te retenir ou de t’enfermer sans raison juridique. La Loi fondamentale (Grundgesetz) protège cela."
+  },
+  "G018": {
+   "t": "Privation de liberté",
+   "d": "Une personne est retenue ou enfermée. Seul un juge décide d’une privation de liberté de longue durée."
+  },
+  "G019": {
+   "t": "Prévention des dangers (Gefahrenabwehr)",
+   "d": "On empêche qu’un dommage arrive. C’est une mission de la police et des autorités de police administrative."
+  },
+  "G020": {
+   "t": "Amende administrative (Geldbuße)",
+   "d": "De l’argent qu’on doit payer à l’autorité pour une contravention administrative. On dit aussi Bußgeld."
+  },
+  "G021": {
+   "t": "Situation financière saine",
+   "d": "Tes finances sont en ordre. En cas de procédure d’insolvabilité, ce n’est en général pas le cas."
+  },
+  "G022": {
+   "t": "Séparation des pouvoirs",
+   "d": "Le pouvoir de l’État a trois parties : le pouvoir législatif, l’administration et les tribunaux. Ainsi, ils se contrôlent mutuellement."
+  },
+  "G023": {
+   "t": "Monopole étatique de la violence légitime",
+   "d": "Seul l’État a le droit d’utiliser la force pour faire respecter le droit. Ce sont par exemple la police et la justice qui le font."
+  },
+  "G024": {
+   "t": "Activité professionnelle indépendante (Gewerbe)",
+   "d": "Un travail indépendant qu’on fait de façon durable. On veut gagner de l’argent avec."
+  },
+  "G025": {
+   "t": "Exploitant (chef d’entreprise, Gewerbetreibende)",
+   "d": "Cette personne exerce une activité professionnelle, par exemple une entreprise de sécurité. Elle est le chef et porte la responsabilité."
+  },
+  "G026": {
+   "t": "à titre professionnel (commercial)",
+   "d": "Tu fais quelque chose régulièrement pour gagner de l’argent. Le contraire, c’est à titre privé ou une seule fois."
+  },
+  "G027": {
+   "t": "GewO (code allemand des activités professionnelles, Gewerbeordnung)",
+   "d": "Code des activités professionnelles. Cette loi règle les activités professionnelles ; l’activité de surveillance est au § 34a."
+  },
+  "G028": {
+   "t": "Grand événement (manifestation de grande ampleur)",
+   "d": "Un grand événement avec beaucoup de monde, par exemple un concert. Pour le contrôle d’accès, seul le personnel d’encadrement a besoin de l’examen de compétence (Sachkundeprüfung)."
+  },
+  "G029": {
+   "t": "Loi fondamentale (Grundgesetz, constitution allemande)",
+   "d": "La constitution de l’Allemagne. Elle contient les droits fondamentaux et les règles les plus importantes pour l’État."
+  },
+  "G030": {
+   "t": "Droits fondamentaux",
+   "d": "Des droits importants dans la Loi fondamentale, par exemple la dignité humaine et la liberté. Ils te protègent surtout contre l’État."
+  },
+  "G031": {
+   "t": "Assurance responsabilité civile",
+   "d": "Une assurance paie les dommages que tu causes à d’autres personnes. Les entreprises de sécurité en ont besoin, par exemple au moins 1 million d’euros pour les dommages corporels."
+  },
+  "G032": {
+   "t": "Droit de décider qui peut entrer et rester dans les lieux (Hausrecht)",
+   "d": "Le titulaire décide qui peut entrer dans un bâtiment ou un terrain et y rester. Il peut confier l’exercice de ce droit à un service de sécurité."
+  },
+  "G033": {
+   "t": "Interdiction d’accès aux lieux (Hausverbot)",
+   "d": "Le titulaire du Hausrecht interdit à une personne d’entrer dans le bâtiment. Dans les administrations publiques, il lui faut pour cela un motif objectif."
+  },
+  "G034": {
+   "t": "Prérogatives de puissance publique",
+   "d": "Des pouvoirs d’intervention particuliers de l’État, par exemple l’ordre de quitter les lieux (Platzverweis) ou la fouille. Les agents de sécurité privés n’ont normalement pas ces droits."
+  },
+  "G035": {
+   "t": "Contrôle d’identité",
+   "d": "On vérifie qui est une personne, par exemple avec sa pièce d’identité. Seule la police peut le faire par la contrainte."
+  },
+  "G036": {
+   "t": "IHK (Chambre de commerce et d’industrie, Industrie- und Handelskammer)",
+   "d": "Chambre de commerce et d’industrie. Elle organise la formation d’information (Unterrichtung) et l’examen de compétence (Sachkundeprüfung)."
+  },
+  "G037": {
+   "t": "Droits de toute personne (Jedermannrechte)",
+   "d": "Toute personne a ces droits, y compris le personnel de sécurité. Exemples : la légitime défense, l’état de nécessité, l’auto-assistance (Selbsthilfe) et l’arrestation provisoire."
+  },
+  "G038": {
+   "t": "Ronde de contrôle",
+   "d": "Tu parcours un trajet et tu vérifies que tout est en ordre. On dit aussi tournée (Rundgang) ou patrouille (Streife)."
+  },
+  "G039": {
+   "t": "Agent de surveillance de magasin (détective de magasin)",
+   "d": "Une personne qui protège les magasins contre les voleurs à l’étalage. Pour cela, il faut l’examen de compétence (Sachkundeprüfung)."
+  },
+  "G040": {
+   "t": "Principe de légalité des poursuites (Legalitätsprinzip)",
+   "d": "La police et le parquet doivent poursuivre les infractions pénales s’il y a assez d’indices. Ils ne peuvent pas décider librement."
+  },
+  "G041": {
+   "t": "Fonction d’encadrement",
+   "d": "Tu diriges d’autres agents de sécurité et tu as des responsabilités. Dans certains domaines, tu as alors besoin de l’examen de compétence (Sachkundeprüfung)."
+  },
+  "G042": {
+   "t": "Dignité humaine",
+   "d": "Chaque être humain a une valeur et doit être traité avec respect. Personne n’a le droit de porter atteinte à cette dignité."
+  },
+  "G043": {
+   "t": "Non-dénonciation d’infractions projetées",
+   "d": "Tu apprends de façon crédible que quelqu’un prépare une infraction grave, par exemple un assassinat. Tu dois alors informer à temps la police ou les personnes menacées."
+  },
+  "G044": {
+   "t": "Site (objet surveillé)",
+   "d": "Le bâtiment ou le terrain que tu surveilles. Sa protection s’appelle la protection de site (Objektschutz)."
+  },
+  "G045": {
+   "t": "Ordre public",
+   "d": "Des règles non écrites pour bien vivre ensemble. La plupart des gens pensent que ces règles sont nécessaires."
+  },
+  "G046": {
+   "t": "Sécurité publique",
+   "d": "La protection de toutes les lois, des droits de chaque personne et de l’État. Exemples : la vie, la santé et la propriété."
+  },
+  "G047": {
+   "t": "Voie publique (espace de circulation public)",
+   "d": "Des rues et des places que tout le monde peut utiliser. Pour les rondes à ces endroits et dans les centres commerciaux, tu as besoin de l’examen de compétence (Sachkundeprüfung)."
+  },
+  "G048": {
+   "t": "Principe d’opportunité des poursuites (Opportunitätsprinzip)",
+   "d": "L’autorité peut décider elle-même si elle poursuit une infraction. Cela vaut pour les contraventions administratives."
+  },
+  "G049": {
+   "t": "Autorité de police administrative (Ordnungsbehörde)",
+   "d": "Un service de l’administration, par exemple le service de l’ordre public (Ordnungsamt). Il écarte les dangers pour la sécurité et l’ordre publics."
+  },
+  "G050": {
+   "t": "Contravention administrative (Ordnungswidrigkeit)",
+   "d": "Une violation d’une règle qui n’est pas une infraction pénale. La conséquence est une amende administrative, par exemple pour stationnement interdit."
+  },
+  "G051": {
+   "t": "Ordre de quitter les lieux (Platzverweis)",
+   "d": "La police ou le service de l’ordre public renvoie une personne d’un endroit. Les agents de sécurité privés peuvent seulement demander de partir sur la base du Hausrecht."
+  },
+  "G052": {
+   "t": "Fonctionnaires de police (policiers)",
+   "d": "Une personne qui travaille pour l’État dans la police. Elle a des prérogatives de puissance publique, le personnel de sécurité ne les a pas."
+  },
+  "G053": {
+   "t": "définitif (passé en force de chose jugée)",
+   "d": "Un jugement est définitif. Personne ne peut plus le faire modifier par un tribunal supérieur."
+  },
+  "G054": {
+   "t": "Examen de compétence (Sachkundeprüfung)",
+   "d": "Un examen à l’IHK avec une partie écrite et une partie orale. Tu en as besoin pour certaines activités, par exemple comme agent de surveillance de magasin."
+  },
+  "G055": {
+   "t": "Formation d’information obligatoire (Unterrichtung)",
+   "d": "Un cours à l’IHK d’au moins 40 unités de cours de 45 minutes chacune. Il n’y a pas d’examen comme pour la Sachkundeprüfung ; à la fin, tu reçois une attestation."
+  },
+  "G056": {
+   "t": "Inviolabilité du domicile",
+   "d": "Ton logement est particulièrement protégé. Les autres peuvent y entrer seulement avec ton autorisation ou pour un motif prévu par la loi."
+  },
+  "G057": {
+   "t": "sans délai (immédiatement)",
+   "d": "Tu agis tout de suite et sans pause inutile. Tu n’attends pas sans raison."
+  },
+  "G058": {
+   "t": "Obligation de confidentialité (secret professionnel)",
+   "d": "Tu ne dois pas raconter à d’autres les informations confidentielles du service. Cela vaut aussi pour la famille et les amis, et après la fin du travail."
+  },
+  "G059": {
+   "t": "Agent de sécurité (Wachperson)",
+   "d": "Une personne qui fait des tâches de surveillance dans le secteur de la surveillance. Elle a besoin au minimum de la formation d’information (Unterrichtung)."
+  },
+  "G060": {
+   "t": "Service de sécurité interne (Werkschutz)",
+   "d": "Une entreprise surveille son propre site avec ses propres salariés. Pour cela, elle n’a pas besoin d’autorisation selon le § 34a GewO."
+  },
+  "G061": {
+   "t": "admissible, licite",
+   "d": "Quelque chose est permis par le droit. Inadmissible veut dire : ce n’est pas permis."
+  },
+  "G062": {
+   "t": "Autorité compétente",
+   "d": "Le service qui est responsable d’une affaire. Pour l’autorisation, c’est le plus souvent le service des activités professionnelles (Gewerbeamt) ou le service de l’ordre public (Ordnungsamt)."
+  },
+  "G063": {
+   "t": "Fiabilité (honorabilité)",
+   "d": "L’autorité vérifie si on peut te faire confiance. Une personne condamnée pour certaines infractions est le plus souvent considérée comme non fiable."
+  },
+  "G064": {
+   "t": "anonyme",
+   "d": "On ne peut pas savoir de quelle personne il s’agit. Les données anonymes ne sont pas des données personnelles."
+  },
+  "G065": {
+   "t": "Autorité de contrôle (protection des données)",
+   "d": "Un organisme de l’État qui contrôle la protection des données. Toute personne peut y déposer une plainte."
+  },
+  "G066": {
+   "t": "Droit d’accès",
+   "d": "Toute personne peut demander quelles données sont enregistrées sur elle. Le responsable du traitement répond sans délai, au plus tard après un mois."
+  },
+  "G067": {
+   "t": "BDSG (loi fédérale allemande sur la protection des données, Bundesdatenschutzgesetz)",
+   "d": "Loi fédérale sur la protection des données. Elle complète le RGPD (DSGVO) en Allemagne, par exemple pour la vidéosurveillance."
+  },
+  "G068": {
+   "t": "Intérêt légitime",
+   "d": "Une bonne raison reconnue par le droit, par exemple la protection contre le vol. Les intérêts de la personne concernée ne doivent pas l’emporter."
+  },
+  "G069": {
+   "t": "Catégories particulières de données personnelles",
+   "d": "Des données particulièrement privées, par exemple sur la santé, la religion ou l’origine ethnique. Elles sont protégées de façon particulièrement stricte."
+  },
+  "G070": {
+   "t": "Registre des visiteurs (liste des visiteurs)",
+   "d": "Une liste avec des données des visiteurs, par exemple le nom et l’heure. Les autres visiteurs ne doivent pas voir les inscriptions."
+  },
+  "G071": {
+   "t": "Personne concernée",
+   "d": "La personne dont il s’agit des données. Elle a des droits, par exemple le droit d’accès et le droit à l’effacement."
+  },
+  "G072": {
+   "t": "Minimisation des données",
+   "d": "On collecte seulement les données nécessaires pour la finalité. Plus de données n’est pas permis."
+  },
+  "G073": {
+   "t": "Violation de données (fuite de données)",
+   "d": "Des données sont perdues ou des personnes non autorisées les voient. Tu le signales tout de suite, car le responsable du traitement doit en général le notifier à l’autorité de contrôle dans les 72 heures."
+  },
+  "G074": {
+   "t": "DSGVO (Règlement général sur la protection des données, RGPD)",
+   "d": "Règlement général sur la protection des données de l’UE. Il s’applique directement dans tous les États de l’UE depuis 2018 et protège les données personnelles."
+  },
+  "G075": {
+   "t": "Consentement",
+   "d": "La personne concernée dit oui au traitement des données de façon libre, informée et claire. Le silence n’est pas un consentement."
+  },
+  "G076": {
+   "t": "Données de santé",
+   "d": "Des informations sur les maladies ou la santé d’une personne. Elles font partie des données particulièrement protégées."
+  },
+  "G077": {
+   "t": "Panneau d’information",
+   "d": "Un panneau placé avant la zone surveillée. Il indique la vidéosurveillance ainsi que le nom et les coordonnées du responsable du traitement."
+  },
+  "G078": {
+   "t": "Sphère intime",
+   "d": "La partie tout à fait privée de la vie d’une personne, par exemple aux toilettes ou dans un vestiaire. La vidéosurveillance y est interdite."
+  },
+  "G079": {
+   "t": "Effacement (suppression)",
+   "d": "Des données enregistrées sont supprimées définitivement. Cela doit se faire quand on n’en a plus besoin pour la finalité."
+  },
+  "G080": {
+   "t": "Personne physique",
+   "d": "Un être humain. Les entreprises et les associations ne sont pas des personnes physiques."
+  },
+  "G081": {
+   "t": "Parole prononcée à titre privé (non publique)",
+   "d": "Une conversation privée qui n’est pas destinée à tout le monde. L’enregistrer en secret est une infraction pénale."
+  },
+  "G082": {
+   "t": "Espace accessible au public",
+   "d": "Un lieu où tout le monde peut entrer, par exemple un grand magasin ou une gare. La vidéosurveillance y est soumise à des règles strictes."
+  },
+  "G083": {
+   "t": "Carte d’identité (Personalausweis)",
+   "d": "La pièce d’identité officielle des Allemands. Personne ne peut exiger que tu la remettes, et une copie est permise seulement avec ton accord."
+  },
+  "G084": {
+   "t": "Données personnelles (données à caractère personnel)",
+   "d": "Toutes les informations sur une personne identifiée ou identifiable. Exemples : le nom, une image vidéo ou une plaque d’immatriculation."
+  },
+  "G085": {
+   "t": "Responsabilité (obligation de rendre des comptes)",
+   "d": "Le responsable du traitement doit pouvoir prouver qu’il respecte la protection des données. Il le fait par exemple avec une documentation."
+  },
+  "G086": {
+   "t": "Base juridique (base légale)",
+   "d": "Une règle dans la loi qui permet quelque chose. Sans base juridique, le traitement des données est interdit."
+  },
+  "G087": {
+   "t": "Limitation de la conservation",
+   "d": "Les données restent enregistrées seulement aussi longtemps que nécessaire pour la finalité. Ensuite, on les efface."
+  },
+  "G088": {
+   "t": "Durée de conservation",
+   "d": "C’est le temps pendant lequel les données restent enregistrées. Pour des enregistrements vidéo sans incident, 72 heures suffisent en général."
+  },
+  "G089": {
+   "t": "Responsable du traitement",
+   "d": "L’organisme qui décide de la finalité et des moyens du traitement des données. C’est en général l’entreprise, pas le salarié individuel."
+  },
+  "G090": {
+   "t": "Traitement (des données)",
+   "d": "Toute utilisation de données. Exemples : collecter, enregistrer, transmettre et effacer."
+  },
+  "G091": {
+   "t": "Confidentialité",
+   "d": "Seules les personnes autorisées peuvent voir les données. Tu protèges les données des regards étrangers et contre l’accès non autorisé."
+  },
+  "G092": {
+   "t": "Vidéosurveillance",
+   "d": "Des caméras observent ou filment une zone. C’est un traitement de données, permis seulement avec une base juridique et une information."
+  },
+  "G093": {
+   "t": "Retrait (du consentement)",
+   "d": "Tu reprends ton consentement. C’est possible à tout moment et cela vaut à partir de ce moment pour l’avenir."
+  },
+  "G094": {
+   "t": "Limitation des finalités",
+   "d": "Tu peux utiliser les données seulement pour la finalité fixée. L’utilisation privée est interdite."
+  },
+  "G095": {
+   "t": "État de nécessité agressif (§ 904 BGB)",
+   "d": "Tu endommages un bien d’autrui qui n’a rien à voir avec le danger, pour écarter un danger beaucoup plus grand. Le propriétaire reçoit une indemnisation."
+  },
+  "G096": {
+   "t": "Droit (prétention juridique, créance)",
+   "d": "Le droit d’exiger quelque chose d’une autre personne. Un exemple est le paiement d’une facture."
+  },
+  "G097": {
+   "t": "Obligation de déclaration",
+   "d": "Tu dois signaler quelque chose à un service, par exemple un objet trouvé ou un accident. La loi l’exige."
+  },
+  "G098": {
+   "t": "Contrat de travail",
+   "d": "Un contrat entre toi et ton employeur. Tu travailles selon ses instructions et tu reçois un salaire."
+  },
+  "G099": {
+   "t": "Devoir de surveillance",
+   "d": "Les parents doivent surveiller leurs enfants. S’ils manquent à ce devoir, ils peuvent être responsables des dommages."
+  },
+  "G100": {
+   "t": "Capacité juridique limitée (capacité de contracter restreinte)",
+   "d": "Les enfants et les jeunes de 7 à 17 ans ont une capacité de contracter limitée. Pour beaucoup de contrats, ils ont besoin de l’accord des parents."
+  },
+  "G101": {
+   "t": "Possession (≠ propriété)",
+   "d": "Tu as réellement une chose sous ton pouvoir. Un voleur aussi est possesseur, mais pas propriétaire."
+  },
+  "G102": {
+   "t": "Détenteur pour le compte d’autrui (Besitzdiener)",
+   "d": "Tu utilises une chose pour ton employeur, selon ses instructions, par exemple une radio. Le possesseur est l’employeur, pas toi."
+  },
+  "G103": {
+   "t": "Reprise de possession par la force (Besitzkehr)",
+   "d": "Un auteur t’a pris une chose. Tu as le droit de la lui reprendre par la force en flagrant délit ou pendant une poursuite immédiate."
+  },
+  "G104": {
+   "t": "Défense de la possession (Besitzwehr)",
+   "d": "Tu as le droit de te défendre par la force contre un trouble illicite de la possession (verbotene Eigenmacht), tant qu’il dure. La force doit être nécessaire."
+  },
+  "G105": {
+   "t": "Contrat de surveillance (contrat de gardiennage)",
+   "d": "Un contrat entre l’entreprise de sécurité et le donneur d’ordre. L’entreprise doit la surveillance, le donneur d’ordre doit la rémunération."
+  },
+  "G106": {
+   "t": "BGB (Code civil allemand, Bürgerliches Gesetzbuch)",
+   "d": "Code civil. Il règle les droits entre personnes privées, par exemple les contrats, la propriété et les dommages et intérêts."
+  },
+  "G107": {
+   "t": "État de nécessité défensif (§ 228 BGB)",
+   "d": "Un danger vient d’une chose ou d’un animal. Tu as le droit d’endommager cette chose si c’est nécessaire et pas disproportionné."
+  },
+  "G108": {
+   "t": "Contrat de services (Dienstvertrag)",
+   "d": "On doit une activité, mais pas un résultat précis. Un contrat de surveillance est le plus souvent un contrat de services."
+  },
+  "G109": {
+   "t": "Propriété",
+   "d": "Une chose t’appartient juridiquement. Le propriétaire peut en principe en faire ce qu’il veut."
+  },
+  "G110": {
+   "t": "Ayant droit (à la restitution d’un objet trouvé)",
+   "d": "La personne qui a le droit de récupérer un objet trouvé, en général le propriétaire. Si elle ne se manifeste pas, celui qui l’a trouvé en devient propriétaire après six mois."
+  },
+  "G111": {
+   "t": "Preuve libératoire (preuve de la diligence)",
+   "d": "L’employeur prouve qu’il a choisi et encadré le salarié avec soin. Alors il n’est pas responsable selon le § 831 BGB."
+  },
+  "G112": {
+   "t": "Reprise d’un bien immobilier par la force (Entsetzung)",
+   "d": "Des inconnus ont occupé ton terrain sans autorisation. Tu as le droit de les faire partir immédiatement après, avec seulement autant de force que nécessaire."
+  },
+  "G113": {
+   "t": "Récompense de l’inventeur (récompense pour objet trouvé)",
+   "d": "Une récompense pour la personne qui a trouvé l’objet. Elle est de 5 pour cent de la valeur jusqu’à 500 euros et de 3 pour cent du reste."
+  },
+  "G114": {
+   "t": "Objet trouvé",
+   "d": "Une chose perdue que quelqu’un trouve. Si le propriétaire est inconnu, celui qui l’a trouvée déclare les objets de plus de 10 euros au bureau des objets trouvés."
+  },
+  "G115": {
+   "t": "Capacité de contracter (capacité d’exercice, Geschäftsfähigkeit)",
+   "d": "Tu peux conclure toi-même des contrats valables. À partir de 18 ans, tu as la pleine capacité ; en dessous de 7 ans, tu es incapable de contracter."
+  },
+  "G116": {
+   "t": "Commettant (Geschäftsherr)",
+   "d": "L’employeur qui emploie un auxiliaire pour une tâche. Il est responsable s’il ne peut pas s’exonérer."
+  },
+  "G117": {
+   "t": "Responsabilité (civile)",
+   "d": "Tu dois répondre d’un dommage et le payer. On dit : tu es responsable."
+  },
+  "G118": {
+   "t": "Erreur",
+   "d": "Tu crois quelque chose qui n’est pas vrai. En cas de Selbsthilfe par erreur, tu dois quand même réparer le dommage."
+  },
+  "G119": {
+   "t": "Locataire",
+   "d": "Une personne qui utilise un logement contre de l’argent. Dans un logement loué, c’est le locataire qui a le Hausrecht, pas le bailleur."
+  },
+  "G120": {
+   "t": "Mineurs",
+   "d": "Une personne de moins de 18 ans. Elle n’est pas encore majeure."
+  },
+  "G121": {
+   "t": "Aide des autorités (de l’État)",
+   "d": "De l’aide de l’État, par exemple de la police ou d’un tribunal. La Selbsthilfe est permise seulement si cette aide n’arrive pas à temps."
+  },
+  "G122": {
+   "t": "Capacité juridique (capacité de jouissance)",
+   "d": "Tu peux avoir des droits et des obligations. Elle commence à la naissance."
+  },
+  "G123": {
+   "t": "Bien juridique protégé (Rechtsgut)",
+   "d": "Une valeur que le droit protège. Exemples : la vie, la santé, la liberté et la propriété."
+  },
+  "G124": {
+   "t": "Chose (au sens juridique, Sache)",
+   "d": "Un objet qu’on peut toucher. Les animaux ne sont pas des choses, mais juridiquement on les traite comme des choses."
+  },
+  "G125": {
+   "t": "Dommages et intérêts (réparation du dommage)",
+   "d": "Celui qui cause un dommage doit le réparer. Il rétablit la situation d’avant ou il paie de l’argent."
+  },
+  "G126": {
+   "t": "Indemnité pour préjudice moral (pretium doloris)",
+   "d": "De l’argent pour compenser des douleurs ou une souffrance psychique. On l’obtient par exemple en cas d’atteinte au corps, à la santé ou à la liberté."
+  },
+  "G127": {
+   "t": "Débiteur",
+   "d": "Une personne qui doit quelque chose à une autre, par exemple de l’argent. L’autre personne s’appelle le créancier."
+  },
+  "G128": {
+   "t": "Auto-assistance (droit de se faire justice soi-même, Selbsthilfe, § 229 BGB)",
+   "d": "Tu protèges toi-même ton droit, parce que la police ou un tribunal ne peuvent pas aider à temps. Tu peux par exemple retenir un débiteur qui risque de s’enfuir."
+  },
+  "G129": {
+   "t": "Saisie conservatoire de la personne (Sicherheitsarrest)",
+   "d": "Un tribunal ordonne qu’un débiteur soit retenu. Après une arrestation par Selbsthilfe, il faut la demander au tribunal cantonal (Amtsgericht)."
+  },
+  "G130": {
+   "t": "Règle de l’argent de poche (§ 110 BGB)",
+   "d": "Un mineur achète quelque chose avec son argent de poche et paie tout de suite. Alors le contrat est valable même sans l’accord des parents."
+  },
+  "G131": {
+   "t": "Action en cessation (droit d’exiger la fin d’un trouble)",
+   "d": "Le propriétaire peut exiger qu’un trouble s’arrête et ne recommence pas. Une interdiction d’accès (Hausverbot), par exemple, repose sur ce droit."
+  },
+  "G132": {
+   "t": "Trouble illicite de la possession (verbotene Eigenmacht)",
+   "d": "Quelqu’un te prend une chose ou trouble ta possession contre ta volonté. La loi ne le lui permet pas."
+  },
+  "G133": {
+   "t": "Préjudice matériel (financier)",
+   "d": "Un dommage en argent ou en valeur, par exemple une perte financière. Les douleurs, en revanche, ne sont pas un préjudice matériel."
+  },
+  "G134": {
+   "t": "Préposé (Verrichtungsgehilfe)",
+   "d": "Une personne travaille selon les instructions d’une autre, par exemple un agent de sécurité salarié. L’employeur peut être responsable des dommages qu’il cause pendant le service."
+  },
+  "G135": {
+   "t": "Faute",
+   "d": "Tu as agi intentionnellement ou par négligence. Alors tu es responsable du dommage."
+  },
+  "G136": {
+   "t": "Contrat",
+   "d": "Deux parties se mettent d’accord par une offre et une acceptation. Beaucoup de contrats sont aussi valables à l’oral."
+  },
+  "G137": {
+   "t": "Majorité (âge de la majorité)",
+   "d": "Tu as 18 ans ou plus. Alors tu as la pleine capacité de contracter."
+  },
+  "G138": {
+   "t": "Contrat d’entreprise (Werkvertrag)",
+   "d": "On doit un résultat fini, par exemple une réparation. C’est différent du contrat de services (Dienstvertrag)."
+  },
+  "G139": {
+   "t": "illicite (contraire au droit)",
+   "d": "Contre le droit. Il n’y a aucune raison qui permet l’acte."
+  },
+  "G140": {
+   "t": "Usurpation de fonctions publiques (Amtsanmaßung)",
+   "d": "Quelqu’un se fait passer sans droit pour un policier ou un fonctionnaire et agit comme un agent public. C’est une infraction pénale."
+  },
+  "G141": {
+   "t": "Agression (attaque, au sens de la légitime défense)",
+   "d": "Une personne menace ou viole tes droits, par exemple ton corps ou ta propriété. Un animal ne peut pas commettre une agression au sens de la légitime défense."
+  },
+  "G142": {
+   "t": "Instigation / complicité (aide)",
+   "d": "Instigation : tu pousses une autre personne à commettre son acte. Complicité : tu aides une autre personne à commettre son acte."
+  },
+  "G143": {
+   "t": "Infraction poursuivie sur plainte (Antragsdelikt)",
+   "d": "Une infraction pénale qui est poursuivie seulement ou le plus souvent seulement sur plainte pénale (Strafantrag). Exemples : la violation de domicile et l’injure."
+  },
+  "G144": {
+   "t": "en flagrant délit",
+   "d": "L’auteur est trouvé pendant l’acte ou juste après, sur le lieu de l’infraction ou à proximité. Ou on le poursuit immédiatement."
+  },
+  "G145": {
+   "t": "Menace (menace de crime)",
+   "d": "Quelqu’un menace sérieusement une autre personne d’un crime, par exemple : « Je vais te tuer ! » C’est une infraction pénale."
+  },
+  "G146": {
+   "t": "Injure",
+   "d": "Quelqu’un montre du mépris à une autre personne par des paroles ou des gestes, par exemple par une insulte. Elle n’est en général poursuivie que sur plainte pénale (Strafantrag)."
+  },
+  "G147": {
+   "t": "Rapport (rapport d’incident)",
+   "d": "Un texte écrit sur un incident. Il répond de façon objective aux questions : Qui ? Quoi ? Quand ? Où ? Comment ?"
+  },
+  "G148": {
+   "t": "Escroquerie",
+   "d": "L’auteur trompe quelqu’un et obtient ainsi son argent ou ses biens. La victime a ensuite un préjudice."
+  },
+  "G149": {
+   "t": "Moyen de preuve (élément de preuve)",
+   "d": "Quelque chose qui peut prouver un acte, par exemple un outil, une vidéo ou un témoin. Il reste inchangé jusqu’à ce que la police le saisisse."
+  },
+  "G150": {
+   "t": "Vol",
+   "d": "Quelqu’un soustrait une chose mobilière qui appartient à autrui. Il veut la garder illégalement pour lui ou pour d’autres."
+  },
+  "G151": {
+   "t": "État de nécessité excusant (§ 35 StGB)",
+   "d": "Tu commets un acte contre un danger pour la vie, le corps ou la liberté. L’acte reste illicite, mais tu agis sans faute."
+  },
+  "G152": {
+   "t": "Négligence",
+   "d": "Tu n’es pas prudent et tu ne fais pas attention avec le soin nécessaire. Celui qui agit ainsi agit par négligence."
+  },
+  "G153": {
+   "t": "Risque de fuite (soupçon de fuite)",
+   "d": "Il y a des signes que l’auteur veut s’enfuir. C’est un motif d’arrestation provisoire."
+  },
+  "G154": {
+   "t": "Séquestration (privation illégale de liberté)",
+   "d": "Quelqu’un enferme une personne ou la retient sans en avoir le droit. C’est une infraction pénale."
+  },
+  "G155": {
+   "t": "Peine privative de liberté (peine de prison)",
+   "d": "L’auteur va en prison comme peine. Parfois, le tribunal accorde un sursis avec mise à l’épreuve."
+  },
+  "G156": {
+   "t": "Port d’une arme (Führen)",
+   "d": "Tu as une arme sur toi et tu peux l’utiliser. Cela vaut en dehors de ton logement, de tes locaux professionnels, de ton terrain clôturé ou d’un stand de tir."
+  },
+  "G157": {
+   "t": "Coups et blessures aggravés (gefährliche Körperverletzung)",
+   "d": "Des coups et blessures avec un danger particulier, par exemple avec une arme, un outil dangereux ou à plusieurs. Ils sont punis plus sévèrement."
+  },
+  "G158": {
+   "t": "actuel (en cours ou imminent)",
+   "d": "L’agression ou le danger a lieu maintenant, est imminent ou dure encore. Une agression terminée n’est plus actuelle."
+  },
+  "G159": {
+   "t": "Amende pénale (Geldstrafe)",
+   "d": "L’auteur doit payer de l’argent à l’État comme peine. C’est autre chose qu’une amende administrative (Geldbuße)."
+  },
+  "G160": {
+   "t": "Détention de fait (Gewahrsam)",
+   "d": "Tu as réellement le contrôle d’une chose. Tu peux en décider, par exemple parce qu’elle est dans ton sac."
+  },
+  "G161": {
+   "t": "Violation de domicile (Hausfriedensbruch)",
+   "d": "Quelqu’un entre sans autorisation dans un logement, une entreprise ou un terrain clôturé. Ou il y reste malgré la demande de partir de la personne qui en a le droit."
+  },
+  "G162": {
+   "t": "Petit permis de port d’arme (kleiner Waffenschein)",
+   "d": "Autorisation de porter des armes d’alarme, des armes à gaz irritant et des armes de signalisation avec le poinçon PTB. Pour l’achat et la possession à partir de 18 ans, tu n’en as pas besoin."
+  },
+  "G163": {
+   "t": "Coups et blessures (atteinte à l’intégrité physique)",
+   "d": "Quelqu’un blesse une autre personne ou nuit à sa santé. C’est une infraction pénale, même la tentative."
+  },
+  "G164": {
+   "t": "Coauteur",
+   "d": "Plusieurs personnes commettent un acte ensemble. Chacune est punie comme auteur."
+  },
+  "G165": {
+   "t": "Légitime défense d’autrui",
+   "d": "Tu défends une autre personne contre une agression actuelle et illicite. C’est la légitime défense pour les autres."
+  },
+  "G166": {
+   "t": "Contrainte (Nötigung)",
+   "d": "Quelqu’un oblige illégalement une autre personne à faire quelque chose, par la violence ou par une menace sérieuse. Un exemple est un contrôle de sac forcé sans soupçon."
+  },
+  "G167": {
+   "t": "Légitime défense",
+   "d": "Tu as le droit de te défendre si quelqu’un t’attaque maintenant de façon illicite. La défense doit être nécessaire."
+  },
+  "G168": {
+   "t": "Excès de légitime défense",
+   "d": "Tu te défends trop fort parce que tu es troublé, que tu as peur ou que tu es effrayé. Alors tu n’es pas puni."
+  },
+  "G169": {
+   "t": "Infraction poursuivie d’office (Offizialdelikt)",
+   "d": "Une infraction pénale que la police et le parquet poursuivent d’office. Une plainte pénale (Strafantrag) n’est pas nécessaire."
+  },
+  "G170": {
+   "t": "Vol avec violence (brigandage, Raub)",
+   "d": "Un vol avec violence contre une personne ou avec une menace pour la vie ou l’intégrité physique. Le Raub est un crime (Verbrechen)."
+  },
+  "G171": {
+   "t": "Vol suivi de violences pour garder le butin (räuberischer Diebstahl)",
+   "d": "Un voleur est surpris en flagrant délit et utilise la violence pour garder le butin. Il est puni comme un auteur de vol avec violence."
+  },
+  "G172": {
+   "t": "État de nécessité justificatif (§ 34 StGB)",
+   "d": "Tu portes atteinte à un droit pour écarter un danger, par exemple pour une vie. L’intérêt sauvé doit être nettement plus important."
+  },
+  "G173": {
+   "t": "Fait justificatif (cause de justification)",
+   "d": "Une raison qui permet un acte, par exemple la légitime défense. Alors l’acte n’est pas illicite."
+  },
+  "G174": {
+   "t": "illicite, illégal",
+   "d": "L’acte viole le droit. Il n’y a pas de fait justificatif comme la légitime défense."
+  },
+  "G175": {
+   "t": "Aérosol irritant (bombe lacrymogène, spray au poivre)",
+   "d": "Un spray avec une substance irritante, par exemple du spray au poivre. Pendant le service, tu peux le porter seulement avec l’accord de ton employeur."
+  },
+  "G176": {
+   "t": "Désistement volontaire",
+   "d": "L’auteur arrête volontairement son acte. Alors il n’est pas puni pour la tentative."
+  },
+  "G177": {
+   "t": "Dégradation (destruction ou dégradation de biens)",
+   "d": "Quelqu’un abîme ou détruit une chose qui appartient à autrui. Les graffitis aussi peuvent être une dégradation."
+  },
+  "G178": {
+   "t": "Responsabilité pénale (capacité de culpabilité)",
+   "d": "L’auteur peut reconnaître ce qui est injuste et agir en conséquence. Les enfants de moins de 14 ans ne sont pas pénalement responsables."
+  },
+  "G179": {
+   "t": "Arme à feu",
+   "d": "Une arme qui tire des projectiles, par exemple un pistolet. Pour la possession et le port, il faut une autorisation."
+  },
+  "G180": {
+   "t": "Parquet (ministère public)",
+   "d": "Une autorité qui poursuit les infractions pénales et accuse devant le tribunal. Elle travaille en étroite collaboration avec la police."
+  },
+  "G181": {
+   "t": "StGB (Code pénal allemand, Strafgesetzbuch)",
+   "d": "Code pénal. Il dit quels actes sont punissables et quelles peines existent."
+  },
+  "G182": {
+   "t": "StPO (Code de procédure pénale allemand, Strafprozessordnung)",
+   "d": "Code de procédure pénale. Il règle la procédure pénale, par exemple l’arrestation, la dénonciation et les témoins."
+  },
+  "G183": {
+   "t": "Plainte pénale (demande de poursuite, Strafantrag)",
+   "d": "La victime déclare : je veux que l’auteur soit puni. Elle a trois mois pour cela, à partir du moment où elle connaît l’acte et l’auteur."
+  },
+  "G184": {
+   "t": "Dénonciation (signalement d’une infraction, Strafanzeige)",
+   "d": "Tu signales à la police ou au parquet une infraction pénale possible. Tout le monde a le droit de le faire."
+  },
+  "G185": {
+   "t": "punissable",
+   "d": "Un tribunal peut te punir pour cet acte. Cela doit être écrit avant dans une loi."
+  },
+  "G186": {
+   "t": "Infraction pénale",
+   "d": "Un acte pour lequel la loi pénale prévoit une peine. Il y a des crimes (Verbrechen) et des délits (Vergehen)."
+  },
+  "G187": {
+   "t": "Auteur (de l’infraction)",
+   "d": "La personne qui commet une infraction pénale elle-même ou par l’intermédiaire d’un autre. Si plusieurs personnes commettent l’acte ensemble, ce sont des coauteurs."
+  },
+  "G188": {
+   "t": "Lieu de l’infraction (scène de crime)",
+   "d": "L’endroit où une infraction pénale a eu lieu. Tu le bloques et tu ne modifies aucune trace jusqu’à l’arrivée de la police."
+  },
+  "G189": {
+   "t": "Non-assistance à personne en danger",
+   "d": "Lors d’un accident, tu dois aider si c’est nécessaire et si on peut l’exiger de toi. Celui qui n’aide pas peut commettre une infraction pénale."
+  },
+  "G190": {
+   "t": "Détournement / abus de confiance (Unterschlagung)",
+   "d": "Quelqu’un a déjà sur lui une chose qui appartient à autrui et se l’approprie illégalement, par exemple en la vendant. Si la chose lui a été confiée, cela s’appelle détournement par abus de confiance (veruntreuende Unterschlagung)."
+  },
+  "G191": {
+   "t": "Arme interdite",
+   "d": "Personne n’a le droit d’acheter ou de posséder ces armes. Exemples : le coup-de-poing américain, le couteau papillon et l’étoile de lancer."
+  },
+  "G192": {
+   "t": "Crime (Verbrechen)",
+   "d": "Une infraction pénale grave avec une peine minimale d’un an de prison. Exemples : le vol avec violence (Raub) et le meurtre (Totschlag)."
+  },
+  "G193": {
+   "t": "Délit (Vergehen)",
+   "d": "Une infraction pénale moins grave avec une peine minimale plus faible ou une amende. Exemples : le vol et l’injure."
+  },
+  "G194": {
+   "t": "proportionné",
+   "d": "Une mesure est adaptée et pas exagérée. Le dommage est dans un juste rapport avec l’objectif."
+  },
+  "G195": {
+   "t": "Tentative",
+   "d": "L’auteur commence directement l’acte, mais l’acte n’est pas achevé. Pour les crimes (Verbrechen), la tentative est toujours punissable."
+  },
+  "G196": {
+   "t": "Arrestation provisoire (par tout citoyen, § 127 StPO)",
+   "d": "Toute personne peut retenir brièvement un auteur pris en flagrant délit s’il veut s’enfuir ou si son identité n’est pas claire. Tu le remets immédiatement à la police."
+  },
+  "G197": {
+   "t": "Intention (dol)",
+   "d": "Tu sais ce que tu fais et tu le veux. Celui qui agit ainsi agit intentionnellement."
+  },
+  "G198": {
+   "t": "Arme",
+   "d": "Un objet destiné à l’attaque ou à la défense, par exemple une arme à feu ou un coup-de-poing américain. Pour les couteaux, il existe des interdictions de port spécifiques."
+  },
+  "G199": {
+   "t": "Permis de port d’arme (Waffenschein)",
+   "d": "Une autorisation de porter une arme à feu sur soi en dehors de ses propres locaux. Pour l’achat et la possession, il faut la carte de détention d’armes (Waffenbesitzkarte)."
+  },
+  "G200": {
+   "t": "WaffG (loi allemande sur les armes, Waffengesetz)",
+   "d": "Loi sur les armes. Elle règle l’acquisition, la possession et le port d’armes."
+  },
+  "G201": {
+   "t": "Témoin",
+   "d": "Une personne qui a vu ou entendu quelque chose. Elle doit venir au tribunal et dire la vérité, sauf si elle a un droit de refuser de témoigner."
+  },
+  "G202": {
+   "t": "exigible (raisonnablement exigible)",
+   "d": "On peut l’attendre de toi. Tu ne dois pas pour cela te mettre toi-même en grand danger."
+  },
+  "G203": {
+   "t": "Travail isolé",
+   "d": "Tu travailles seul, sans que d’autres te voient ou t’entendent. En cas de danger, une surveillance doit garantir que des secours arrivent."
+  },
+  "G204": {
+   "t": "Santé et sécurité au travail",
+   "d": "Toutes les mesures qui protègent les salariés au travail contre les accidents et les maladies. L’employeur et les salariés doivent participer."
+  },
+  "G205": {
+   "t": "en incapacité de travail",
+   "d": "Tu ne peux pas travailler à cause d’une maladie ou d’une blessure. Un médecin le constate."
+  },
+  "G206": {
+   "t": "Accident du travail",
+   "d": "Un accident pendant ton travail assuré, par exemple pendant une ronde. L’assurance accidents aide et paie."
+  },
+  "G207": {
+   "t": "apte, qualifié",
+   "d": "Tu peux faire une tâche en sécurité, physiquement et professionnellement. L’employeur peut employer seulement des personnes adaptées et qualifiées."
+  },
+  "G208": {
+   "t": "Substances enivrantes (psychoactives)",
+   "d": "Des substances comme l’alcool ou les drogues, qui perturbent la perception et la réaction. Elles sont interdites pendant le service."
+  },
+  "G209": {
+   "t": "Caisse professionnelle d’assurance accidents (Berufsgenossenschaft)",
+   "d": "L’assurance accidents légale pour les entreprises d’un secteur. Elle aide après les accidents du travail et établit des règlements de prévention des accidents."
+  },
+  "G210": {
+   "t": "DGUV (assurance accidents légale allemande, Deutsche Gesetzliche Unfallversicherung)",
+   "d": "Assurance accidents légale allemande. C’est la fédération des Berufsgenossenschaften et des caisses publiques d’assurance accidents (Unfallkassen)."
+  },
+  "G211": {
+   "t": "DGUV Vorschrift 1 (règlement de prévention : principes de base)",
+   "d": "Règlement de prévention des accidents avec les règles de base pour toutes les entreprises. Il règle par exemple l’instruction de sécurité, les EPI et les premiers secours."
+  },
+  "G212": {
+   "t": "DGUV Vorschrift 23 (règlement de prévention pour les services de surveillance)",
+   "d": "Le règlement de prévention des accidents pour les services de surveillance et de sécurité. Il s’applique aux employeurs et aux salariés."
+  },
+  "G213": {
+   "t": "Chien de service (chien de garde)",
+   "d": "Un chien qui travaille dans le service de surveillance. En principe, il doit avoir passé un examen, et seul un maître-chien qualifié peut le conduire."
+  },
+  "G214": {
+   "t": "Médecin agréé pour les accidents du travail (Durchgangsarzt, D-Arzt)",
+   "d": "Un médecin spécial pour les accidents du travail, aussi appelé D-Arzt. L’assurance accidents l’a agréé."
+  },
+  "G215": {
+   "t": "Premiers secours",
+   "d": "Les premières mesures lors d’un accident ou d’une urgence, jusqu’à l’arrivée des secours. Chacun doit aider dans la mesure où on peut l’exiger de lui."
+  },
+  "G216": {
+   "t": "Secouriste (en entreprise)",
+   "d": "Une personne formée dans l’entreprise qui donne les premiers secours en cas de blessure. L’employeur doit veiller à avoir assez de secouristes."
+  },
+  "G217": {
+   "t": "Évaluation des risques",
+   "d": "L’employeur vérifie quels dangers existent au poste de travail. Ensuite, il fixe des mesures de protection."
+  },
+  "G218": {
+   "t": "Assurance accidents légale (obligatoire)",
+   "d": "Elle protège les salariés en cas d’accident du travail et d’accident de trajet. Les cotisations sont payées uniquement par l’employeur."
+  },
+  "G219": {
+   "t": "Maître-chien",
+   "d": "Une personne qualifiée qui conduit un chien de service ayant passé un examen. Elle doit maîtriser le chien en toute sécurité."
+  },
+  "G220": {
+   "t": "Appel de contrôle (message de contrôle régulier)",
+   "d": "Tu te signales à la centrale à intervalles fixes. Si le message n’arrive pas, la centrale doit envoyer de l’aide."
+  },
+  "G221": {
+   "t": "Défaut (défectuosité)",
+   "d": "Une erreur ou un dommage sur un appareil ou au poste de travail. Tu le signales tout de suite si tu n’as pas le droit de le réparer toi-même."
+  },
+  "G222": {
+   "t": "Dispositif d’alarme pour travailleur isolé (DATI, Personen-Notsignal-Anlage)",
+   "d": "Un appareil pour les personnes qui travaillent seules. En cas de danger, il envoie une alarme à une centrale, automatiquement ou en appuyant sur un bouton."
+  },
+  "G223": {
+   "t": "PSA (équipement de protection individuelle, EPI)",
+   "d": "Équipement de protection individuelle, par exemple gilet de signalisation, chaussures de sécurité et gants de protection. L’employeur le fournit gratuitement."
+  },
+  "G224": {
+   "t": "SGB VII (livre VII du Code social allemand, Sozialgesetzbuch)",
+   "d": "Livre sept du Code social. Il règle l’assurance accidents légale."
+  },
+  "G225": {
+   "t": "Position latérale de sécurité (PLS)",
+   "d": "Tu mets une personne inconsciente sur le côté pour qu’elle puisse respirer librement. Tu le fais si elle respire normalement."
+  },
+  "G226": {
+   "t": "Déclaration d’accident",
+   "d": "L’employeur déclare un accident à la Berufsgenossenschaft dans les trois jours si quelqu’un est en incapacité de travail pendant plus de trois jours. Il déclare immédiatement les accidents mortels."
+  },
+  "G227": {
+   "t": "Chef d’entreprise (employeur, Unternehmer)",
+   "d": "En santé et sécurité au travail, le chef de l’entreprise. Il est responsable de la sécurité de ses salariés."
+  },
+  "G228": {
+   "t": "Instruction de sécurité (formation à la sécurité)",
+   "d": "L’employeur t’explique les dangers et les mesures de protection. Cela se fait avant le début du travail, puis au moins une fois par an."
+  },
+  "G229": {
+   "t": "UVV (règlement de prévention des accidents, Unfallverhütungsvorschrift)",
+   "d": "Règlement de prévention des accidents. Il contient des règles pour qu’il n’y ait pas d’accidents au travail."
+  },
+  "G230": {
+   "t": "VBG (caisse professionnelle d’assurance accidents du secteur administratif, Verwaltungs-Berufsgenossenschaft)",
+   "d": "Verwaltungs-Berufsgenossenschaft. C’est l’assurance accidents compétente pour les entreprises de surveillance et de sécurité."
+  },
+  "G231": {
+   "t": "Assurés",
+   "d": "Les personnes assurées par l’assurance accidents légale, surtout les salariés. Elles aussi doivent respecter les règlements de prévention des accidents."
+  },
+  "G232": {
+   "t": "Vêtements de signalisation (haute visibilité)",
+   "d": "Des vêtements bien visibles de couleur fluorescente, par exemple un gilet de signalisation. Tu les portes pour les travaux dans la circulation routière ou sur les parkings."
+  },
+  "G233": {
+   "t": "Accident de trajet",
+   "d": "Un accident sur le trajet direct vers le travail ou vers la maison. Il est couvert par l’assurance légale ; les détours privés ne le sont en général pas."
+  },
+  "G234": {
+   "t": "AGG (loi générale allemande sur l’égalité de traitement, Allgemeines Gleichbehandlungsgesetz)",
+   "d": "Loi générale sur l’égalité de traitement. Elle protège contre la discrimination, par exemple en raison de l’origine, du sexe, de la religion, d’un handicap ou de l’âge."
+  },
+  "G235": {
+   "t": "Écoute active",
+   "d": "Tu écoutes attentivement, tu poses des questions et tu résumes avec tes propres mots ce que tu as entendu. Ainsi, tu montres un intérêt réel."
+  },
+  "G236": {
+   "t": "Appel (aspect « appel » du message)",
+   "d": "C’est ce que l’émetteur veut obtenir du récepteur. Exemple : « Faites en sorte que ça aille plus vite ! »"
+  },
+  "G237": {
+   "t": "Chien d’assistance",
+   "d": "Un chien formé qui aide une personne en situation de handicap, par exemple un chien guide d’aveugle. En principe, il peut aussi entrer là où les chiens sont interdits."
+  },
+  "G238": {
+   "t": "Traitement défavorable (discrimination)",
+   "d": "Une personne est traitée moins bien que les autres sans raison objective. On dit aussi discrimination."
+  },
+  "G239": {
+   "t": "Contact visuel",
+   "d": "Tu regardes ton interlocuteur dans les yeux. Cela montre de l’intérêt, mais peut être perçu autrement dans certaines cultures."
+  },
+  "G240": {
+   "t": "Sauver la face",
+   "d": "L’autre personne peut céder sans avoir honte devant les autres. Tu lui offres une porte de sortie sans l’humilier."
+  },
+  "G241": {
+   "t": "Désescalade",
+   "d": "Tu fais baisser la tension dans un conflit, par exemple par le calme et la distance. Le plus tôt est le mieux."
+  },
+  "G242": {
+   "t": "Message « tu » (message « vous »)",
+   "d": "Tu parles de l’autre et souvent tu lui fais un reproche. Exemple : « Vous êtes sans gêne ! » Cela est ressenti comme une attaque."
+  },
+  "G243": {
+   "t": "Autoprotection (sécurité personnelle)",
+   "d": "Tu te protèges toi-même au travail. Ta propre sécurité passe en premier ; en cas de danger, tu demandes du renfort."
+  },
+  "G244": {
+   "t": "Contrôle à l’entrée",
+   "d": "À l’entrée, tu vérifies qui peut entrer, par exemple les billets ou les sacs. Pour les contrôles privés, il faut l’accord de la personne."
+  },
+  "G245": {
+   "t": "Accord (consentement)",
+   "d": "Une personne dit oui et est d’accord avec quelque chose. Sans son accord, tu n’as pas le droit de la palper."
+  },
+  "G246": {
+   "t": "Apparence (présentation)",
+   "d": "C’est ton aspect et ta manière de te présenter, par exemple les vêtements et la posture. Une apparence soignée crée la confiance."
+  },
+  "G247": {
+   "t": "Escalade",
+   "d": "Un conflit s’aggrave étape par étape. Glasl décrit neuf niveaux jusqu’à la chute commune dans l’abîme."
+  },
+  "G248": {
+   "t": "Origine ethnique",
+   "d": "L’appartenance à un peuple ou à une culture ; la couleur de peau joue aussi un rôle ici. Personne ne doit être désavantagé pour cette raison."
+  },
+  "G249": {
+   "t": "Eustress / détresse (distress)",
+   "d": "L’eustress est un stress positif qui te motive. Le distress (détresse) est un stress négatif qui te pèse."
+  },
+  "G250": {
+   "t": "Question fermée",
+   "d": "On répond à cette question par oui ou par non. Exemple : « Est-ce votre sac ? »"
+  },
+  "G251": {
+   "t": "Gestuelle (gestes)",
+   "d": "Les mouvements des mains et des bras quand on parle. Eux aussi envoient un message."
+  },
+  "G252": {
+   "t": "Pression du groupe",
+   "d": "Le groupe influence le comportement de chaque personne. Dans un groupe, les inhibitions diminuent souvent."
+  },
+  "G253": {
+   "t": "Effet de halo",
+   "d": "Une erreur de perception : une caractéristique frappante détermine toute l’impression. Exemple : un costume cher donne l’air honnête."
+  },
+  "G254": {
+   "t": "Alternative d’action (proposer un choix)",
+   "d": "Tu donnes à l’autre le choix entre des possibilités permises. Alors il se sent moins forcé."
+  },
+  "G255": {
+   "t": "malentendant",
+   "d": "Une personne entend mal ou pas du tout. Tu parles clairement, tu la regardes ou tu écris quelque chose."
+  },
+  "G256": {
+   "t": "Message « je »",
+   "d": "Tu parles de ta propre perception et de ton sentiment, sans reproche. Exemple : « Je m’inquiète parce que quelqu’un pourrait se blesser. »"
+  },
+  "G257": {
+   "t": "Compétence interculturelle",
+   "d": "Tu agis avec respect et avec succès avec des personnes d’autres cultures. Tu acceptes les différences et tu examines ton propre comportement."
+  },
+  "G258": {
+   "t": "Adolescents (mineurs de 14 à 17 ans, Jugendliche)",
+   "d": "Une personne de 14 à 17 ans. En droit pénal, la loi sur les tribunaux pour mineurs (Jugendgerichtsgesetz) s’applique aux Jugendliche."
+  },
+  "G259": {
+   "t": "Communication",
+   "d": "Des personnes échangent des informations, avec des mots ou sans mots. On ne peut pas ne pas communiquer."
+  },
+  "G260": {
+   "t": "Conflit",
+   "d": "Des intérêts, des objectifs ou des besoins différents se rencontrent. Ils semblent ne pas aller ensemble."
+  },
+  "G261": {
+   "t": "Langage corporel",
+   "d": "Ton corps montre quelque chose sans mots, par exemple par la posture, les mains et le regard. Des mains ouvertes ne paraissent pas menaçantes."
+  },
+  "G262": {
+   "t": "Orientation client",
+   "d": "Tu adaptes ton comportement aux souhaits légitimes du donneur d’ordre, des visiteurs et des salariés. Tu es aimable, tu aides et tu informes."
+  },
+  "G263": {
+   "t": "Personnes en situation de handicap",
+   "d": "Des personnes avec une limitation physique, mentale ou psychique durable. Tu t’adresses directement à elles et tu proposes de l’aide sans l’imposer."
+  },
+  "G264": {
+   "t": "Mimique (expressions du visage)",
+   "d": "Les mouvements du visage, par exemple sourire ou froncer les sourcils. Ils montrent les sentiments."
+  },
+  "G265": {
+   "t": "Communication non verbale",
+   "d": "La communication sans mots. Exemples : la mimique, les gestes, la posture et la distance."
+  },
+  "G266": {
+   "t": "Question ouverte",
+   "d": "Une question avec un mot interrogatif (en allemand : mot en W), par exemple : « Que s’est-il passé ? » On ne peut pas y répondre seulement par oui ou par non."
+  },
+  "G267": {
+   "t": "Panique",
+   "d": "Une grande peur pendant laquelle les gens fuient sans réfléchir. Dans une foule, elle se transmet vite aux autres."
+  },
+  "G268": {
+   "t": "Retour (feedback)",
+   "d": "Le récepteur montre à l’émetteur comment il a compris le message. On dit aussi feedback."
+  },
+  "G269": {
+   "t": "Contenu factuel",
+   "d": "L’information pure d’un message, c’est-à-dire les faits. Exemple : « Beaucoup de personnes attendent devant l’entrée. »"
+  },
+  "G270": {
+   "t": "Révélation de soi (dévoilement de soi)",
+   "d": "L’émetteur montre quelque chose de lui-même, par exemple ses sentiments. On dit aussi Selbstoffenbarung (révélation de soi)."
+  },
+  "G271": {
+   "t": "Modèle émetteur-récepteur",
+   "d": "Un émetteur envoie un message, un récepteur le reçoit et l’interprète. Des malentendus peuvent alors se produire."
+  },
+  "G272": {
+   "t": "Distance de sécurité",
+   "d": "Tu gardes plus d’une longueur de bras de distance avec une personne énervée. Ainsi, tu as le temps de réagir."
+  },
+  "G273": {
+   "t": "Stéréotype",
+   "d": "Une image simplifiée d’un groupe de personnes. On croit que tous les membres du groupe sont pareils."
+  },
+  "G274": {
+   "t": "Stress",
+   "d": "Le corps et la tête réagissent à une pression ou à un danger. Le pouls et la tension artérielle augmentent, le champ de vision se rétrécit."
+  },
+  "G275": {
+   "t": "Modèle des quatre faces (du message)",
+   "d": "Chaque message a quatre faces : le contenu factuel, la révélation de soi, la relation et l’appel. Le modèle est de Schulz von Thun."
+  },
+  "G276": {
+   "t": "Préjugé",
+   "d": "Une opinion fixe sur une personne ou un groupe, sans la vérifier. Les préjugés peuvent conduire à un traitement injuste."
+  },
+  "G277": {
+   "t": "Perception",
+   "d": "Tu perçois quelque chose avec tes sens et tu l’interprètes. Elle peut être fausse, par exemple à cause du stress ou de la fatigue."
+  },
+  "G278": {
+   "t": "Meneur (porte-parole d’un groupe)",
+   "d": "La personne qui parle dans un groupe et influence les autres. Tu t’adresses à elle calmement et avec respect."
+  },
+  "G279": {
+   "t": "Surveillance périmétrique de l’enveloppe du bâtiment",
+   "d": "Des détecteurs sur les portes, les fenêtres et les murs d’un bâtiment. Ils signalent déjà la tentative d’intrusion."
+  },
+  "G280": {
+   "t": "Caractéristique biométrique",
+   "d": "Une caractéristique du corps qui permet de reconnaître une personne. Exemples : l’empreinte digitale, le visage ou l’iris."
+  },
+  "G281": {
+   "t": "BMA (système de détection incendie, Brandmeldeanlage)",
+   "d": "Système de détection incendie. Il détecte les incendies et les signale, par exemple aux pompiers."
+  },
+  "G282": {
+   "t": "Classe de feu",
+   "d": "Classement des feux selon la matière qui brûle : A solide, B liquide, C gaz, D métal, F graisse de cuisson. Tu choisis l’extincteur en fonction de cela."
+  },
+  "G283": {
+   "t": "Consignes de sécurité incendie (Brandschutzordnung)",
+   "d": "Des règles de protection contre l’incendie dans un bâtiment, en trois parties. La partie A est un affichage pour toutes les personnes."
+  },
+  "G284": {
+   "t": "EMA (système d’alarme anti-intrusion, Einbruchmeldeanlage)",
+   "d": "Système d’alarme anti-intrusion. Il signale quand quelqu’un entre sans autorisation dans un bâtiment ou une pièce."
+  },
+  "G285": {
+   "t": "Surveillance par piège (zones de passage obligé)",
+   "d": "Des détecteurs aux endroits où un intrus passera très probablement. Exemples : les couloirs ou les escaliers."
+  },
+  "G286": {
+   "t": "Fausse alarme",
+   "d": "Une alarme sans vrai danger, par exemple à cause d’une erreur de manipulation ou d’un détecteur défectueux. Tu prends quand même d’abord chaque alarme au sérieux."
+  },
+  "G287": {
+   "t": "Extincteur",
+   "d": "Un appareil pour éteindre les petits feux. Tu attaques le feu dos au vent."
+  },
+  "G288": {
+   "t": "Boîte à clés pompiers (Feuerwehrschlüsseldepot, FSD)",
+   "d": "Un petit coffre-fort à l’extérieur du bâtiment avec une clé du site. En cas d’alarme incendie, les pompiers peuvent ainsi entrer sans forcer."
+  },
+  "G289": {
+   "t": "Voie d’évacuation et de secours",
+   "d": "Un chemin par lequel les personnes peuvent sortir rapidement en cas d’urgence. Il doit toujours rester libre."
+  },
+  "G290": {
+   "t": "Système d’alarme de danger (Gefahrenmeldeanlage, GMA)",
+   "d": "Terme général pour les systèmes qui détectent et signalent des dangers. Exemples : EMA, ÜMA et BMA."
+  },
+  "G291": {
+   "t": "Passe général",
+   "d": "Une clé qui ouvre toutes les serrures d’un organigramme de clés. Les passes partiels n’ouvrent qu’un groupe de portes."
+  },
+  "G292": {
+   "t": "Déclencheur manuel d’alarme incendie (bouton d’alarme)",
+   "d": "Un déclencheur fixé au mur, en général rouge. Tu le déclenches à la main quand tu découvres un incendie."
+  },
+  "G293": {
+   "t": "Dioxyde de carbone (CO2)",
+   "d": "Un gaz pour éteindre, par exemple sur des appareils électroniques. Dans les petites pièces, il y a un risque d’asphyxie."
+  },
+  "G294": {
+   "t": "Contact magnétique",
+   "d": "Un détecteur sur les portes et les fenêtres. Il signale quand quelqu’un ouvre la porte ou la fenêtre."
+  },
+  "G295": {
+   "t": "Protection mécanique",
+   "d": "Des éléments comme des grilles, des serrures et des portes anti-effraction. Ils arrêtent les intrus et retardent l’intrusion."
+  },
+  "G296": {
+   "t": "Détecteur",
+   "d": "Un appareil qui détecte un danger, par exemple la fumée, la chaleur ou un mouvement. Il transmet le signal au système."
+  },
+  "G297": {
+   "t": "Sortie de secours",
+   "d": "Une porte pour les situations d’urgence. Elle doit rester libre et pouvoir s’ouvrir facilement de l’intérieur à tout moment."
+  },
+  "G298": {
+   "t": "Appel d’urgence",
+   "d": "Un appel au 110 (police) ou au 112 (pompiers et secours médicaux). Tu dis où et ce qui s’est passé, et tu attends les questions."
+  },
+  "G299": {
+   "t": "NSL (centre de réception d’alarmes et de services, Notruf- und Serviceleitstelle)",
+   "d": "Centre d’appels d’urgence et de services. Ce centre est toujours occupé, reçoit les alarmes et déclenche les mesures."
+  },
+  "G300": {
+   "t": "Détecteur PIR (détecteur de mouvement infrarouge passif)",
+   "d": "Détecteur de mouvement infrarouge passif. Il détecte la chaleur des personnes qui bougent."
+  },
+  "G301": {
+   "t": "Détecteur de fumée",
+   "d": "Un détecteur d’incendie automatique qui détecte la fumée. Il signale les incendies très tôt."
+  },
+  "G302": {
+   "t": "armé / désarmé (en service / hors service)",
+   "d": "Armé : le système d’alarme anti-intrusion déclenche l’alarme lors d’un signal. Désarmé : les signaux d’intrusion ne déclenchent pas d’alarme."
+  },
+  "G303": {
+   "t": "Organigramme de clés (système de fermeture)",
+   "d": "Toutes les serrures et clés d’un bâtiment, planifiées ensemble. Une clé du site perdue est un grand risque."
+  },
+  "G304": {
+   "t": "Alarme silencieuse",
+   "d": "L’alarme n’est pas audible sur place. Elle va directement à un service qui appelle de l’aide."
+  },
+  "G305": {
+   "t": "Alarme intempestive (alarme trompeuse)",
+   "d": "Un détecteur réagit à quelque chose qui ressemble au danger. Exemple : un détecteur de fumée signale de la vapeur d’eau."
+  },
+  "G306": {
+   "t": "ÜMA (système d’alarme agression / hold-up, Überfallmeldeanlage)",
+   "d": "Système d’alarme en cas d’agression. Lors d’une attaque, on le déclenche le plus souvent à la main, souvent comme alarme silencieuse."
+  },
+  "G307": {
+   "t": "Triangle du feu",
+   "d": "Pour un feu, il faut trois choses en même temps : un combustible, de l’oxygène et une énergie d’activation. S’il en manque une, le feu s’éteint."
+  },
+  "G308": {
+   "t": "Contrôle de passage unitaire (tourniquet, sas)",
+   "d": "Un tourniquet ou un sas. Il ne laisse passer qu’une personne par autorisation."
+  },
+  "G309": {
+   "t": "Surveillance de verrouillage",
+   "d": "Un détecteur vérifie si une porte est vraiment fermée à clé. Un exemple est le contact de pêne."
+  },
+  "G310": {
+   "t": "Système de contrôle de rondes",
+   "d": "Pendant la ronde, un système enregistre quand tu as atteint quels points de contrôle. On peut ainsi prouver les rondes."
+  },
+  "G311": {
+   "t": "Détecteur de chaleur (détecteur thermique)",
+   "d": "Un détecteur d’incendie automatique pour les températures élevées ou une montée rapide de la température. Il convient bien aux cuisines."
+  },
+  "G312": {
+   "t": "Contrôle d’accès",
+   "d": "Un système vérifie qui peut entrer dans une zone. Cela se fait par la connaissance (code PIN), la possession (badge) ou des caractéristiques du corps."
+  },
+  "G313": {
+   "t": "Mise en service forcée (Zwangsläufigkeit, système anti-intrusion)",
+   "d": "Protection contre les erreurs de manipulation sur l’EMA. Tu peux armer seulement si tous les détecteurs sont au repos, et tu n’entres pas dans la zone par erreur."
+  }
+ }
+}
