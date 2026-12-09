@@ -16,7 +16,7 @@
       },
       {
         "heading": "Gefahrenmeldeanlagen",
-        "text": "Gefahrenmeldeanlagen (GMA) ist der Oberbegriff. Dazu gehören die Einbruchmeldeanlage (EMA), die unbefugtes Eindringen meldet, die Überfallmeldeanlage (ÜMA), die bei einem Überfall auf Personen meist von Hand ausgelöst wird, und die Brandmeldeanlage (BMA). Überfallalarme werden in der Regel still übertragen, damit der Täter nicht provoziert wird.\n\nEine EMA ist scharf, wenn Meldungen der Einbruchmelder zum Alarm führen, und unscharf, wenn sie nicht ausgewertet werden (z. B. während der Arbeitszeit). Zwangsläufigkeit bedeutet: Die Anlage lässt sich nur scharf schalten, wenn alle Melder in Ruhe sind, und der scharfe Bereich kann nicht versehentlich betreten werden.\n\nAlarme werden oft an eine Notruf- und Serviceleitstelle (NSL) übertragen. Sie ist ständig besetzt, bewertet Meldungen und leitet Maßnahmen ein. Ein Falschalarm ist ein Alarm ohne echte Gefahr, z. B. durch Bedienfehler oder Defekt. Ein Täuschungsalarm ist eine Form davon: Ein Melder reagiert auf eine gefahrähnliche Kenngröße, z. B. Wasserdampf statt Rauch. Dennoch ist jeder Alarm zunächst als echt zu behandeln; man handelt nach Dienstanweisung und achtet auf Eigensicherung.",
+        "text": "Gefahrenmeldeanlagen (GMA) ist der Oberbegriff. Dazu gehören die Einbruchmeldeanlage (EMA), die unbefugtes Eindringen meldet, die Überfallmeldeanlage (ÜMA), die bei einem Überfall auf Personen meist von Hand ausgelöst wird, und die Brandmeldeanlage (BMA). Überfallalarme werden in der Regel still übertragen, damit der Täter nicht provoziert wird.\n\nEine EMA ist scharf, wenn Meldungen der Einbruchmelder zum Alarm führen, und unscharf, wenn sie nicht ausgewertet werden (z. B. während der Arbeitszeit). Zwangsläufigkeit bedeutet: Die Anlage lässt sich nur scharf schalten, wenn alle Melder in Ruhe sind, und der scharfe Bereich kann nicht versehentlich betreten werden.\n\nAlarme werden oft an eine Notruf- und Serviceleitstelle (NSL) übertragen. Sie ist ständig besetzt, bewertet Meldungen und leitet Maßnahmen ein. Ein Falschalarm ist ein Alarm, dem keine echte Gefahr zugrunde liegt, z. B. durch Bedienfehler, technischen Defekt oder böswillige Auslösung. Ein Täuschungsalarm ist eine Form davon: Ein Melder reagiert auf eine gefahrähnliche Kenngröße, z. B. Wasserdampf statt Rauch. Dennoch ist jeder Alarm zunächst als echt zu behandeln; man handelt nach Dienstanweisung und achtet auf Eigensicherung.",
         "bullets": [
           "EMA: Einbruch; ÜMA: Überfall (stiller Alarm); BMA: Brand",
           "Scharf: Melder lösen Alarm aus",
@@ -59,7 +59,7 @@
           "Zweckbindung und Löschpflicht",
           "Keine Kameras in Umkleiden oder Toiletten"
         ],
-        "law": "§ 4 BDSG, Art. 5 DSGVO"
+        "law": "Art. 5, 6 Abs. 1 lit. f, Art. 13 DSGVO, § 4 BDSG"
       },
       {
         "heading": "Zutrittskontrolle, Wächterkontrolle und Schließanlagen",
@@ -75,7 +75,7 @@
       },
       {
         "heading": "Verbrennung und Brandklassen",
-        "text": "Für eine Verbrennung müssen gleichzeitig ein brennbarer Stoff, Sauerstoff und Zündenergie (Wärme) vorhanden sein (Verbrennungsdreieck). Fehlt eines davon, erlischt das Feuer. Darauf beruhen Löschverfahren wie Ersticken und Kühlen.\n\nNach DIN EN 2 gibt es fünf Brandklassen: A feste, glutbildende Stoffe (Holz, Papier, Textilien), B flüssige oder flüssig werdende Stoffe (Benzin, Öl, Wachs), C Gase (Erdgas, Propan), D Metalle (Magnesium, Aluminium) und F Speiseöle und -fette.\n\nFettbrände dürfen nie mit Wasser gelöscht werden, weil es zur Fettexplosion kommt; richtig sind ein Deckel oder ein Fettbrandlöscher. Bei Gasbränden wird zuerst, wenn gefahrlos möglich, die Gaszufuhr abgesperrt.",
+        "text": "Für eine Verbrennung müssen gleichzeitig ein brennbarer Stoff, Sauerstoff und Zündenergie (Wärme) vorhanden sein (Verbrennungsdreieck). Fehlt eines davon, erlischt das Feuer. Darauf beruhen Löschverfahren wie Ersticken und Kühlen.\n\nNach DIN EN 2 gibt es fünf Brandklassen: A feste, glutbildende Stoffe (Holz, Papier, Textilien), B flüssige oder flüssig werdende Stoffe (Benzin, Öl, Wachs), C Gase (Erdgas, Propan), D Metalle (z. B. Magnesium, Aluminiumspäne) und F Speiseöle und -fette.\n\nFettbrände dürfen nie mit Wasser gelöscht werden, weil es zur Fettexplosion kommt; richtig sind ein Deckel oder ein Fettbrandlöscher. Bei Gasbränden wird zuerst, wenn gefahrlos möglich, die Gaszufuhr abgesperrt.",
         "bullets": [
           "Verbrennungsdreieck: Stoff, Sauerstoff, Zündenergie",
           "A fest, B flüssig, C Gas, D Metall, F Speisefett",
@@ -106,7 +106,7 @@
           "112 Feuerwehr/Rettungsdienst, 110 Polizei",
           "W-Fragen, auf Rückfragen warten"
         ],
-        "law": "DIN 14096, ASR A2.3"
+        "law": "DIN 14096, ASR A2.3, ASR A1.3"
       }
     ],
     "keyterms": [
@@ -542,7 +542,7 @@
         3
       ],
       "explain": "Videoüberwachung ist Datenverarbeitung. Sie muss transparent sein, darf die Intimsphäre nicht verletzen, und Aufnahmen sind unverzüglich zu löschen, wenn sie nicht mehr gebraucht werden.",
-      "ref": "§ 4 BDSG, Art. 5 DSGVO"
+      "ref": "Art. 5, 6 Abs. 1 lit. f, Art. 13 DSGVO, § 4 BDSG"
     },
     {
       "id": "A7-023",
@@ -655,7 +655,7 @@
       "correct": [
         2
       ],
-      "explain": "Das FSD wird bei Auslösung der Brandmeldeanlage entriegelt und kann von der Feuerwehr geöffnet werden. So wird Zeit gespart und keine Tür beschädigt.",
+      "explain": "Bei Auslösung der Brandmeldeanlage wird die Außentür des FSD entriegelt; die Feuerwehr öffnet es dann mit ihrem eigenen Schlüssel. So wird Zeit gespart und keine Tür beschädigt.",
       "ref": ""
     },
     {
@@ -806,7 +806,7 @@
         3
       ],
       "explain": "Im Notfall muss jede Sekunde genutzt werden können. Verstellte Wege oder verkeilte Brandschutztüren gefährden Leben; Rettungszeichen sind grün, Brandschutzzeichen rot.",
-      "ref": "ASR A2.3"
+      "ref": "ASR A2.3, ASR A1.3"
     },
     {
       "id": "A7-039",

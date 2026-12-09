@@ -95,7 +95,7 @@
       },
       {
         "heading": "Interkulturelle Kompetenz und Diskriminierungsverbot",
-        "text": "Interkulturelle Kompetenz ist die Fähigkeit, mit Menschen anderer kultureller Prägung respektvoll und wirkungsvoll umzugehen. Dazu gehören Offenheit, Wissen über andere Gewohnheiten (z. B. beim Blickkontakt oder Abstand) und die Bereitschaft, eigene Vorurteile zu prüfen. Bei Sprachproblemen helfen einfache Sprache, Gesten und sprachkundige Kollegen.\n\nArt. 3 Abs. 3 GG verbietet Benachteiligungen u. a. wegen Geschlecht, Abstammung, Herkunft, Sprache, Glauben und Behinderung. Das Allgemeine Gleichbehandlungsgesetz (AGG) schützt vor Benachteiligung wegen Rasse oder ethnischer Herkunft, Geschlecht, Religion oder Weltanschauung, Behinderung, Alter und sexueller Identität. Es gilt auch bei Massengeschäften wie dem Einlass in Diskotheken. Wer diskriminiert wird, kann Ansprüche auf Unterlassung, Schadensersatz und Entschädigung haben.\n\nKörperkontrollen werden durch Personal des gleichen Geschlechts durchgeführt.",
+        "text": "Interkulturelle Kompetenz ist die Fähigkeit, mit Menschen anderer kultureller Prägung respektvoll und wirkungsvoll umzugehen. Dazu gehören Offenheit, Wissen über andere Gewohnheiten (z. B. beim Blickkontakt oder Abstand) und die Bereitschaft, eigene Vorurteile zu prüfen. Bei Sprachproblemen helfen einfache Sprache, Gesten und sprachkundige Kollegen.\n\nArt. 3 Abs. 3 GG verbietet Benachteiligungen u. a. wegen Geschlecht, Abstammung, Herkunft, Sprache, Glauben und Behinderung. Das Allgemeine Gleichbehandlungsgesetz (AGG) schützt vor Benachteiligung wegen Rasse oder ethnischer Herkunft, Geschlecht, Religion oder Weltanschauung, Behinderung, Alter und sexueller Identität. Es gilt auch bei Massengeschäften wie dem Einlass in Diskotheken (§ 19 AGG; dort sind alle genannten Merkmale außer der Weltanschauung geschützt). Wer diskriminiert wird, kann Ansprüche auf Unterlassung, Schadensersatz und Entschädigung haben.\n\nKörperkontrollen werden durch Personal des gleichen Geschlechts durchgeführt.",
         "bullets": [
           "Respekt, Offenheit, Vorurteile prüfen",
           "Art. 3 Abs. 3 GG: besondere Diskriminierungsverbote",
@@ -940,8 +940,8 @@
       "correct": [
         2
       ],
-      "explain": "Kinder unter 14 Jahren sind schuldunfähig. Für Jugendliche von 14 bis 17 Jahren gilt das Jugendgerichtsgesetz.",
-      "ref": "§ 19 StGB, § 1 JGG"
+      "explain": "Kinder unter 14 Jahren sind nach § 19 StGB schuldunfähig. Jugendliche (14 bis 17 Jahre) sind nach § 3 JGG strafrechtlich verantwortlich, wenn sie nach ihrer Reife fähig sind, das Unrecht einzusehen und danach zu handeln; für sie gilt das Jugendgerichtsgesetz.",
+      "ref": "§ 19 StGB, §§ 1, 3 JGG"
     },
     {
       "id": "A6-047",
