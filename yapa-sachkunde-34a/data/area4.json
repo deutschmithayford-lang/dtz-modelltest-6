@@ -1,1505 +1,1506 @@
 {
-  "area": 4,
-  "title": "Straf- und Strafverfahrensrecht einschließlich Umgang mit Waffen",
-  "learn": {
-    "intro": "In diesem Sachgebiet lernst du die Grundlagen des Strafrechts und des Strafverfahrensrechts, die im Sicherheitsdienst wichtig sind. Dazu gehören Notwehr und Notstand, die vorläufige Festnahme, wichtige Straftaten und die Grundbegriffe des Waffenrechts. Sicherheitsmitarbeiter haben keine polizeilichen Befugnisse, sondern nur Jedermannrechte – deshalb musst du ihre Grenzen genau kennen.",
-    "sections": [
-      {
-        "heading": "Grundlagen: Keine Strafe ohne Gesetz, Verbrechen und Vergehen",
-        "text": "Eine Tat kann nur bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde. Rückwirkende Strafgesetze sind verboten.\n\nDas StGB unterscheidet Verbrechen und Vergehen. Verbrechen sind rechtswidrige Taten, die im Mindestmaß mit Freiheitsstrafe von einem Jahr oder darüber bedroht sind. Vergehen sind Taten mit geringerer Mindeststrafe oder mit Geldstrafe.\n\nEine Straftat liegt vor, wenn ein gesetzlicher Tatbestand erfüllt ist, die Tat rechtswidrig ist (kein Rechtfertigungsgrund) und der Täter schuldhaft gehandelt hat.",
-        "bullets": [
-          "Verbrechen: z. B. Raub (§ 249), räuberischer Diebstahl (§ 252), Totschlag (§ 212)",
-          "Vergehen: z. B. Diebstahl (§ 242), Körperverletzung (§ 223), gefährliche Körperverletzung (§ 224), Hausfriedensbruch (§ 123)",
-          "Prüfung: Tatbestand – Rechtswidrigkeit – Schuld"
-        ],
-        "law": "§ 1 StGB, Art. 103 Abs. 2 GG, § 12 StGB"
-      },
-      {
-        "heading": "Vorsatz, Fahrlässigkeit und Versuch",
-        "text": "Strafbar ist grundsätzlich nur vorsätzliches Handeln. Vorsatz bedeutet Wissen und Wollen der Tat. Beim bedingten Vorsatz hält der Täter den Erfolg für möglich und nimmt ihn billigend in Kauf. Fahrlässig handelt, wer die nötige Sorgfalt außer Acht lässt. Fahrlässigkeit ist nur strafbar, wenn das Gesetz es ausdrücklich bestimmt, z. B. bei der fahrlässigen Körperverletzung (§ 229 StGB).\n\nDer Versuch beginnt, wenn der Täter nach seiner Vorstellung unmittelbar zur Tat ansetzt. Der Versuch eines Verbrechens ist immer strafbar, der Versuch eines Vergehens nur, wenn das Gesetz es bestimmt (z. B. Diebstahl, Körperverletzung). Wer freiwillig von der weiteren Ausführung zurücktritt, wird wegen des Versuchs nicht bestraft.",
-        "bullets": [
-          "Fahrlässigkeit nur strafbar, wenn ausdrücklich im Gesetz genannt",
-          "Versuch strafbar u. a. bei Diebstahl, Körperverletzung, Sachbeschädigung, Nötigung",
-          "Kein strafbarer Versuch bei Hausfriedensbruch und Beleidigung",
-          "Freiwilliger Rücktritt vom Versuch: keine Strafe wegen Versuchs"
-        ],
-        "law": "§§ 15, 22, 23, 24 StGB"
-      },
-      {
-        "heading": "Täterschaft, Teilnahme und Schuldfähigkeit",
-        "text": "Täter ist, wer die Tat selbst oder durch einen anderen begeht (mittelbarer Täter). Begehen mehrere die Tat gemeinschaftlich, ist jeder Mittäter und wird als Täter bestraft.\n\nTeilnehmer sind Anstifter und Gehilfen. Der Anstifter bestimmt einen anderen vorsätzlich zu dessen vorsätzlicher rechtswidriger Tat und wird gleich einem Täter bestraft. Der Gehilfe leistet vorsätzlich Hilfe; seine Strafe ist zu mildern.\n\nKinder unter 14 Jahren sind schuldunfähig und können nicht bestraft werden. Ihre Taten bleiben aber rechtswidrig. Jugendliche (14 bis unter 18 Jahre) werden nach dem Jugendgerichtsgesetz behandelt.",
-        "bullets": [
-          "Täterschaft: unmittelbarer Täter, mittelbarer Täter, Mittäter",
-          "Teilnahme: Anstiftung (Strafe wie Täter), Beihilfe (Strafe gemildert)",
-          "Unter 14 Jahren: schuldunfähig"
-        ],
-        "law": "§§ 19, 25, 26, 27 StGB, § 1 JGG"
-      },
-      {
-        "heading": "Notwehr, Nothilfe und Notwehrexzess",
-        "text": "Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden. Die Verteidigung eines anderen nennt man Nothilfe. Wer in Notwehr handelt, handelt nicht rechtswidrig.\n\nGegenwärtig ist ein Angriff, der unmittelbar bevorsteht, gerade stattfindet oder noch andauert. Ein Diebstahl dauert an, solange der Dieb die Beute noch nicht gesichert hat. Ist der Angriff beendet, gibt es keine Notwehr mehr. Gegen rechtmäßiges Handeln, z. B. eine rechtmäßige Festnahme durch die Polizei, gibt es keine Notwehr. Ein Angriff setzt menschliches Verhalten voraus; gegen Tiere hilft der Notstand.\n\nErforderlich ist die Abwehr, die den Angriff sicher beendet und von mehreren gleich wirksamen Mitteln das mildeste ist. Eingeschränkt ist die Notwehr z. B. gegen erkennbar schuldlose Kinder oder bei krassem Missverhältnis. Wer die Grenzen der Notwehr aus Verwirrung, Furcht oder Schrecken überschreitet, wird nicht bestraft (Notwehrexzess); Wut oder Rache entschuldigen nicht.",
-        "bullets": [
-          "Angriff: gegenwärtig und rechtswidrig (Schuld des Angreifers nicht nötig)",
-          "Verteidigung: erforderlich und geboten",
-          "Keine Notwehr nach Ende des Angriffs (keine Rache)",
-          "§ 33 StGB: nur Verwirrung, Furcht oder Schrecken"
-        ],
-        "law": "§§ 32, 33 StGB"
-      },
-      {
-        "heading": "Rechtfertigender und entschuldigender Notstand",
-        "text": "Beim rechtfertigenden Notstand wehrt jemand eine gegenwärtige, nicht anders abwendbare Gefahr für ein Rechtsgut ab, indem er ein anderes Rechtsgut verletzt. Das geschützte Interesse muss das beeinträchtigte wesentlich überwiegen, und die Tat muss ein angemessenes Mittel sein. Beispiel: Scheibe einschlagen, um ein Kind aus einem überhitzten Auto zu retten. Die Tat ist dann rechtmäßig. Bei Gefahren durch Sachen oder Tiere gilt zivilrechtlich auch § 228 BGB.\n\nBeim entschuldigenden Notstand (§ 35 StGB) geht es um Gefahren für Leben, Leib oder Freiheit des Täters, eines Angehörigen oder einer nahestehenden Person. Die Tat bleibt rechtswidrig, der Täter handelt aber ohne Schuld.\n\nMerke: Rechtfertigungsgründe (Notwehr, § 34) machen die Tat rechtmäßig. Entschuldigungsgründe (§ 33, § 35) lassen nur die Schuld entfallen.",
-        "bullets": [
-          "§ 34: Interessenabwägung – geschütztes Interesse muss wesentlich überwiegen",
-          "§ 35: nur Leben, Leib, Freiheit",
-          "Tierangriff ohne menschliche Steuerung: Notstand, nicht Notwehr"
-        ],
-        "law": "§§ 34, 35 StGB, § 228 BGB"
-      },
-      {
-        "heading": "Wichtige Straftaten gegen Eigentum, Vermögen und Hausrecht",
-        "text": "Hausfriedensbruch begeht, wer widerrechtlich in eine Wohnung, Geschäftsräume oder befriedetes Besitztum eindringt oder trotz Aufforderung des Berechtigten nicht geht. Der Hausrechtsinhaber kann die Ausübung des Hausrechts auf einen Sicherheitsdienst übertragen. Hausfriedensbruch wird nur auf Antrag verfolgt.\n\nDiebstahl ist die Wegnahme einer fremden beweglichen Sache in der Absicht rechtswidriger Zueignung. Wer eine Sache, die er schon im Gewahrsam hat, sich rechtswidrig zueignet, begeht Unterschlagung; war sie ihm anvertraut, ist es eine veruntreuende Unterschlagung. Raub ist Wegnahme mit Gewalt gegen eine Person oder Drohung mit gegenwärtiger Gefahr für Leib oder Leben. Wer bei einem Diebstahl auf frischer Tat betroffen wird und Gewalt anwendet, um die Beute zu behalten, begeht räuberischen Diebstahl und wird wie ein Räuber bestraft.\n\nBetrug: Täuschung über Tatsachen, Irrtum, Vermögensverfügung, Vermögensschaden, Bereicherungsabsicht. Sachbeschädigung: fremde Sache beschädigen oder zerstören oder ihr Erscheinungsbild nicht nur unerheblich und nicht nur vorübergehend verändern (z. B. Graffiti).",
-        "bullets": [
-          "§ 123 Hausfriedensbruch: absolutes Antragsdelikt",
-          "§ 242 Diebstahl, § 246 Unterschlagung",
-          "§ 249 Raub und § 252 räuberischer Diebstahl: Verbrechen",
-          "§ 263 Betrug, § 303 Sachbeschädigung (auch Graffiti)"
-        ],
-        "law": "§§ 123, 242, 246, 249, 252, 263, 303 StGB"
-      },
-      {
-        "heading": "Straftaten gegen die Person und gegen staatliche Autorität",
-        "text": "Körperverletzung (§ 223) ist körperliche Misshandlung oder Gesundheitsschädigung. Gefährliche Körperverletzung (§ 224) liegt u. a. vor bei Einsatz einer Waffe oder eines gefährlichen Werkzeugs (z. B. schwere Stabtaschenlampe) oder gemeinschaftlichem Handeln. Fahrlässige Körperverletzung (§ 229) z. B. durch Unachtsamkeit beim Führen eines Diensthundes.\n\nNötigung (§ 240): jemanden rechtswidrig mit Gewalt oder Drohung mit einem empfindlichen Übel zu einem Verhalten zwingen, z. B. erzwungene Taschenkontrolle ohne Tatverdacht. Bedrohung (§ 241): z. B. ernsthafte Drohung mit einem Verbrechen. Freiheitsberaubung (§ 239): jemanden einsperren oder anders der Freiheit berauben. Beleidigung (§ 185): Kundgabe von Missachtung.\n\nUnterlassene Hilfeleistung (§ 323c): Wer bei Unglücksfällen nicht hilft, obwohl es erforderlich und zumutbar ist (ohne erhebliche eigene Gefahr), macht sich strafbar. Amtsanmaßung (§ 132): sich als Amtsträger ausgeben oder Amtshandlungen vornehmen. § 132a: unbefugtes Tragen von Uniformen oder Amtsabzeichen – auch von Kleidung, die zum Verwechseln ähnlich ist.",
-        "bullets": [
-          "§ 224 ist trotz hoher Strafe ein Vergehen (Mindeststrafe 6 Monate)",
-          "Hilfspflicht gilt für jedermann, auch außerhalb des Objekts",
-          "Nie als Polizei auftreten, keine polizeiähnliche Uniform"
-        ],
-        "law": "§§ 132, 132a, 185, 223, 224, 229, 239, 240, 241, 323c StGB"
-      },
-      {
-        "heading": "Offizialdelikt, Antragsdelikt, Strafantrag und Strafanzeige",
-        "text": "Offizialdelikte werden von Amts wegen verfolgt, z. B. Raub oder Freiheitsberaubung. Absolute Antragsdelikte werden nur auf Antrag verfolgt, z. B. Hausfriedensbruch und Beleidigung. Relative Antragsdelikte, z. B. einfache und fahrlässige Körperverletzung oder Sachbeschädigung, werden auf Antrag verfolgt oder von Amts wegen, wenn ein besonderes öffentliches Interesse besteht.\n\nDen Strafantrag stellt grundsätzlich der Verletzte, beim Hausfriedensbruch der Hausrechtsinhaber. Die Frist beträgt drei Monate und beginnt mit Ablauf des Tages, an dem der Berechtigte von Tat und Täter Kenntnis erlangt. Ein Antrag kann bis zum rechtskräftigen Abschluss zurückgenommen werden.\n\nEine Strafanzeige kann jeder mündlich oder schriftlich bei Polizei, Staatsanwaltschaft oder Amtsgericht erstatten. Sie ist eine Mitteilung, der Strafantrag dagegen die Erklärung des Verfolgungswillens.",
-        "bullets": [
-          "Strafantragsfrist: 3 Monate ab Kenntnis von Tat und Täter",
-          "Antragsberechtigt: der Verletzte",
-          "Strafanzeige: jedermann, formlos"
-        ],
-        "law": "§§ 77, 77b, 77d, 230, 303c StGB, § 158 StPO"
-      },
-      {
-        "heading": "Vorläufige Festnahme, Zeugenpflichten und Tatortsicherung",
-        "text": "Nach § 127 Abs. 1 StPO darf jedermann eine Person vorläufig festnehmen, wenn sie auf frischer Tat betroffen oder verfolgt wird und der Flucht verdächtig ist oder ihre Identität nicht sofort festgestellt werden kann. Es muss eine Straftat sein; bei Ordnungswidrigkeiten gibt es kein Jedermann-Festnahmerecht. Erlaubt ist verhältnismäßiger Zwang wie Festhalten, nicht aber Schläge oder Schusswaffengebrauch zur Fluchtverhinderung. Die Person ist unverzüglich der Polizei zu übergeben. Wer länger oder ohne Grund festhält, kann sich wegen Freiheitsberaubung strafbar machen.\n\nZeugen müssen auf Ladung erscheinen und wahrheitsgemäß aussagen. Angehörige (z. B. Ehegatten) dürfen das Zeugnis verweigern; jeder darf die Auskunft auf Fragen verweigern, mit denen er sich selbst belasten würde.\n\nAm Tatort gilt: Zuerst Menschen retten und Notruf absetzen. Dann absperren, Unbefugte fernhalten, nichts verändern, Spuren nicht berühren, Zeugen bitten zu bleiben oder ihre Personalien notieren. Anschließend einen sachlichen Bericht schreiben: Wer? Was? Wann? Wo? Wie?",
-        "bullets": [
-          "§ 127 Abs. 1: frische Tat + Fluchtverdacht oder Identität nicht feststellbar",
-          "Unverzügliche Übergabe an die Polizei",
-          "Erste Hilfe vor Tatortsicherung",
-          "Bericht: sachlich, zeitnah, keine Gerüchte"
-        ],
-        "law": "§ 127 Abs. 1 StPO, §§ 48, 52, 55 StPO"
-      },
-      {
-        "heading": "Waffenrecht",
-        "text": "Waffen sind Schusswaffen und gleichgestellte Gegenstände sowie tragbare Gegenstände, die ihrem Wesen nach zum Angriff oder zur Abwehr bestimmt sind. Für Erwerb und Besitz erlaubnispflichtiger Schusswaffen braucht man eine Waffenbesitzkarte, für das Führen einen Waffenschein. Führen heißt: die tatsächliche Gewalt außerhalb der eigenen Wohnung, Geschäftsräume, des eigenen befriedeten Besitztums oder einer Schießstätte ausüben. Voraussetzungen einer Erlaubnis sind u. a. 18 Jahre, Zuverlässigkeit, persönliche Eignung, Sachkunde und Bedürfnis.\n\nEin Bewachungsunternehmer hat ein Bedürfnis nur, wenn er Aufträge zur Sicherung gefährdeter Personen oder Objekte glaubhaft macht, die Schusswaffen erfordern (§ 28 WaffG). Wachpersonen müssen der Behörde vorher benannt werden; Waffen dürfen erst nach ihrer Zustimmung überlassen und nur bei der Durchführung eines konkreten Auftrags geführt werden. Auch bewaffnete Sicherheitskräfte dürfen nur im Rahmen der Jedermannrechte (Notwehr, Nothilfe) und nur als letztes Mittel schießen.\n\nBei öffentlichen Veranstaltungen ist das Führen von Waffen grundsätzlich verboten (§ 42 WaffG); Ausnahmen lässt die Behörde zu. Verbotene Gegenstände sind z. B. Schlagringe, Butterflymesser und Wurfsterne. Schreckschuss-, Reizstoff- und Signalwaffen mit PTB-Zeichen darf man ab 18 erlaubnisfrei erwerben und besitzen; zum Führen braucht man den kleinen Waffenschein; Schießen in der Öffentlichkeit ist grundsätzlich verboten. Ein als Tierabwehrspray verkauftes Pfefferspray darf gegen Menschen allenfalls in Notwehr oder Nothilfe eingesetzt werden.",
-        "bullets": [
-          "Waffenbesitzkarte: Erwerb und Besitz; Waffenschein: Führen",
-          "§ 28 WaffG: Bewachungsunternehmer, Zustimmung der Behörde für Wachpersonen",
-          "§ 42 WaffG: Führverbot bei öffentlichen Veranstaltungen",
-          "Kleiner Waffenschein: Führen von Schreckschuss-, Reizstoff-, Signalwaffen"
-        ],
-        "law": "§§ 1, 2, 4, 10, 28, 42 WaffG, Anlage 2 WaffG"
-      }
+ "area": 4,
+ "title": "Straf- und Strafverfahrensrecht einschließlich Umgang mit Waffen",
+ "learn": {
+  "intro": "In diesem Sachgebiet lernst du die Grundlagen des Strafrechts und des Strafverfahrensrechts, die im Sicherheitsdienst wichtig sind. Dazu gehören Notwehr und Notstand, die vorläufige Festnahme, wichtige Straftaten und die Grundbegriffe des Waffenrechts. Sicherheitsmitarbeiter haben keine polizeilichen Befugnisse, sondern nur Jedermannrechte – deshalb musst du ihre Grenzen genau kennen.",
+  "sections": [
+   {
+    "heading": "Grundlagen: Keine Strafe ohne Gesetz, Verbrechen und Vergehen",
+    "text": "Eine Tat kann nur bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde. Rückwirkende Strafgesetze sind verboten.\n\nDas StGB unterscheidet Verbrechen und Vergehen. Verbrechen sind rechtswidrige Taten, die im Mindestmaß mit Freiheitsstrafe von einem Jahr oder darüber bedroht sind. Vergehen sind Taten mit geringerer Mindeststrafe oder mit Geldstrafe.\n\nEine Straftat liegt vor, wenn ein gesetzlicher Tatbestand erfüllt ist, die Tat rechtswidrig ist (kein Rechtfertigungsgrund) und der Täter schuldhaft gehandelt hat.",
+    "bullets": [
+     "Verbrechen: z. B. Raub (§ 249), räuberischer Diebstahl (§ 252), Totschlag (§ 212)",
+     "Vergehen: z. B. Diebstahl (§ 242), Körperverletzung (§ 223), gefährliche Körperverletzung (§ 224), Hausfriedensbruch (§ 123)",
+     "Prüfung: Tatbestand – Rechtswidrigkeit – Schuld"
     ],
-    "keyterms": [
-      {
-        "term": "Verbrechen",
-        "def": "Rechtswidrige Tat mit einer Mindeststrafe von einem Jahr Freiheitsstrafe (§ 12 Abs. 1 StGB)."
-      },
-      {
-        "term": "Vergehen",
-        "def": "Rechtswidrige Tat mit geringerer Mindeststrafe oder Geldstrafe (§ 12 Abs. 2 StGB)."
-      },
-      {
-        "term": "Vorsatz",
-        "def": "Wissen und Wollen der Tatbestandsverwirklichung."
-      },
-      {
-        "term": "Fahrlässigkeit",
-        "def": "Außerachtlassen der erforderlichen Sorgfalt; nur strafbar, wenn gesetzlich bestimmt."
-      },
-      {
-        "term": "Versuch",
-        "def": "Unmittelbares Ansetzen zur Tat ohne Vollendung (§ 22 StGB)."
-      },
-      {
-        "term": "Mittäter",
-        "def": "Wer eine Tat gemeinschaftlich mit anderen begeht; wird als Täter bestraft."
-      },
-      {
-        "term": "Anstiftung / Beihilfe",
-        "def": "Formen der Teilnahme: Bestimmen zur Tat bzw. Hilfeleisten zur Tat eines anderen."
-      },
-      {
-        "term": "Notwehr",
-        "def": "Erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff (§ 32 StGB)."
-      },
-      {
-        "term": "Nothilfe",
-        "def": "Notwehr zugunsten eines anderen Menschen."
-      },
-      {
-        "term": "Notwehrexzess",
-        "def": "Überschreiten der Notwehr aus Verwirrung, Furcht oder Schrecken; straflos (§ 33 StGB)."
-      },
-      {
-        "term": "Rechtfertigender Notstand",
-        "def": "Abwehr einer nicht anders abwendbaren Gefahr bei wesentlich überwiegendem Interesse (§ 34 StGB)."
-      },
-      {
-        "term": "Entschuldigender Notstand",
-        "def": "Rechtswidrige Tat zur Abwehr einer Gefahr für Leben, Leib oder Freiheit; ohne Schuld (§ 35 StGB)."
-      },
-      {
-        "term": "Offizialdelikt",
-        "def": "Straftat, die von Amts wegen verfolgt wird."
-      },
-      {
-        "term": "Antragsdelikt",
-        "def": "Straftat, die nur (absolut) oder grundsätzlich (relativ) auf Strafantrag verfolgt wird."
-      },
-      {
-        "term": "Strafantrag",
-        "def": "Erklärung des Verletzten, dass er Strafverfolgung wünscht; Frist drei Monate (§ 77b StGB)."
-      },
-      {
-        "term": "Strafanzeige",
-        "def": "Mitteilung eines möglicherweise strafbaren Sachverhalts; kann jeder erstatten (§ 158 StPO)."
-      },
-      {
-        "term": "Vorläufige Festnahme",
-        "def": "Jedermannrecht bei frischer Tat und Fluchtverdacht oder unklarer Identität (§ 127 Abs. 1 StPO)."
-      },
-      {
-        "term": "Führen einer Waffe",
-        "def": "Ausüben der tatsächlichen Gewalt über eine Waffe außerhalb der eigenen Wohnung, Geschäftsräume, des eigenen befriedeten Besitztums oder einer Schießstätte."
-      },
-      {
-        "term": "Kleiner Waffenschein",
-        "def": "Erlaubnis zum Führen von Schreckschuss-, Reizstoff- und Signalwaffen mit PTB-Zeichen."
-      }
-    ]
-  },
-  "questions": [
-    {
-      "id": "A4-001",
-      "type": "single",
-      "q": "Was bedeutet der Grundsatz „Keine Strafe ohne Gesetz“ (nulla poena sine lege)?",
-      "options": [
-        "Jedes Verhalten, das gegen die guten Sitten verstößt, kann bestraft werden.",
-        "Eine Tat kann nur bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde.",
-        "Ein neues Strafgesetz darf auch für Taten gelten, die vor seinem Inkrafttreten begangen wurden.",
-        "Der Richter darf Strafen frei erfinden, wenn kein passendes Gesetz existiert."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Strafbar ist nur, was zur Tatzeit bereits gesetzlich als Straftat bestimmt war. Eine rückwirkende Bestrafung ist verboten.",
-      "ref": "§ 1 StGB, Art. 103 Abs. 2 GG"
-    },
-    {
-      "id": "A4-002",
-      "type": "single",
-      "q": "Wann ist eine rechtswidrige Tat nach § 12 StGB ein Verbrechen?",
-      "options": [
-        "Wenn sie im Mindestmaß mit Freiheitsstrafe von einem Jahr oder darüber bedroht ist.",
-        "Wenn sie im Mindestmaß mit Geldstrafe bedroht ist.",
-        "Wenn sie im Höchstmaß mit mehr als zwei Jahren Freiheitsstrafe bedroht ist.",
-        "Wenn sie von der Polizei von Amts wegen verfolgt wird."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Entscheidend ist die gesetzliche Mindeststrafe: mindestens ein Jahr Freiheitsstrafe bedeutet Verbrechen.",
-      "ref": "§ 12 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-003",
-      "type": "multi",
-      "q": "Welche der folgenden Straftaten sind Vergehen im Sinne des § 12 Abs. 2 StGB?",
-      "options": [
-        "Diebstahl (§ 242 StGB)",
-        "Gefährliche Körperverletzung (§ 224 StGB)",
-        "Raub (§ 249 StGB)",
-        "Totschlag (§ 212 StGB)"
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "explain": "Diebstahl und gefährliche Körperverletzung haben eine Mindeststrafe unter einem Jahr (bzw. Geldstrafe) und sind daher Vergehen. Raub und Totschlag sind Verbrechen.",
-      "ref": "§ 12 StGB"
-    },
-    {
-      "id": "A4-004",
-      "type": "multi",
-      "q": "Welche der folgenden Taten sind Verbrechen?",
-      "options": [
-        "Hausfriedensbruch (§ 123 StGB)",
-        "Beleidigung (§ 185 StGB)",
-        "Raub (§ 249 StGB)",
-        "Räuberischer Diebstahl (§ 252 StGB)"
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "explain": "Raub ist mit Freiheitsstrafe nicht unter einem Jahr bedroht. Der räuberische Diebstahl wird gleich einem Raub bestraft. Beide sind daher Verbrechen.",
-      "ref": "§§ 12, 249, 252 StGB"
-    },
-    {
-      "id": "A4-005",
-      "type": "single",
-      "q": "Wann ist fahrlässiges Handeln strafbar?",
-      "options": [
-        "Immer, wenn ein Schaden entsteht.",
-        "Nur bei Verbrechen.",
-        "Nie, im Strafrecht ist nur Vorsatz strafbar.",
-        "Nur, wenn das Gesetz fahrlässiges Handeln ausdrücklich mit Strafe bedroht."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Grundsätzlich ist nur vorsätzliches Handeln strafbar. Fahrlässigkeit ist nur strafbar, wenn das Gesetz es ausdrücklich bestimmt, z. B. bei der fahrlässigen Körperverletzung.",
-      "ref": "§ 15 StGB"
-    },
-    {
-      "id": "A4-006",
-      "type": "multi",
-      "q": "Welche Aussagen zum Vorsatz sind richtig?",
-      "options": [
-        "Vorsatz liegt nur vor, wenn der Täter aus Geldgier handelt.",
-        "Vorsatz bedeutet vereinfacht Wissen und Wollen der Tatbestandsverwirklichung.",
-        "Wer unachtsam handelt, handelt immer vorsätzlich.",
-        "Bedingter Vorsatz liegt vor, wenn der Täter den Erfolg für möglich hält und ihn billigend in Kauf nimmt."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Vorsatz ist Wissen und Wollen der Tat. Beim bedingten Vorsatz nimmt der Täter einen möglichen Erfolg billigend in Kauf. Unachtsamkeit ist Fahrlässigkeit.",
-      "ref": "§ 15 StGB"
-    },
-    {
-      "id": "A4-007",
-      "type": "single",
-      "q": "Wann ist der Versuch einer Straftat strafbar?",
-      "options": [
-        "Der Versuch ist nie strafbar, nur die vollendete Tat.",
-        "Der Versuch eines Vergehens ist stets strafbar, der Versuch eines Verbrechens nur in Ausnahmefällen.",
-        "Der Versuch eines Verbrechens ist stets strafbar, der Versuch eines Vergehens nur, wenn das Gesetz es ausdrücklich bestimmt.",
-        "Der Versuch ist nur strafbar, wenn ein Schaden eingetreten ist."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Bei Verbrechen ist der Versuch immer strafbar. Bei Vergehen muss das Gesetz die Versuchsstrafbarkeit ausdrücklich anordnen, wie z. B. beim Diebstahl.",
-      "ref": "§ 23 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-008",
-      "type": "multi",
-      "q": "Bei welchen der folgenden Vergehen ist bereits der Versuch strafbar?",
-      "options": [
-        "Hausfriedensbruch (§ 123 StGB)",
-        "Diebstahl (§ 242 StGB)",
-        "Körperverletzung (§ 223 StGB)",
-        "Beleidigung (§ 185 StGB)"
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Beim Diebstahl und bei der Körperverletzung ist der Versuch ausdrücklich strafbar (jeweils Absatz 2). Für Hausfriedensbruch und Beleidigung gibt es keine Versuchsstrafbarkeit.",
-      "ref": "§ 242 Abs. 2, § 223 Abs. 2 StGB"
-    },
-    {
-      "id": "A4-009",
-      "type": "single",
-      "q": "Wann beginnt nach dem Gesetz der Versuch einer Straftat?",
-      "options": [
-        "Sobald der Täter den Entschluss zur Tat fasst.",
-        "Wenn der Täter nach seiner Vorstellung von der Tat zur Verwirklichung des Tatbestandes unmittelbar ansetzt.",
-        "Sobald der Täter mit einem Freund über die Tat spricht.",
-        "Erst wenn der Taterfolg eingetreten ist."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Der bloße Plan oder Vorbereitungen sind meist noch kein Versuch. Der Versuch beginnt mit dem unmittelbaren Ansetzen zur Tat.",
-      "ref": "§ 22 StGB"
-    },
-    {
-      "id": "A4-010",
-      "type": "single",
-      "q": "Ein Täter will in eine Lagerhalle einbrechen, setzt schon das Werkzeug an der Tür an, bricht dann aber aus eigenem Entschluss ab und geht nach Hause. Was gilt?",
-      "options": [
-        "Er wird wegen des Versuchs nicht bestraft, wenn er freiwillig von der Tat zurückgetreten ist.",
-        "Er wird wegen vollendeten Diebstahls bestraft.",
-        "Er wird immer wegen versuchten Diebstahls bestraft, ein Rücktritt ist nicht möglich.",
-        "Er muss die doppelte Strafe zahlen, weil er die Tat geplant hat."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Wer freiwillig die weitere Ausführung der Tat aufgibt, wird wegen des Versuchs nicht bestraft (Rücktritt). Bereits verwirklichte andere Delikte, z. B. eine Sachbeschädigung an der Tür, können aber strafbar bleiben.",
-      "ref": "§ 24 StGB"
-    },
-    {
-      "id": "A4-011",
-      "type": "single",
-      "q": "Zwei Personen planen gemeinsam einen Einbruch. Einer steht Schmiere, der andere bricht ein; die Beute wollen sie teilen. Wie werden sie in der Regel bestraft?",
-      "options": [
-        "Nur derjenige, der eingebrochen ist, wird bestraft.",
-        "Beide gelten als Gehilfen und werden milder bestraft.",
-        "Keiner wird bestraft, weil keiner die Tat allein begangen hat.",
-        "Als Mittäter, weil sie die Tat gemeinschaftlich begehen; jeder wird als Täter bestraft."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Wer eine Tat gemeinschaftlich mit anderen begeht, ist Mittäter. Jeder Mittäter wird als Täter bestraft.",
-      "ref": "§ 25 Abs. 2 StGB"
-    },
-    {
-      "id": "A4-012",
-      "type": "multi",
-      "q": "Welche Aussagen zur Beihilfe sind richtig?",
-      "options": [
-        "Gehilfe ist, wer vorsätzlich einem anderen zu dessen vorsätzlich begangener rechtswidriger Tat Hilfe leistet.",
-        "Beihilfe ist nur bei Verbrechen strafbar.",
-        "Der Gehilfe wird immer härter bestraft als der Täter.",
-        "Die Strafe des Gehilfen ist nach dem Gesetz zu mildern."
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "explain": "Beihilfe ist Hilfeleistung zur vorsätzlichen Tat eines anderen. Die Strafe für den Gehilfen ist zwingend zu mildern.",
-      "ref": "§ 27 StGB"
-    },
-    {
-      "id": "A4-013",
-      "type": "multi",
-      "q": "Welche Personen sind nach dem StGB Teilnehmer (und nicht Täter) einer Straftat?",
-      "options": [
-        "Der Anstifter",
-        "Der Mittäter",
-        "Der Gehilfe",
-        "Der mittelbare Täter"
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Das Gesetz unterscheidet Täterschaft (unmittelbarer Täter, mittelbarer Täter, Mittäter) und Teilnahme (Anstiftung und Beihilfe).",
-      "ref": "§§ 25 bis 27 StGB"
-    },
-    {
-      "id": "A4-014",
-      "type": "single",
-      "q": "Ein 12-jähriges Kind sprüht Graffiti an die Fassade eines bewachten Gebäudes. Was gilt strafrechtlich?",
-      "options": [
-        "Das Kind wird nach dem Jugendstrafrecht bestraft.",
-        "Das Kind wird wie ein Erwachsener bestraft.",
-        "Das Kind ist schuldunfähig und kann nicht bestraft werden.",
-        "Die Eltern werden anstelle des Kindes bestraft."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Wer bei Begehung der Tat noch nicht 14 Jahre alt ist, ist schuldunfähig. Die Tat bleibt aber rechtswidrig, z. B. für die Frage der Notwehr.",
-      "ref": "§ 19 StGB"
-    },
-    {
-      "id": "A4-015",
-      "type": "single",
-      "q": "Wie definiert § 32 StGB die Notwehr?",
-      "options": [
-        "Jede Gegenwehr, die der Angegriffene für angemessen hält.",
-        "Die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden.",
-        "Die Bestrafung eines Täters nach einem Angriff.",
-        "Die Abwehr einer Gefahr, die von einer Sache oder einem Tier ausgeht."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Notwehr ist die erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff. Wer in Notwehr handelt, handelt nicht rechtswidrig.",
-      "ref": "§ 32 Abs. 2 StGB"
-    },
-    {
-      "id": "A4-016",
-      "type": "multi",
-      "q": "Welche Voraussetzungen muss ein Angriff erfüllen, damit eine Notwehrlage besteht?",
-      "options": [
-        "Der Angriff muss gegenwärtig sein.",
-        "Der Angriff muss rechtswidrig sein.",
-        "Der Angreifer muss schuldhaft handeln.",
-        "Der Angreifer muss die Straftat bereits vollendet haben."
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "explain": "Der Angriff muss gegenwärtig und rechtswidrig sein. Schuld des Angreifers ist nicht erforderlich; auch gegen schuldlos Handelnde ist Notwehr möglich, allerdings eingeschränkt.",
-      "ref": "§ 32 StGB"
-    },
-    {
-      "id": "A4-017",
-      "type": "single",
-      "q": "Ein Besucher holt im Eingangsbereich zum Faustschlag gegen einen Kollegen aus. Was darf der danebenstehende Sicherheitsmitarbeiter tun?",
-      "options": [
-        "Er darf Nothilfe leisten und den Angriff mit dem mildesten sicher wirksamen Mittel abwehren.",
-        "Nichts, nur der angegriffene Kollege selbst darf sich wehren.",
-        "Er muss erst den Einsatzleiter um Erlaubnis fragen.",
-        "Er darf erst eingreifen, wenn der Schlag getroffen hat."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Der Angriff steht unmittelbar bevor und ist damit gegenwärtig. Nothilfe ist zulässig, die Abwehr muss aber erforderlich sein.",
-      "ref": "§ 32 StGB"
-    },
-    {
-      "id": "A4-018",
-      "type": "single",
-      "q": "Was bedeutet „erforderlich“ bei der Notwehr?",
-      "options": [
-        "Der Verteidiger muss die schärfste verfügbare Abwehr wählen.",
-        "Der Verteidiger muss immer zuerst fliehen.",
-        "Die Verletzung des Angreifers darf nie größer sein als der drohende Schaden.",
-        "Die Abwehr muss geeignet sein, den Angriff sofort und sicher zu beenden; von mehreren gleich wirksamen Mitteln ist das mildeste zu wählen."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Erforderlich ist die Abwehr, die den Angriff sicher beendet und dabei das mildeste von mehreren gleich wirksamen Mitteln ist.",
-      "ref": "§ 32 StGB"
-    },
-    {
-      "id": "A4-019",
-      "type": "multi",
-      "q": "In welchen Fällen ist das Notwehrrecht nach der Rechtsprechung eingeschränkt (Gebotenheit)?",
-      "options": [
-        "Bei einem Messerangriff eines nüchternen Erwachsenen.",
-        "Bei einem Angriff auf das Leben eines Kollegen.",
-        "Bei einem Angriff durch ein erkennbar schuldlos handelndes kleines Kind.",
-        "Bei einem krassen Missverhältnis, z. B. schwere Verletzung des Angreifers wegen eines sehr geringwertigen Gegenstandes."
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "explain": "Gegen erkennbar Schuldlose (z. B. Kinder) und bei krassem Missverhältnis ist die Notwehr nicht oder nur eingeschränkt geboten. Man muss dann z. B. ausweichen oder mildere Mittel wählen.",
-      "ref": "§ 32 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-020",
-      "type": "single",
-      "q": "Darf man sich gegen eine rechtmäßige Festnahme durch die Polizei mit Notwehr wehren?",
-      "options": [
-        "Ja, jede Festnahme ist ein Angriff.",
-        "Ja, wenn man sich unschuldig fühlt.",
-        "Nein, weil eine rechtmäßige Festnahme kein rechtswidriger Angriff ist.",
-        "Ja, aber nur mit leichter Gewalt."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Notwehr ist nur gegen rechtswidrige Angriffe zulässig. Rechtmäßiges Handeln der Polizei ist kein rechtswidriger Angriff.",
-      "ref": "§ 32 StGB"
-    },
-    {
-      "id": "A4-021",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter überschreitet bei der Abwehr eines Angriffs aus Furcht die Grenzen der Notwehr. Was gilt nach § 33 StGB?",
-      "options": [
-        "Er wird immer wegen Körperverletzung bestraft.",
-        "Er wird nicht bestraft, wenn er die Grenzen aus Verwirrung, Furcht oder Schrecken überschritten hat.",
-        "Er wird nur bestraft, wenn der Angreifer einen Strafantrag stellt.",
-        "Seine Strafe wird verdoppelt."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Beim Notwehrexzess handelt der Verteidiger zwar rechtswidrig, wird aber aus Verwirrung, Furcht oder Schrecken entschuldigt und nicht bestraft.",
-      "ref": "§ 33 StGB"
-    },
-    {
-      "id": "A4-022",
-      "type": "multi",
-      "q": "Welche Gemütszustände können bei einer Überschreitung der Notwehr nach § 33 StGB zur Straflosigkeit führen?",
-      "options": [
-        "Wut",
-        "Furcht",
-        "Rachegefühl",
-        "Verwirrung"
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "§ 33 StGB nennt nur Verwirrung, Furcht oder Schrecken. Aggressive Gefühle wie Wut oder Rache führen nicht zur Straflosigkeit.",
-      "ref": "§ 33 StGB"
-    },
-    {
-      "id": "A4-023",
-      "type": "single",
-      "q": "An einem heißen Sommertag sieht ein Sicherheitsmitarbeiter auf dem Parkplatz ein Kleinkind in einem verschlossenen, aufgeheizten Auto. Das Kind ist apathisch, der Halter ist nicht zu finden. Er schlägt eine Scheibe ein und befreit das Kind. Was gilt?",
-      "options": [
-        "Die Sachbeschädigung ist durch rechtfertigenden Notstand gerechtfertigt.",
-        "Er ist wegen Sachbeschädigung strafbar.",
-        "Er hätte auf den Halter warten müssen.",
-        "Er handelt in Notwehr gegen das Auto."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Es besteht eine gegenwärtige Gefahr für Leben und Gesundheit des Kindes, die nicht anders abwendbar ist. Das Leben überwiegt die beschädigte Scheibe wesentlich. Zusätzlich sollte der Notruf 112 verständigt werden.",
-      "ref": "§ 34 StGB"
-    },
-    {
-      "id": "A4-024",
-      "type": "multi",
-      "q": "Welche Voraussetzungen gehören zum rechtfertigenden Notstand nach § 34 StGB?",
-      "options": [
-        "Die Gefahr muss immer von einem Menschen ausgehen.",
-        "Eine gegenwärtige, nicht anders abwendbare Gefahr für ein Rechtsgut.",
-        "Das geschützte Interesse muss das beeinträchtigte Interesse wesentlich überwiegen.",
-        "Es dürfen nur Gefahren für das Leben abgewehrt werden."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "§ 34 StGB verlangt eine gegenwärtige, nicht anders abwendbare Gefahr und eine Interessenabwägung, bei der das geschützte Interesse wesentlich überwiegt. Die Tat muss zudem ein angemessenes Mittel sein.",
-      "ref": "§ 34 StGB"
-    },
-    {
-      "id": "A4-025",
-      "type": "multi",
-      "q": "Gefahren für welche Rechtsgüter nennt § 35 StGB (entschuldigender Notstand)?",
-      "options": [
-        "Leben",
-        "Eigentum",
-        "Ehre",
-        "Freiheit"
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "explain": "§ 35 StGB erfasst nur Gefahren für Leben, Leib oder Freiheit des Täters, eines Angehörigen oder einer ihm nahestehenden Person.",
-      "ref": "§ 35 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-026",
-      "type": "single",
-      "q": "Worin unterscheidet sich ein Rechtfertigungsgrund von einem Entschuldigungsgrund?",
-      "options": [
-        "Es gibt keinen Unterschied.",
-        "Ein Entschuldigungsgrund macht die Tat rechtmäßig, ein Rechtfertigungsgrund nur straffrei.",
-        "Ein Rechtfertigungsgrund gilt nur für Polizeibeamte.",
-        "Ein Rechtfertigungsgrund (z. B. Notwehr) macht die Tat rechtmäßig; bei einem Entschuldigungsgrund (z. B. § 35 StGB) bleibt die Tat rechtswidrig, der Täter handelt aber ohne Schuld."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Rechtfertigungsgründe beseitigen die Rechtswidrigkeit, Entschuldigungsgründe nur die Schuld. Gegen eine nur entschuldigte, aber rechtswidrige Tat ist daher grundsätzlich Notwehr möglich.",
-      "ref": "§§ 32, 34, 35 StGB"
-    },
-    {
-      "id": "A4-027",
-      "type": "single",
-      "q": "Ein freilaufender Hund greift einen Sicherheitsmitarbeiter an; ein Halter ist nicht in der Nähe. Der Mitarbeiter wehrt den Hund ab und verletzt ihn dabei. Welche Rechtfertigung kommt in erster Linie in Betracht?",
-      "options": [
-        "Notwehr nach § 32 StGB, weil der Hund angreift.",
-        "Vorläufige Festnahme nach § 127 StPO.",
-        "Notstand (z. B. § 228 BGB), weil ein Tier keinen Angriff im Sinne der Notwehr ausführen kann.",
-        "Selbsthilfe nach § 229 BGB."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Ein Angriff im Sinne des § 32 StGB setzt menschliches Verhalten voraus. Gegen Gefahren durch Tiere hilft der Notstand. Hetzt ein Mensch den Hund auf, liegt dagegen ein Angriff dieses Menschen vor.",
-      "ref": "§ 228 BGB, § 34 StGB"
-    },
-    {
-      "id": "A4-028",
-      "type": "single",
-      "q": "Ein Dieb rennt mit einer gestohlenen Tasche davon. Ist der Angriff auf das Eigentum noch gegenwärtig?",
-      "options": [
-        "Nein, mit der Wegnahme ist der Angriff immer beendet.",
-        "Ja, solange der Täter die Beute noch nicht endgültig in Sicherheit gebracht hat.",
-        "Nein, Eigentum kann nicht durch Notwehr geschützt werden.",
-        "Ja, aber nur innerhalb des Gebäudes."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Der Angriff dauert an, solange der Dieb die Beute noch nicht gesichert hat, z. B. auf der Flucht. Die Abwehr muss aber erforderlich und geboten sein.",
-      "ref": "§ 32 StGB"
-    },
-    {
-      "id": "A4-029",
-      "type": "multi",
-      "q": "Ein Angreifer schlägt mit Fäusten auf einen Sicherheitsmitarbeiter ein. Welche Reaktionen können durch Notwehr gerechtfertigt sein?",
-      "options": [
-        "Die Schläge abwehren und den Angreifer festhalten.",
-        "Dem Angreifer am nächsten Tag auflauern und ihn verprügeln.",
-        "Eine erforderliche Gegenwehr, die den Angriff sofort beendet.",
-        "Den Angreifer verfolgen und schlagen, nachdem er bereits geflohen ist und keine Gefahr mehr besteht."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Notwehr erlaubt nur die erforderliche Abwehr eines gegenwärtigen Angriffs. Rache oder Gewalt nach Ende des Angriffs sind nicht gerechtfertigt.",
-      "ref": "§ 32 StGB"
-    },
-    {
-      "id": "A4-030",
-      "type": "single",
-      "q": "Wodurch begeht man einen Hausfriedensbruch?",
-      "options": [
-        "Durch widerrechtliches Eindringen in geschützte Räume oder durch Verweilen ohne Befugnis trotz Aufforderung des Berechtigten, sich zu entfernen.",
-        "Durch jedes Betreten fremder Gebäude, auch mit Erlaubnis.",
-        "Nur durch gewaltsames Aufbrechen einer Tür.",
-        "Durch lautes Reden in einem Geschäft."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "§ 123 StGB kennt zwei Tathandlungen: das widerrechtliche Eindringen und das Verweilen ohne Befugnis, wenn man sich auf Aufforderung des Berechtigten nicht entfernt.",
-      "ref": "§ 123 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-031",
-      "type": "multi",
-      "q": "In welchen Fällen liegt ein Hausfriedensbruch vor?",
-      "options": [
-        "Eine Person übersteigt nachts ohne Erlaubnis den Zaun eines Firmengeländes.",
-        "Eine Person mit Hausverbot bleibt trotz Aufforderung durch den beauftragten Sicherheitsdienst im Kaufhaus.",
-        "Ein Kunde betritt während der Öffnungszeit ein Kaufhaus, um einzukaufen.",
-        "Ein Passant geht auf dem öffentlichen Gehweg vor dem Gebäude entlang."
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "explain": "Das Übersteigen des Zauns ist ein Eindringen in befriedetes Besitztum. Das Bleiben trotz Aufforderung ist unbefugtes Verweilen. Ein normaler Kunde und ein Passant auf dem Gehweg begehen keinen Hausfriedensbruch.",
-      "ref": "§ 123 StGB"
-    },
-    {
-      "id": "A4-032",
-      "type": "multi",
-      "q": "Welche Örtlichkeiten sind durch § 123 StGB geschützt?",
-      "options": [
-        "Ein offener, frei zugänglicher Stadtpark",
-        "Eine öffentliche Straße",
-        "Wohnungen",
-        "Geschäftsräume"
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "explain": "Geschützt sind Wohnungen, Geschäftsräume, befriedetes Besitztum sowie abgeschlossene Räume, die zum öffentlichen Dienst oder Verkehr bestimmt sind. Frei zugängliche öffentliche Flächen gehören nicht dazu.",
-      "ref": "§ 123 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-033",
-      "type": "multi",
-      "q": "Welche Merkmale gehören zum Tatbestand des Diebstahls (§ 242 StGB)?",
-      "options": [
-        "Gewalt gegen eine Person",
-        "Wegnahme einer fremden beweglichen Sache",
-        "Täuschung des Opfers",
-        "Absicht, die Sache sich oder einem Dritten rechtswidrig zuzueignen"
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Diebstahl ist die Wegnahme einer fremden beweglichen Sache in der Absicht rechtswidriger Zueignung. Gewalt gegen Personen ist ein Merkmal des Raubes, Täuschung ein Merkmal des Betrugs.",
-      "ref": "§ 242 StGB"
-    },
-    {
-      "id": "A4-034",
-      "type": "single",
-      "q": "Ein Wachmann erhält vom Arbeitgeber ein Diensthandy, das ihm für den Dienst anvertraut ist. Er verkauft es heimlich und behält das Geld. Welche Straftat kommt vor allem in Betracht?",
-      "options": [
-        "Raub",
-        "Hausfriedensbruch",
-        "Sachbeschädigung",
-        "Veruntreuende Unterschlagung"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Der Wachmann hatte das Handy bereits im Gewahrsam; er nimmt es also nicht weg, sondern eignet es sich rechtswidrig zu. Da es ihm anvertraut war, liegt eine veruntreuende Unterschlagung vor.",
-      "ref": "§ 246 Abs. 2 StGB"
-    },
-    {
-      "id": "A4-035",
-      "type": "single",
-      "q": "Was unterscheidet den Raub (§ 249 StGB) vom Diebstahl?",
-      "options": [
-        "Beim Raub ist die gestohlene Sache besonders wertvoll.",
-        "Beim Raub handelt der Täter nachts.",
-        "Beim Raub wird die Sache mit Gewalt gegen eine Person oder mit Drohung mit gegenwärtiger Gefahr für Leib oder Leben weggenommen.",
-        "Beim Raub handelt der Täter immer mit Komplizen."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Der Raub ist ein Diebstahl, bei dem der Täter Gewalt gegen eine Person einsetzt oder mit gegenwärtiger Gefahr für Leib oder Leben droht.",
-      "ref": "§ 249 StGB"
-    },
-    {
-      "id": "A4-036",
-      "type": "single",
-      "q": "Ein Ladendieb wird kurz nach der Tat am Ausgang vom Sicherheitsmitarbeiter angesprochen. Um die gestohlene Ware zu behalten, schlägt er den Mitarbeiter nieder. Welcher Straftatbestand kommt in Betracht?",
-      "options": [
-        "Nur Diebstahl",
-        "Räuberischer Diebstahl",
-        "Betrug",
-        "Unterschlagung"
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Wer bei einem Diebstahl auf frischer Tat betroffen wird und Gewalt gegen eine Person anwendet, um sich im Besitz der Beute zu halten, wird gleich einem Räuber bestraft.",
-      "ref": "§ 252 StGB"
-    },
-    {
-      "id": "A4-037",
-      "type": "multi",
-      "q": "Welche Merkmale gehören zum Betrug (§ 263 StGB)?",
-      "options": [
-        "Wegnahme einer Sache",
-        "Täuschung über Tatsachen",
-        "Vermögensschaden beim Opfer",
-        "Gewalt gegen eine Person"
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Beim Betrug täuscht der Täter über Tatsachen, erregt einen Irrtum, das Opfer verfügt über Vermögen und erleidet einen Schaden. Der Täter handelt in Bereicherungsabsicht.",
-      "ref": "§ 263 StGB"
-    },
-    {
-      "id": "A4-038",
-      "type": "single",
-      "q": "Jugendliche sprühen großflächig Graffiti an eine frisch gestrichene Hauswand. Die Farbe lässt sich nur mit großem Aufwand entfernen. Welcher Tatbestand ist erfüllt?",
-      "options": [
-        "Sachbeschädigung, weil das Erscheinungsbild einer fremden Sache nicht nur unerheblich und nicht nur vorübergehend verändert wurde.",
-        "Keine Straftat, weil die Wand nicht zerstört wurde.",
-        "Hausfriedensbruch",
-        "Diebstahl"
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Seit der Erweiterung des § 303 StGB ist auch die unbefugte, nicht nur unerhebliche und nicht nur vorübergehende Veränderung des Erscheinungsbildes, z. B. durch Graffiti, strafbar.",
-      "ref": "§ 303 Abs. 2 StGB"
-    },
-    {
-      "id": "A4-039",
-      "type": "multi",
-      "q": "Welche Begehungsweisen machen eine Körperverletzung zur gefährlichen Körperverletzung (§ 224 StGB)?",
-      "options": [
-        "Mittels einer Waffe oder eines anderen gefährlichen Werkzeugs",
-        "Durch eine schriftliche Beleidigung",
-        "Durch eine Ohrfeige ohne weitere Umstände",
-        "Mit einem anderen Beteiligten gemeinschaftlich"
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "explain": "§ 224 StGB nennt u. a. den Einsatz einer Waffe oder eines gefährlichen Werkzeugs, das gemeinschaftliche Handeln mit einem anderen Beteiligten, den hinterlistigen Überfall und die das Leben gefährdende Behandlung.",
-      "ref": "§ 224 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-040",
-      "type": "single",
-      "q": "Ein Türsteher schlägt einem Gast, der ihn nur verbal beschimpft hat, mit einer schweren Stabtaschenlampe auf den Arm. Welcher Tatbestand kommt in Betracht?",
-      "options": [
-        "Nur Beleidigung",
-        "Keine Straftat, da Notwehr gegen die Beschimpfung",
-        "Fahrlässige Körperverletzung",
-        "Gefährliche Körperverletzung"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Eine verbale Beschimpfung rechtfertigt keinen Schlag; zudem ist die Beleidigung bereits abgeschlossen. Die schwere Stabtaschenlampe ist ein gefährliches Werkzeug.",
-      "ref": "§ 224 Abs. 1 Nr. 2 StGB"
-    },
-    {
-      "id": "A4-041",
-      "type": "single",
-      "q": "Ein Hundeführer lässt seinen Diensthund aus Unachtsamkeit unangeleint in einem belebten Bereich laufen. Der Hund beißt einen Passanten. Welcher Tatbestand kommt für den Hundeführer vor allem in Betracht?",
-      "options": [
-        "Raub",
-        "Nötigung",
-        "Fahrlässige Körperverletzung",
-        "Hausfriedensbruch"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Der Hundeführer wollte niemanden verletzen, hat aber seine Sorgfaltspflicht verletzt. Das kann eine fahrlässige Körperverletzung sein.",
-      "ref": "§ 229 StGB"
-    },
-    {
-      "id": "A4-042",
-      "type": "single",
-      "q": "Wann wird eine einfache Körperverletzung (§ 223 StGB) verfolgt?",
-      "options": [
-        "Nur, wenn das Opfer zivilrechtlich klagt.",
-        "Auf Antrag oder von Amts wegen, wenn die Strafverfolgungsbehörde ein besonderes öffentliches Interesse bejaht.",
-        "Ausschließlich auf Antrag, ohne Ausnahme.",
-        "Nur, wenn ein Zeuge Strafanzeige erstattet."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Die einfache und die fahrlässige Körperverletzung sind relative Antragsdelikte. Die Staatsanwaltschaft kann bei besonderem öffentlichen Interesse auch ohne Antrag verfolgen.",
-      "ref": "§ 230 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-043",
-      "type": "single",
-      "q": "Was versteht man unter Nötigung (§ 240 StGB)?",
-      "options": [
-        "Einen anderen rechtswidrig mit Gewalt oder durch Drohung mit einem empfindlichen Übel zu einer Handlung, Duldung oder Unterlassung zwingen.",
-        "Jede unhöfliche Bitte.",
-        "Die Wegnahme einer fremden Sache.",
-        "Die Ankündigung, die Polizei zu rufen, wenn jemand eine Straftat begeht."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Nötigung ist das rechtswidrige Zwingen eines anderen durch Gewalt oder Drohung mit einem empfindlichen Übel. Der Hinweis, bei einer Straftat die Polizei zu rufen, ist in der Regel nicht verwerflich.",
-      "ref": "§ 240 StGB"
-    },
-    {
-      "id": "A4-044",
-      "type": "single",
-      "q": "Ein Mitarbeiter am Ausgang eines Supermarkts verlangt von allen Kunden ohne konkreten Verdacht, ihre Taschen zu öffnen, und droht, sonst die Tür nicht freizugeben. Wie ist das zu bewerten?",
-      "options": [
-        "Das ist durch das Hausrecht immer gedeckt.",
-        "Das ist erlaubt, weil Kunden zur Taschenkontrolle verpflichtet sind.",
-        "Das ist eine zulässige vorläufige Festnahme.",
-        "Das kann eine Nötigung sein, weil ohne konkreten Tatverdacht kein Recht besteht, eine Taschenkontrolle zu erzwingen."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Ohne Zustimmung des Kunden oder einen konkreten Tatverdacht darf eine Taschenkontrolle nicht erzwungen werden. Das Festhalten mit Drohung kann eine Nötigung, ggf. eine Freiheitsberaubung sein.",
-      "ref": "§ 240 StGB"
-    },
-    {
-      "id": "A4-045",
-      "type": "single",
-      "q": "Ein aufgebrachter Besucher sagt ernsthaft zu einem Sicherheitsmitarbeiter: „Ich bringe dich um!“ Welcher Tatbestand kommt in Betracht?",
-      "options": [
-        "Raub",
-        "Hausfriedensbruch",
-        "Bedrohung",
-        "Amtsanmaßung"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Wer einen Menschen mit der Begehung eines Verbrechens gegen ihn bedroht, macht sich wegen Bedrohung strafbar.",
-      "ref": "§ 241 StGB"
-    },
-    {
-      "id": "A4-046",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter sperrt einen Jugendlichen, der ein Hausverbot missachtet hat, für mehrere Stunden in einen Abstellraum, ohne die Polizei zu verständigen. Welcher Tatbestand kommt in Betracht?",
-      "options": [
-        "Keine Straftat, weil Hausverbot bestand.",
-        "Freiheitsberaubung",
-        "Zulässige vorläufige Festnahme",
-        "Nur Beleidigung"
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Wer einen Menschen einsperrt oder auf andere Weise der Freiheit beraubt, begeht eine Freiheitsberaubung. Eine vorläufige Festnahme erlaubt nur ein kurzes Festhalten bis zur unverzüglichen Übergabe an die Polizei.",
-      "ref": "§ 239 StGB, § 127 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-047",
-      "type": "single",
-      "q": "Ein Besucher beschimpft einen Sicherheitsmitarbeiter mit einem groben Schimpfwort. Was gilt?",
-      "options": [
-        "Das ist eine Beleidigung, die nur auf Antrag verfolgt wird.",
-        "Das ist keine Straftat.",
-        "Das ist eine Bedrohung, die von Amts wegen verfolgt wird.",
-        "Das ist ein Verbrechen."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Die Kundgabe von Missachtung ist eine Beleidigung. Sie wird grundsätzlich nur auf Antrag des Verletzten verfolgt.",
-      "ref": "§§ 185, 194 StGB"
-    },
-    {
-      "id": "A4-048",
-      "type": "multi",
-      "q": "Ein Sicherheitsmitarbeiter sieht auf seinem Kontrollgang vor dem Objekt eine Person bewusstlos auf dem Gehweg liegen. Welche Aussagen sind richtig?",
-      "options": [
-        "Er muss Hilfe leisten, soweit erforderlich und zumutbar, z. B. Notruf absetzen und Erste Hilfe leisten.",
-        "Er muss nicht helfen, weil der Gehweg nicht zu seinem Bewachungsobjekt gehört.",
-        "Die Hilfeleistung ist zumutbar, wenn sie ohne erhebliche eigene Gefahr und ohne Verletzung anderer wichtiger Pflichten möglich ist.",
-        "Er muss sich zur Rettung auch in Lebensgefahr begeben."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Die Hilfspflicht gilt für jedermann, auch außerhalb des Objekts. Sie verlangt jedoch keine Selbstgefährdung in erheblichem Maß.",
-      "ref": "§ 323c StGB"
-    },
-    {
-      "id": "A4-049",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter gibt sich gegenüber einem Besucher als „Kriminalpolizei“ aus und nimmt unter Berufung darauf eine Durchsuchung vor. Welcher Tatbestand kommt in Betracht?",
-      "options": [
-        "Bedrohung",
-        "Unterschlagung",
-        "Betrug",
-        "Amtsanmaßung"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Wer sich unbefugt mit der Ausübung eines öffentlichen Amtes befasst oder eine Handlung vornimmt, die nur kraft eines öffentlichen Amtes vorgenommen werden darf, begeht Amtsanmaßung.",
-      "ref": "§ 132 StGB"
-    },
-    {
-      "id": "A4-050",
-      "type": "multi",
-      "q": "Welche Verhaltensweisen sind einem Sicherheitsmitarbeiter strafrechtlich verboten?",
-      "options": [
-        "Dienstkleidung tragen, die mit einer Polizeiuniform verwechselt werden kann.",
-        "Sich als Polizeibeamter ausgeben und unter Berufung auf polizeiliche Befugnisse einen Ausweis verlangen.",
-        "Den vorgeschriebenen Dienstausweis mitführen.",
-        "Im Auftrag des Hausrechtsinhabers ein Hausverbot aussprechen."
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "explain": "Das Tragen verwechslungsfähiger Uniformen und das Auftreten als Amtsträger sind nach §§ 132a und 132 StGB strafbar. Dienstausweis und übertragenes Hausrecht sind dagegen zulässig.",
-      "ref": "§§ 132, 132a StGB"
-    },
-    {
-      "id": "A4-051",
-      "type": "single",
-      "q": "Was versteht man unter einem Offizialdelikt?",
-      "options": [
-        "Eine Straftat, die nur Beamte begehen können.",
-        "Eine Straftat, die nur auf Antrag des Verletzten verfolgt wird.",
-        "Eine Straftat, die von Amts wegen verfolgt wird, sobald die Strafverfolgungsbehörden davon erfahren.",
-        "Eine Ordnungswidrigkeit."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Offizialdelikte verfolgen Staatsanwaltschaft und Polizei von Amts wegen, auch ohne Strafantrag und gegen den Willen des Opfers.",
-      "ref": "§ 152 Abs. 2 StPO"
-    },
-    {
-      "id": "A4-052",
-      "type": "multi",
-      "q": "Welche der folgenden Straftaten sind absolute Antragsdelikte?",
-      "options": [
-        "Raub (§ 249 StGB)",
-        "Freiheitsberaubung (§ 239 StGB)",
-        "Hausfriedensbruch (§ 123 StGB)",
-        "Beleidigung (§ 185 StGB)"
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "explain": "Hausfriedensbruch und Beleidigung werden nur auf Antrag verfolgt. Raub und Freiheitsberaubung sind Offizialdelikte.",
-      "ref": "§ 123 Abs. 2, § 194 StGB"
-    },
-    {
-      "id": "A4-053",
-      "type": "multi",
-      "q": "Welche Aussagen zur Strafantragsfrist sind richtig?",
-      "options": [
-        "Die Frist beträgt eine Woche.",
-        "Die Frist beträgt drei Monate.",
-        "Die Frist beginnt immer am Tag der Tat, auch wenn der Täter unbekannt ist.",
-        "Die Frist beginnt mit Ablauf des Tages, an dem der Berechtigte von der Tat und der Person des Täters Kenntnis erlangt."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Der Strafantrag muss innerhalb von drei Monaten gestellt werden. Die Frist beginnt erst, wenn der Berechtigte Tat und Täter kennt.",
-      "ref": "§ 77b StGB"
-    },
-    {
-      "id": "A4-054",
-      "type": "single",
-      "q": "Wer ist grundsätzlich berechtigt, einen Strafantrag zu stellen?",
-      "options": [
-        "Jeder Bürger.",
-        "Der Verletzte, z. B. beim Hausfriedensbruch der Inhaber des Hausrechts.",
-        "Nur die Polizei.",
-        "Nur ein Rechtsanwalt."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Antragsberechtigt ist grundsätzlich der Verletzte. Eine Strafanzeige kann dagegen jeder erstatten.",
-      "ref": "§ 77 Abs. 1 StGB"
-    },
-    {
-      "id": "A4-055",
-      "type": "single",
-      "q": "Welche Aussage zur Strafanzeige ist richtig?",
-      "options": [
-        "Eine Strafanzeige kann jeder mündlich oder schriftlich bei der Staatsanwaltschaft, der Polizei oder dem Amtsgericht erstatten.",
-        "Nur der Verletzte darf eine Strafanzeige erstatten.",
-        "Eine Strafanzeige muss innerhalb von drei Monaten erstattet werden.",
-        "Eine Strafanzeige kann nur bei Gericht erstattet werden."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Die Strafanzeige ist die Mitteilung eines Sachverhalts, der eine Straftat sein könnte. Jeder kann sie formlos bei den genannten Stellen erstatten.",
-      "ref": "§ 158 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-056",
-      "type": "single",
-      "q": "Unter welchen Voraussetzungen darf nach § 127 Abs. 1 StPO jedermann eine Person vorläufig festnehmen?",
-      "options": [
-        "Wenn die Person verdächtig aussieht.",
-        "Wenn die Person eine Ordnungswidrigkeit begangen hat.",
-        "Wenn der Auftraggeber dies wünscht, auch ohne Tat.",
-        "Wenn die Person auf frischer Tat betroffen oder verfolgt wird und sie der Flucht verdächtig ist oder ihre Identität nicht sofort festgestellt werden kann."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Es muss eine Tat auf frischer Tat vorliegen und zusätzlich Fluchtverdacht bestehen oder die Identität nicht sofort feststellbar sein.",
-      "ref": "§ 127 Abs. 1 Satz 1 StPO"
-    },
-    {
-      "id": "A4-057",
-      "type": "multi",
-      "q": "Welche Aussagen zur vorläufigen Festnahme nach § 127 Abs. 1 StPO sind richtig?",
-      "options": [
-        "Die Festnahme ist auch bei bloßen Ordnungswidrigkeiten zulässig.",
-        "Das Festnahmerecht steht jedermann zu, also auch Sicherheitsmitarbeitern.",
-        "Der Festgenommene ist unverzüglich der Polizei zu übergeben.",
-        "Der Festgenommene darf bis zum nächsten Tag im Objekt festgehalten werden."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "§ 127 Abs. 1 StPO ist ein Jedermannrecht für Straftaten. Die festgehaltene Person muss unverzüglich der Polizei übergeben werden.",
-      "ref": "§ 127 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-058",
-      "type": "single",
-      "q": "Was bedeutet „auf frischer Tat betroffen“?",
-      "options": [
-        "Der Täter wird einige Wochen nach der Tat erkannt.",
-        "Der Täter hat die Tat in der Vergangenheit schon einmal begangen.",
-        "Der Täter wird bei der Begehung der Tat oder unmittelbar danach am Tatort oder in dessen Nähe angetroffen.",
-        "Der Täter wird auf einem Video vom Vortag erkannt."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Frisch ist die Tat, wenn der Täter während der Tat oder unmittelbar danach in Tatortnähe gestellt wird. Bei sofortiger Verfolgung gilt er als „verfolgt“.",
-      "ref": "§ 127 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-059",
-      "type": "single",
-      "q": "Ein Ladendieb wird auf frischer Tat gestellt. Er ist dem Detektiv persönlich bekannt, legt seinen gültigen Personalausweis vor und macht keinerlei Anstalten zu fliehen. Was gilt?",
-      "options": [
-        "Er darf trotzdem bis zum Eintreffen der Polizei eingesperrt werden.",
-        "Ein Festnahmegrund nach § 127 Abs. 1 StPO liegt nicht vor, weil die Identität feststeht und kein Fluchtverdacht besteht.",
-        "Er muss seine Tasche vollständig ausleeren und darf dann bestraft werden.",
-        "Der Detektiv darf ihm eine Geldstrafe auferlegen."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Neben der frischen Tat ist ein Festnahmegrund nötig: Fluchtverdacht oder nicht sofort feststellbare Identität. Fehlt beides, ist eine Festnahme nicht zulässig; die Polizei kann trotzdem verständigt und Anzeige erstattet werden.",
-      "ref": "§ 127 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-060",
-      "type": "single",
-      "q": "Welche Mittel sind bei einer vorläufigen Festnahme nach § 127 Abs. 1 StPO grundsätzlich zulässig?",
-      "options": [
-        "Festhalten mit verhältnismäßiger körperlicher Kraft, soweit dies zur Durchführung der Festnahme erforderlich ist.",
-        "Schüsse auf die Beine, um die Flucht zu verhindern.",
-        "Schläge, um den Täter zu bestrafen.",
-        "Stundenlanges Fesseln an einen Heizkörper."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Zur Festnahme darf angemessener, verhältnismäßiger Zwang wie Festhalten angewendet werden. Lebensgefährliche Mittel wie Schusswaffengebrauch zur Fluchtverhinderung sind nicht erlaubt.",
-      "ref": "§ 127 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-061",
-      "type": "single",
-      "q": "Eine Person wirft vor dem bewachten Gebäude eine Zigarettenkippe auf den Gehweg und will gehen. Darf der Sicherheitsmitarbeiter sie nach § 127 Abs. 1 StPO festnehmen?",
-      "options": [
-        "Ja, jedes Fehlverhalten berechtigt zur Festnahme.",
-        "Ja, aber nur für höchstens zwei Stunden.",
-        "Ja, wenn die Person keinen Ausweis dabei hat.",
-        "Nein, weil es sich allenfalls um eine Ordnungswidrigkeit und nicht um eine Straftat handelt."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Das Festnahmerecht nach § 127 Abs. 1 StPO setzt eine Straftat voraus. Bei Ordnungswidrigkeiten besteht kein Jedermann-Festnahmerecht.",
-      "ref": "§ 127 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-062",
-      "type": "single",
-      "q": "Welche Pflichten hat ein Zeuge, der in einem Strafverfahren vom Gericht geladen wird?",
-      "options": [
-        "Er darf selbst entscheiden, ob er erscheint.",
-        "Er muss sich einen Rechtsanwalt nehmen.",
-        "Er muss erscheinen, aussagen und dabei die Wahrheit sagen, sofern kein gesetzliches Verweigerungsrecht besteht.",
-        "Er muss nur schriftlich Stellung nehmen."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Zeugen sind verpflichtet, zum Termin zu erscheinen und wahrheitsgemäß auszusagen, soweit kein Zeugnis- oder Auskunftsverweigerungsrecht besteht.",
-      "ref": "§ 48 Abs. 1 StPO"
-    },
-    {
-      "id": "A4-063",
-      "type": "multi",
-      "q": "In welchen Fällen darf ein Zeuge das Zeugnis oder die Auskunft verweigern?",
-      "options": [
-        "Wenn er der Ehegatte des Beschuldigten ist.",
-        "Wenn sein Arbeitgeber nicht möchte, dass er aussagt.",
-        "Wenn er an dem Tag keine Zeit hat.",
-        "Bei Fragen, deren Beantwortung ihn selbst der Gefahr der Strafverfolgung aussetzen würde."
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "explain": "Angehörige wie Ehegatten haben ein Zeugnisverweigerungsrecht. Außerdem darf jeder Zeuge die Auskunft auf Fragen verweigern, mit denen er sich selbst belasten würde.",
-      "ref": "§§ 52, 55 StPO"
-    },
-    {
-      "id": "A4-064",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter entdeckt bei einem Rundgang einen Einbruch; ein Kollege liegt verletzt am Boden. Was hat Vorrang?",
-      "options": [
-        "Die Spuren fotografieren, bevor jemand etwas verändert.",
-        "Die Hilfe für den Verletzten und das Absetzen eines Notrufs.",
-        "Den Täter allein verfolgen.",
-        "Den Schaden für die Versicherung aufschreiben."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Menschenleben gehen immer vor. Erst Erste Hilfe und Notruf, dann – soweit möglich – Tatortsicherung.",
-      "ref": "§ 323c StGB"
-    },
-    {
-      "id": "A4-065",
-      "type": "multi",
-      "q": "Welche Maßnahmen gehören zur richtigen Sicherung eines Tatortes bis zum Eintreffen der Polizei?",
-      "options": [
-        "Den Tatort absperren und Unbefugte fernhalten.",
-        "Spuren abwischen und aufräumen, damit der Kunde keinen schlechten Eindruck bekommt.",
-        "Zeugen bitten zu bleiben bzw. ihre Personalien notieren.",
-        "Gefundene Beweismittel einsammeln und mit nach Hause nehmen."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Am Tatort soll nichts verändert werden. Absperren und Zeugen festhalten bzw. notieren hilft der Polizei bei der Aufklärung.",
-      "ref": ""
-    },
-    {
-      "id": "A4-066",
-      "type": "multi",
-      "q": "Was gehört in einen sachlichen Bericht über einen Vorfall, der später als Beweismittel dienen kann?",
-      "options": [
-        "Datum, Uhrzeit und Ort des Vorfalls",
-        "Beteiligte Personen und Zeugen sowie die beobachteten Handlungen",
-        "Persönliche Vermutungen über den Charakter der Beteiligten",
-        "Gerüchte, die von anderen Kollegen erzählt wurden"
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "explain": "Ein Bericht soll zeitnah, sachlich und vollständig sein (Wer? Was? Wann? Wo? Wie?). Vermutungen und Gerüchte gehören nicht hinein oder müssen deutlich gekennzeichnet werden.",
-      "ref": ""
-    },
-    {
-      "id": "A4-067",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter findet am Tatort eines Einbruchs ein Werkzeug, das der Täter vermutlich zurückgelassen hat. Wie sollte er sich verhalten?",
-      "options": [
-        "Das Werkzeug möglichst nicht berühren, liegen lassen und den Fundort der Polizei zeigen.",
-        "Das Werkzeug mit bloßen Händen aufheben und in den Müll werfen.",
-        "Das Werkzeug reinigen, damit es nicht verloren geht.",
-        "Das Werkzeug behalten, weil der Täter es aufgegeben hat."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Auf Werkzeugen können sich Fingerabdrücke oder DNA-Spuren befinden. Beweismittel sollen unverändert an ihrem Platz bleiben, bis die Polizei sie sichert.",
-      "ref": ""
-    },
-    {
-      "id": "A4-068",
-      "type": "single",
-      "q": "Wozu berechtigt eine Waffenbesitzkarte und wozu ein Waffenschein?",
-      "options": [
-        "Die Waffenbesitzkarte berechtigt zum Führen, der Waffenschein zum Erwerb.",
-        "Beide berechtigen zu genau denselben Tätigkeiten.",
-        "Der Waffenschein ist nur für Jäger vorgesehen.",
-        "Die Waffenbesitzkarte berechtigt zu Erwerb und Besitz der eingetragenen Schusswaffen, der Waffenschein zum Führen."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Für Erwerb und Besitz einer erlaubnispflichtigen Schusswaffe braucht man eine Waffenbesitzkarte, für das Führen zusätzlich einen Waffenschein.",
-      "ref": "§ 10 Abs. 1 und 4 WaffG"
-    },
-    {
-      "id": "A4-069",
-      "type": "single",
-      "q": "Was bedeutet „Führen“ einer Waffe im Sinne des Waffengesetzes?",
-      "options": [
-        "Die Waffe in einem Waffenschrank aufbewahren.",
-        "Die Waffe bei einem Händler kaufen.",
-        "Die tatsächliche Gewalt über die Waffe außerhalb der eigenen Wohnung, der eigenen Geschäftsräume, des eigenen befriedeten Besitztums oder einer Schießstätte ausüben.",
-        "Die Waffe reinigen."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Wer eine Waffe außerhalb der genannten eigenen Bereiche bei sich hat und darüber verfügen kann, führt sie.",
-      "ref": "Anlage 1 Abschnitt 2 Nr. 4 WaffG"
-    },
-    {
-      "id": "A4-070",
-      "type": "multi",
-      "q": "Welche Gegenstände sind Waffen im Sinne des § 1 Abs. 2 WaffG?",
-      "options": [
-        "Ein normales Küchenmesser im Haushalt",
-        "Ein Regenschirm",
-        "Schusswaffen",
-        "Tragbare Gegenstände, die ihrem Wesen nach dazu bestimmt sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, z. B. Schlagringe"
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "explain": "Waffen sind Schusswaffen und ihnen gleichgestellte Gegenstände sowie tragbare Gegenstände, die ihrem Wesen nach zum Angriff oder zur Abwehr bestimmt sind. Alltagsgegenstände sind keine Waffen im Sinne des WaffG.",
-      "ref": "§ 1 Abs. 2 WaffG"
-    },
-    {
-      "id": "A4-071",
-      "type": "multi",
-      "q": "Welche Voraussetzungen gehören zu den allgemeinen Voraussetzungen für eine waffenrechtliche Erlaubnis nach § 4 WaffG?",
-      "options": [
-        "Besitz eines Führerscheins",
-        "Vollendung des 18. Lebensjahres",
-        "Mitgliedschaft in einem Sicherheitsunternehmen",
-        "Zuverlässigkeit und persönliche Eignung"
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Eine Erlaubnis setzt u. a. Volljährigkeit, Zuverlässigkeit, persönliche Eignung, Sachkunde und ein Bedürfnis voraus.",
-      "ref": "§ 4 Abs. 1 WaffG"
-    },
-    {
-      "id": "A4-072",
-      "type": "single",
-      "q": "Wann wird bei einem Bewachungsunternehmer ein Bedürfnis für Erwerb, Besitz und Führen von Schusswaffen anerkannt?",
-      "options": [
-        "Immer, sobald er eine Erlaubnis nach § 34a GewO hat.",
-        "Wenn er glaubhaft macht, dass er Bewachungsaufträge wahrnimmt, die aus Gründen der Sicherung einer gefährdeten Person oder eines gefährdeten Objekts Schusswaffen erfordern.",
-        "Wenn seine Mitarbeiter sich nachts unsicher fühlen.",
-        "Wenn er mehr als zehn Mitarbeiter beschäftigt."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Die Bewacher-Erlaubnis allein genügt nicht. Ein Bedürfnis besteht nur, wenn konkrete Aufträge wegen einer Gefährdung Schusswaffen erfordern.",
-      "ref": "§ 28 Abs. 1 WaffG"
-    },
-    {
-      "id": "A4-073",
-      "type": "multi",
-      "q": "Welche Aussagen zum Führen von Schusswaffen durch Wachpersonen eines Bewachungsunternehmens sind richtig?",
-      "options": [
-        "Jede Wachperson darf nach der Unterrichtung automatisch eine Schusswaffe führen.",
-        "Wachpersonen, die Schusswaffen des Unternehmers führen sollen, sind der Behörde vorher zu benennen; die Überlassung ist erst nach Zustimmung der Behörde zulässig.",
-        "Die Schusswaffen dürfen nur bei der tatsächlichen Durchführung eines konkreten Auftrags geführt werden.",
-        "Die Wachperson darf die Dienstwaffe auch in der Freizeit führen."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Wachpersonen brauchen die Zustimmung der Behörde und dürfen die Waffe nur im Rahmen eines konkreten Auftrags führen.",
-      "ref": "§ 28 Abs. 3 WaffG"
-    },
-    {
-      "id": "A4-074",
-      "type": "single",
-      "q": "Was gilt nach § 42 WaffG für das Führen von Waffen bei öffentlichen Veranstaltungen wie Volksfesten, Sportveranstaltungen oder Märkten?",
-      "options": [
-        "Waffen dürfen dort grundsätzlich nicht geführt werden; Ausnahmen bedürfen in der Regel einer Zulassung durch die zuständige Behörde.",
-        "Mit einem Waffenschein ist das Führen dort immer erlaubt.",
-        "Das Verbot gilt nur für Besucher unter 18 Jahren.",
-        "Das Führen ist erlaubt, wenn der Veranstalter zustimmt."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Bei öffentlichen Veranstaltungen ist das Führen von Waffen grundsätzlich verboten. Die zuständige Behörde kann Ausnahmen zulassen, z. B. für Bewachungspersonal.",
-      "ref": "§ 42 Abs. 1 und 2 WaffG"
-    },
-    {
-      "id": "A4-075",
-      "type": "multi",
-      "q": "Wofür benötigt man den sogenannten „kleinen Waffenschein“?",
-      "options": [
-        "Für das Führen einer Schreckschusswaffe mit PTB-Zulassungszeichen",
-        "Für den Kauf einer Schreckschusswaffe",
-        "Für das Führen einer scharfen Pistole",
-        "Für das Führen einer Reizstoffwaffe (z. B. Reizstoffpistole) mit PTB-Zulassungszeichen"
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "explain": "Der kleine Waffenschein berechtigt zum Führen von Schreckschuss-, Reizstoff- und Signalwaffen mit Zulassungszeichen. Für den Kauf ist er nicht nötig, für scharfe Waffen reicht er nicht.",
-      "ref": "§ 10 Abs. 4 WaffG"
-    },
-    {
-      "id": "A4-076",
-      "type": "multi",
-      "q": "Welche Aussagen zu Schreckschusswaffen mit PTB-Zulassungszeichen sind richtig?",
-      "options": [
-        "Erwerb und Besitz sind ab 18 Jahren ohne waffenrechtliche Erlaubnis möglich.",
-        "Für den Kauf ist immer ein großer Waffenschein nötig.",
-        "Das Schießen in der Öffentlichkeit ist grundsätzlich verboten.",
-        "Sie dürfen schon ab 16 Jahren in der Öffentlichkeit geführt werden."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Erwerb und Besitz sind ab 18 erlaubnisfrei, für das Führen braucht man den kleinen Waffenschein. Schießen außerhalb von Schießstätten erfordert grundsätzlich eine Schießerlaubnis; Notwehr bleibt unberührt.",
-      "ref": "§ 2 Abs. 1, § 10 Abs. 4 und 5 WaffG"
-    },
-    {
-      "id": "A4-077",
-      "type": "single",
-      "q": "Ein Bekannter bietet einem Sicherheitsmitarbeiter einen Schlagring „für den Nachtdienst“ an. Was gilt?",
-      "options": [
-        "Ein Schlagring ist mit kleinem Waffenschein erlaubt.",
-        "Ein Schlagring ist erlaubt, solange er nur im Dienst getragen wird.",
-        "Ein Schlagring ist keine Waffe im Sinne des WaffG.",
-        "Ein Schlagring ist ein verbotener Gegenstand; schon Erwerb und Besitz sind verboten."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Schlagringe gehören zu den verbotenen Waffen nach Anlage 2 zum WaffG. Der Umgang damit ist verboten.",
-      "ref": "§ 2 Abs. 3 WaffG i. V. m. Anlage 2 Abschnitt 1 WaffG"
-    },
-    {
-      "id": "A4-078",
-      "type": "multi",
-      "q": "Welche der folgenden Gegenstände sind nach dem Waffengesetz verbotene Waffen?",
-      "options": [
-        "Butterflymesser",
-        "Wurfstern",
-        "Taschenlampe",
-        "Kugelschreiber"
-      ],
-      "correct": [
-        0,
-        1
-      ],
-      "explain": "Butterflymesser und Wurfsterne sind in Anlage 2 Abschnitt 1 zum WaffG als verbotene Waffen aufgeführt. Taschenlampen und Kugelschreiber sind Alltagsgegenstände.",
-      "ref": "Anlage 2 Abschnitt 1 WaffG"
-    },
-    {
-      "id": "A4-079",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter trägt privat ein als „Tierabwehrspray“ verkauftes Pfefferspray bei sich. Was gilt für den Einsatz gegen Menschen?",
-      "options": [
-        "Er darf es vorsorglich gegen jede aufdringliche Person einsetzen.",
-        "Der Einsatz gegen Menschen ist immer straflos, weil es sich um ein freies Produkt handelt.",
-        "Der Einsatz gegen Menschen kann allenfalls in einer Notwehr- oder Nothilfelage gerechtfertigt sein und muss dann erforderlich sein.",
-        "Nur die Polizei darf solche Sprays besitzen."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Ein Tierabwehrspray ist zur Abwehr von Tieren bestimmt. Wird es gegen Menschen eingesetzt, ist das eine Körperverletzung, die nur bei Notwehr oder Nothilfe gerechtfertigt sein kann.",
-      "ref": "§§ 32, 223, 224 StGB"
-    },
-    {
-      "id": "A4-080",
-      "type": "single",
-      "q": "Ein bewaffneter Werttransportbegleiter mit behördlicher Zustimmung wird angegriffen. Auf welcher Rechtsgrundlage darf er die Schusswaffe gegen einen Menschen einsetzen?",
-      "options": [
-        "Auf Grund seines Waffenscheins darf er jederzeit schießen.",
-        "Nur im Rahmen der Jedermannrechte, insbesondere bei Notwehr oder Nothilfe, und nur als letztes Mittel.",
-        "Nach den Vorschriften für den polizeilichen Schusswaffengebrauch.",
-        "Immer dann, wenn ein Täter flieht."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Private Sicherheitskräfte haben keine polizeilichen Befugnisse. Der Schusswaffengebrauch gegen Menschen ist nur in Notwehr oder Nothilfe und nur als äußerstes, erforderliches Mittel zulässig.",
-      "ref": "§ 32 StGB, § 34a Abs. 5 GewO"
-    }
+    "law": "§ 1 StGB, Art. 103 Abs. 2 GG, § 12 StGB"
+   },
+   {
+    "heading": "Vorsatz, Fahrlässigkeit und Versuch",
+    "text": "Strafbar ist grundsätzlich nur vorsätzliches Handeln. Vorsatz bedeutet Wissen und Wollen der Tat. Beim bedingten Vorsatz hält der Täter den Erfolg für möglich und nimmt ihn billigend in Kauf. Fahrlässig handelt, wer die nötige Sorgfalt außer Acht lässt. Fahrlässigkeit ist nur strafbar, wenn das Gesetz es ausdrücklich bestimmt, z. B. bei der fahrlässigen Körperverletzung (§ 229 StGB).\n\nDer Versuch beginnt, wenn der Täter nach seiner Vorstellung unmittelbar zur Tat ansetzt. Der Versuch eines Verbrechens ist immer strafbar, der Versuch eines Vergehens nur, wenn das Gesetz es bestimmt (z. B. Diebstahl, Körperverletzung). Wer freiwillig die weitere Ausführung der Tat aufgibt oder ihre Vollendung verhindert, wird wegen des Versuchs nicht bestraft (Rücktritt).",
+    "bullets": [
+     "Fahrlässigkeit nur strafbar, wenn ausdrücklich im Gesetz genannt",
+     "Versuch strafbar u. a. bei Diebstahl, Körperverletzung, Sachbeschädigung, Nötigung",
+     "Kein strafbarer Versuch bei Hausfriedensbruch und Beleidigung",
+     "Freiwilliger Rücktritt vom Versuch: keine Strafe wegen Versuchs"
+    ],
+    "law": "§§ 15, 22, 23, 24 StGB"
+   },
+   {
+    "heading": "Täterschaft, Teilnahme und Schuldfähigkeit",
+    "text": "Täter ist, wer die Tat selbst oder durch einen anderen begeht (mittelbarer Täter). Begehen mehrere die Tat gemeinschaftlich, ist jeder Mittäter und wird als Täter bestraft.\n\nTeilnehmer sind Anstifter und Gehilfen. Der Anstifter bestimmt einen anderen vorsätzlich zu dessen vorsätzlicher rechtswidriger Tat und wird gleich einem Täter bestraft. Der Gehilfe leistet vorsätzlich Hilfe; seine Strafe ist zu mildern.\n\nKinder unter 14 Jahren sind schuldunfähig und können nicht bestraft werden. Ihre Taten bleiben aber rechtswidrig. Jugendliche (14 bis unter 18 Jahre) werden nach dem Jugendgerichtsgesetz behandelt.",
+    "bullets": [
+     "Täterschaft: unmittelbarer Täter, mittelbarer Täter, Mittäter",
+     "Teilnahme: Anstiftung (Strafe wie Täter), Beihilfe (Strafe gemildert)",
+     "Unter 14 Jahren: schuldunfähig"
+    ],
+    "law": "§§ 19, 25, 26, 27 StGB, § 1 JGG"
+   },
+   {
+    "heading": "Notwehr, Nothilfe und Notwehrexzess",
+    "text": "Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden. Die Verteidigung eines anderen nennt man Nothilfe. Wer in Notwehr handelt, handelt nicht rechtswidrig.\n\nGegenwärtig ist ein Angriff, der unmittelbar bevorsteht, gerade stattfindet oder noch andauert. Ein Diebstahl dauert an, solange der Dieb die Beute noch nicht gesichert hat. Ist der Angriff beendet, gibt es keine Notwehr mehr. Gegen rechtmäßiges Handeln, z. B. eine rechtmäßige Festnahme durch die Polizei, gibt es keine Notwehr. Ein Angriff setzt menschliches Verhalten voraus; gegen Tiere hilft der Notstand – außer ein Mensch hetzt das Tier auf, dann greift dieser Mensch an.\n\nErforderlich ist die Abwehr, die den Angriff sicher beendet und von mehreren gleich wirksamen Mitteln das mildeste ist. Eingeschränkt ist die Notwehr z. B. gegen erkennbar schuldlose Kinder oder bei krassem Missverhältnis. Wer die Grenzen der Notwehr aus Verwirrung, Furcht oder Schrecken überschreitet, wird nicht bestraft (Notwehrexzess); Wut oder Rache entschuldigen nicht.",
+    "bullets": [
+     "Angriff: gegenwärtig und rechtswidrig (Schuld des Angreifers nicht nötig)",
+     "Verteidigung: erforderlich und geboten",
+     "Keine Notwehr nach Ende des Angriffs (keine Rache)",
+     "§ 33 StGB: nur Verwirrung, Furcht oder Schrecken"
+    ],
+    "law": "§§ 32, 33 StGB"
+   },
+   {
+    "heading": "Rechtfertigender und entschuldigender Notstand",
+    "text": "Beim rechtfertigenden Notstand wehrt jemand eine gegenwärtige, nicht anders abwendbare Gefahr für ein Rechtsgut ab, indem er ein anderes Rechtsgut verletzt. Das geschützte Interesse muss das beeinträchtigte wesentlich überwiegen, und die Tat muss ein angemessenes Mittel sein. Beispiel: Scheibe einschlagen, um ein Kind aus einem überhitzten Auto zu retten. Die Tat ist dann rechtmäßig. Bei Gefahren durch Sachen oder Tiere gilt zivilrechtlich auch § 228 BGB.\n\nBeim entschuldigenden Notstand (§ 35 StGB) geht es um Gefahren für Leben, Leib oder Freiheit des Täters, eines Angehörigen oder einer nahestehenden Person. Die Tat bleibt rechtswidrig, der Täter handelt aber ohne Schuld.\n\nMerke: Rechtfertigungsgründe (Notwehr, § 34) machen die Tat rechtmäßig. Entschuldigungsgründe (§ 33, § 35) lassen nur die Schuld entfallen.",
+    "bullets": [
+     "§ 34: Interessenabwägung – geschütztes Interesse muss wesentlich überwiegen",
+     "§ 35: nur Leben, Leib, Freiheit",
+     "Tierangriff ohne menschliche Steuerung: Notstand, nicht Notwehr"
+    ],
+    "law": "§§ 34, 35 StGB, § 228 BGB"
+   },
+   {
+    "heading": "Wichtige Straftaten gegen Eigentum, Vermögen und Hausrecht",
+    "text": "Hausfriedensbruch begeht, wer widerrechtlich in eine Wohnung, Geschäftsräume oder befriedetes Besitztum eindringt oder trotz Aufforderung des Berechtigten nicht geht. Der Hausrechtsinhaber kann die Ausübung des Hausrechts auf einen Sicherheitsdienst übertragen. Hausfriedensbruch wird nur auf Antrag verfolgt.\n\nDiebstahl ist die Wegnahme einer fremden beweglichen Sache in der Absicht rechtswidriger Zueignung. Wer sich eine fremde bewegliche Sache rechtswidrig zueignet, ohne sie wegzunehmen – etwa weil er sie schon im (Allein-)Gewahrsam hat oder sie gefunden hat –, begeht Unterschlagung; war sie ihm anvertraut, ist es eine veruntreuende Unterschlagung. Raub ist Wegnahme mit Gewalt gegen eine Person oder Drohung mit gegenwärtiger Gefahr für Leib oder Leben. Wer bei einem Diebstahl auf frischer Tat betroffen wird und Gewalt anwendet, um die Beute zu behalten, begeht räuberischen Diebstahl und wird wie ein Räuber bestraft.\n\nBetrug: Täuschung über Tatsachen, Irrtum, Vermögensverfügung, Vermögensschaden, Bereicherungsabsicht. Sachbeschädigung: fremde Sache beschädigen oder zerstören oder ihr Erscheinungsbild nicht nur unerheblich und nicht nur vorübergehend verändern (z. B. Graffiti).",
+    "bullets": [
+     "§ 123 Hausfriedensbruch: absolutes Antragsdelikt",
+     "§ 242 Diebstahl, § 246 Unterschlagung",
+     "§ 249 Raub und § 252 räuberischer Diebstahl: Verbrechen",
+     "§ 263 Betrug, § 303 Sachbeschädigung (auch Graffiti)"
+    ],
+    "law": "§§ 123, 242, 246, 249, 252, 263, 303 StGB"
+   },
+   {
+    "heading": "Straftaten gegen die Person und gegen staatliche Autorität",
+    "text": "Körperverletzung (§ 223) ist körperliche Misshandlung oder Gesundheitsschädigung. Gefährliche Körperverletzung (§ 224) liegt u. a. vor bei Einsatz einer Waffe oder eines gefährlichen Werkzeugs (z. B. schwere Stabtaschenlampe) oder gemeinschaftlichem Handeln. Fahrlässige Körperverletzung (§ 229) z. B. durch Unachtsamkeit beim Führen eines Diensthundes.\n\nNötigung (§ 240): jemanden rechtswidrig mit Gewalt oder Drohung mit einem empfindlichen Übel zu einem Verhalten zwingen, z. B. erzwungene Taschenkontrolle ohne Tatverdacht. Bedrohung (§ 241): z. B. ernsthafte Drohung mit einem Verbrechen. Freiheitsberaubung (§ 239): jemanden einsperren oder anders der Freiheit berauben. Beleidigung (§ 185): Kundgabe von Missachtung.\n\nUnterlassene Hilfeleistung (§ 323c): Wer bei Unglücksfällen nicht hilft, obwohl es erforderlich und zumutbar ist (ohne erhebliche eigene Gefahr), macht sich strafbar. Amtsanmaßung (§ 132): sich als Amtsträger ausgeben oder Amtshandlungen vornehmen. § 132a: unbefugtes Tragen von Uniformen oder Amtsabzeichen – auch von Kleidung, die zum Verwechseln ähnlich ist.",
+    "bullets": [
+     "§ 224 ist trotz hoher Strafe ein Vergehen (Mindeststrafe 6 Monate)",
+     "Hilfspflicht gilt für jedermann, auch außerhalb des Objekts",
+     "Nie als Polizei auftreten, keine polizeiähnliche Uniform"
+    ],
+    "law": "§§ 132, 132a, 185, 223, 224, 229, 239, 240, 241, 323c StGB"
+   },
+   {
+    "heading": "Offizialdelikt, Antragsdelikt, Strafantrag und Strafanzeige",
+    "text": "Offizialdelikte werden von Amts wegen verfolgt, z. B. Raub oder Freiheitsberaubung. Absolute Antragsdelikte werden nur auf Antrag verfolgt, z. B. Hausfriedensbruch und Beleidigung (bei der Beleidigung mit wenigen gesetzlichen Ausnahmen in § 194 StGB). Relative Antragsdelikte, z. B. einfache und fahrlässige Körperverletzung (§ 230), Sachbeschädigung (§ 303c) sowie Diebstahl und Unterschlagung geringwertiger Sachen (§ 248a), werden auf Antrag verfolgt oder von Amts wegen, wenn die Strafverfolgungsbehörde ein besonderes öffentliches Interesse bejaht.\n\nDen Strafantrag stellt grundsätzlich der Verletzte, beim Hausfriedensbruch der Hausrechtsinhaber. Die Frist beträgt drei Monate und beginnt mit Ablauf des Tages, an dem der Berechtigte von Tat und Täter Kenntnis erlangt. Ein Antrag kann bis zum rechtskräftigen Abschluss zurückgenommen werden.\n\nEine Strafanzeige kann jeder mündlich oder schriftlich bei Polizei, Staatsanwaltschaft oder Amtsgericht erstatten. Sie ist eine Mitteilung, der Strafantrag dagegen die Erklärung des Verfolgungswillens.",
+    "bullets": [
+     "Strafantragsfrist: 3 Monate ab Kenntnis von Tat und Täter",
+     "Antragsberechtigt: der Verletzte",
+     "Strafanzeige: jedermann, formlos"
+    ],
+    "law": "§§ 77, 77b, 77d, 230, 248a, 303c StGB, § 158 StPO"
+   },
+   {
+    "heading": "Vorläufige Festnahme, Zeugenpflichten und Tatortsicherung",
+    "text": "Nach § 127 Abs. 1 StPO darf jedermann eine Person vorläufig festnehmen, wenn sie auf frischer Tat betroffen oder verfolgt wird und der Flucht verdächtig ist oder ihre Identität nicht sofort festgestellt werden kann. Es muss eine Straftat sein; bei Ordnungswidrigkeiten gibt es kein Jedermann-Festnahmerecht. Erlaubt ist verhältnismäßiger Zwang wie Festhalten, notfalls auch kurzes Fesseln. Nicht erlaubt sind ernsthafte Verletzungen, Schläge zur Bestrafung und lebensgefährdende Mittel wie Schusswaffengebrauch zur Fluchtverhinderung. Die Person ist unverzüglich der Polizei zu übergeben. Wer länger oder ohne Grund festhält, kann sich wegen Freiheitsberaubung strafbar machen.\n\nZeugen müssen auf Ladung erscheinen und wahrheitsgemäß aussagen. Angehörige (z. B. Ehegatten) dürfen das Zeugnis verweigern; jeder darf die Auskunft auf Fragen verweigern, mit denen er sich selbst belasten würde.\n\nAm Tatort gilt: Zuerst Menschen retten und Notruf absetzen. Dann absperren, Unbefugte fernhalten, nichts verändern, Spuren nicht berühren, Zeugen bitten zu bleiben oder ihre Personalien notieren. Anschließend einen sachlichen Bericht schreiben: Wer? Was? Wann? Wo? Wie?",
+    "bullets": [
+     "§ 127 Abs. 1: frische Tat + Fluchtverdacht oder Identität nicht feststellbar",
+     "Unverzügliche Übergabe an die Polizei",
+     "Erste Hilfe vor Tatortsicherung",
+     "Bericht: sachlich, zeitnah, keine Gerüchte"
+    ],
+    "law": "§ 127 Abs. 1 StPO, §§ 48, 52, 55 StPO"
+   },
+   {
+    "heading": "Waffenrecht",
+    "text": "Waffen sind Schusswaffen und gleichgestellte Gegenstände sowie tragbare Gegenstände, die ihrem Wesen nach zum Angriff oder zur Abwehr bestimmt sind. Für Erwerb und Besitz erlaubnispflichtiger Schusswaffen braucht man eine Waffenbesitzkarte, für das Führen einen Waffenschein. Führen heißt: die tatsächliche Gewalt außerhalb der eigenen Wohnung, Geschäftsräume, des eigenen befriedeten Besitztums oder einer Schießstätte ausüben. Voraussetzungen einer Erlaubnis sind u. a. 18 Jahre, Zuverlässigkeit, persönliche Eignung, Sachkunde und Bedürfnis.\n\nEin Bewachungsunternehmer hat ein Bedürfnis nur, wenn er Aufträge zur Sicherung gefährdeter Personen oder Objekte glaubhaft macht, die Schusswaffen erfordern (§ 28 WaffG). Wachpersonen müssen der Behörde vorher benannt werden; Waffen dürfen erst nach ihrer Zustimmung überlassen und nur bei der Durchführung eines konkreten Auftrags geführt werden. Auch bewaffnete Sicherheitskräfte dürfen nur im Rahmen der Jedermannrechte (Notwehr, Nothilfe) und nur als letztes Mittel schießen.\n\nBei öffentlichen Veranstaltungen wie Volksfesten, Sportveranstaltungen oder Märkten ist das Führen von Waffen grundsätzlich verboten, seit Ende 2024 auch das Führen von Messern (§ 42 WaffG); Ausnahmen kann die Behörde zulassen. Außerdem verbietet § 42a WaffG allgemein das Führen von Anscheinswaffen, Hieb- und Stoßwaffen sowie Einhandmessern und feststehenden Messern mit einer Klinge über 12 cm, wenn kein berechtigtes Interesse (z. B. Berufsausübung) besteht. Verbotene Gegenstände sind z. B. Schlagringe, Butterflymesser und Wurfsterne. Schreckschuss-, Reizstoff- und Signalwaffen mit PTB-Zeichen darf man ab 18 erlaubnisfrei erwerben und besitzen; zum Führen braucht man den kleinen Waffenschein; Schießen in der Öffentlichkeit ist grundsätzlich verboten. Ein als Tierabwehrspray verkauftes Pfefferspray darf gegen Menschen allenfalls in Notwehr oder Nothilfe eingesetzt werden.",
+    "bullets": [
+     "Waffenbesitzkarte: Erwerb und Besitz; Waffenschein: Führen",
+     "§ 28 WaffG: Bewachungsunternehmer, Zustimmung der Behörde für Wachpersonen",
+     "§ 42 WaffG: Führverbot bei öffentlichen Veranstaltungen",
+     "§ 42a WaffG: Führverbot u. a. für Anscheinswaffen und bestimmte Messer ohne berechtigtes Interesse",
+     "Kleiner Waffenschein: Führen von Schreckschuss-, Reizstoff-, Signalwaffen"
+    ],
+    "law": "§§ 1, 2, 4, 10, 28, 42, 42a WaffG, Anlage 1 und 2 WaffG"
+   }
+  ],
+  "keyterms": [
+   {
+    "term": "Verbrechen",
+    "def": "Rechtswidrige Tat mit einer Mindeststrafe von einem Jahr Freiheitsstrafe (§ 12 Abs. 1 StGB)."
+   },
+   {
+    "term": "Vergehen",
+    "def": "Rechtswidrige Tat mit geringerer Mindeststrafe oder Geldstrafe (§ 12 Abs. 2 StGB)."
+   },
+   {
+    "term": "Vorsatz",
+    "def": "Wissen und Wollen der Tatbestandsverwirklichung."
+   },
+   {
+    "term": "Fahrlässigkeit",
+    "def": "Außerachtlassen der erforderlichen Sorgfalt; nur strafbar, wenn gesetzlich bestimmt."
+   },
+   {
+    "term": "Versuch",
+    "def": "Unmittelbares Ansetzen zur Tat ohne Vollendung (§ 22 StGB)."
+   },
+   {
+    "term": "Mittäter",
+    "def": "Wer eine Tat gemeinschaftlich mit anderen begeht; wird als Täter bestraft."
+   },
+   {
+    "term": "Anstiftung / Beihilfe",
+    "def": "Formen der Teilnahme: Bestimmen zur Tat bzw. Hilfeleisten zur Tat eines anderen."
+   },
+   {
+    "term": "Notwehr",
+    "def": "Erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff (§ 32 StGB)."
+   },
+   {
+    "term": "Nothilfe",
+    "def": "Notwehr zugunsten eines anderen Menschen."
+   },
+   {
+    "term": "Notwehrexzess",
+    "def": "Überschreiten der Notwehr aus Verwirrung, Furcht oder Schrecken; straflos (§ 33 StGB)."
+   },
+   {
+    "term": "Rechtfertigender Notstand",
+    "def": "Abwehr einer nicht anders abwendbaren Gefahr bei wesentlich überwiegendem Interesse (§ 34 StGB)."
+   },
+   {
+    "term": "Entschuldigender Notstand",
+    "def": "Rechtswidrige Tat zur Abwehr einer Gefahr für Leben, Leib oder Freiheit; ohne Schuld (§ 35 StGB)."
+   },
+   {
+    "term": "Offizialdelikt",
+    "def": "Straftat, die von Amts wegen verfolgt wird."
+   },
+   {
+    "term": "Antragsdelikt",
+    "def": "Straftat, die nur (absolut) oder grundsätzlich (relativ) auf Strafantrag verfolgt wird."
+   },
+   {
+    "term": "Strafantrag",
+    "def": "Erklärung des Verletzten, dass er Strafverfolgung wünscht; Frist drei Monate (§ 77b StGB)."
+   },
+   {
+    "term": "Strafanzeige",
+    "def": "Mitteilung eines möglicherweise strafbaren Sachverhalts; kann jeder erstatten (§ 158 StPO)."
+   },
+   {
+    "term": "Vorläufige Festnahme",
+    "def": "Jedermannrecht bei frischer Tat und Fluchtverdacht oder unklarer Identität (§ 127 Abs. 1 StPO)."
+   },
+   {
+    "term": "Führen einer Waffe",
+    "def": "Ausüben der tatsächlichen Gewalt über eine Waffe außerhalb der eigenen Wohnung, Geschäftsräume, des eigenen befriedeten Besitztums oder einer Schießstätte."
+   },
+   {
+    "term": "Kleiner Waffenschein",
+    "def": "Erlaubnis zum Führen von Schreckschuss-, Reizstoff- und Signalwaffen mit PTB-Zeichen."
+   }
   ]
+ },
+ "questions": [
+  {
+   "id": "A4-001",
+   "type": "single",
+   "q": "Was bedeutet der Grundsatz „Keine Strafe ohne Gesetz“ (nulla poena sine lege)?",
+   "options": [
+    "Jedes Verhalten, das gegen die guten Sitten verstößt, kann bestraft werden.",
+    "Eine Tat kann nur bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde.",
+    "Ein neues Strafgesetz darf auch für Taten gelten, die vor seinem Inkrafttreten begangen wurden.",
+    "Der Richter darf Strafen frei erfinden, wenn kein passendes Gesetz existiert."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Strafbar ist nur, was zur Tatzeit bereits gesetzlich als Straftat bestimmt war. Eine rückwirkende Bestrafung ist verboten.",
+   "ref": "§ 1 StGB, Art. 103 Abs. 2 GG"
+  },
+  {
+   "id": "A4-002",
+   "type": "single",
+   "q": "Wann ist eine rechtswidrige Tat nach § 12 StGB ein Verbrechen?",
+   "options": [
+    "Wenn sie im Mindestmaß mit Freiheitsstrafe von einem Jahr oder darüber bedroht ist.",
+    "Wenn sie im Mindestmaß mit Geldstrafe bedroht ist.",
+    "Wenn sie im Höchstmaß mit mehr als zwei Jahren Freiheitsstrafe bedroht ist.",
+    "Wenn sie von der Polizei von Amts wegen verfolgt wird."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Entscheidend ist die gesetzliche Mindeststrafe: mindestens ein Jahr Freiheitsstrafe bedeutet Verbrechen.",
+   "ref": "§ 12 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-003",
+   "type": "multi",
+   "q": "Welche der folgenden Straftaten sind Vergehen im Sinne des § 12 Abs. 2 StGB?",
+   "options": [
+    "Diebstahl (§ 242 StGB)",
+    "Gefährliche Körperverletzung (§ 224 StGB)",
+    "Raub (§ 249 StGB)",
+    "Totschlag (§ 212 StGB)"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explain": "Diebstahl und gefährliche Körperverletzung haben eine Mindeststrafe unter einem Jahr (bzw. Geldstrafe) und sind daher Vergehen. Raub und Totschlag sind Verbrechen.",
+   "ref": "§ 12 StGB"
+  },
+  {
+   "id": "A4-004",
+   "type": "multi",
+   "q": "Welche der folgenden Taten sind Verbrechen?",
+   "options": [
+    "Hausfriedensbruch (§ 123 StGB)",
+    "Beleidigung (§ 185 StGB)",
+    "Raub (§ 249 StGB)",
+    "Räuberischer Diebstahl (§ 252 StGB)"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explain": "Raub ist mit Freiheitsstrafe nicht unter einem Jahr bedroht. Der räuberische Diebstahl wird gleich einem Raub bestraft. Beide sind daher Verbrechen.",
+   "ref": "§§ 12, 249, 252 StGB"
+  },
+  {
+   "id": "A4-005",
+   "type": "single",
+   "q": "Wann ist fahrlässiges Handeln strafbar?",
+   "options": [
+    "Immer, wenn ein Schaden entsteht.",
+    "Nur bei Verbrechen.",
+    "Nie, im Strafrecht ist nur Vorsatz strafbar.",
+    "Nur, wenn das Gesetz fahrlässiges Handeln ausdrücklich mit Strafe bedroht."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Grundsätzlich ist nur vorsätzliches Handeln strafbar. Fahrlässigkeit ist nur strafbar, wenn das Gesetz es ausdrücklich bestimmt, z. B. bei der fahrlässigen Körperverletzung.",
+   "ref": "§ 15 StGB"
+  },
+  {
+   "id": "A4-006",
+   "type": "multi",
+   "q": "Welche Aussagen zum Vorsatz sind richtig?",
+   "options": [
+    "Vorsatz liegt nur vor, wenn der Täter aus Geldgier handelt.",
+    "Vorsatz bedeutet vereinfacht Wissen und Wollen der Tatbestandsverwirklichung.",
+    "Wer unachtsam handelt, handelt immer vorsätzlich.",
+    "Bedingter Vorsatz liegt vor, wenn der Täter den Erfolg für möglich hält und ihn billigend in Kauf nimmt."
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Vorsatz ist Wissen und Wollen der Tat. Beim bedingten Vorsatz nimmt der Täter einen möglichen Erfolg billigend in Kauf. Unachtsamkeit ist Fahrlässigkeit.",
+   "ref": "§ 15 StGB"
+  },
+  {
+   "id": "A4-007",
+   "type": "single",
+   "q": "Wann ist der Versuch einer Straftat strafbar?",
+   "options": [
+    "Der Versuch ist nie strafbar, nur die vollendete Tat.",
+    "Der Versuch eines Vergehens ist stets strafbar, der Versuch eines Verbrechens nur in Ausnahmefällen.",
+    "Der Versuch eines Verbrechens ist stets strafbar, der Versuch eines Vergehens nur, wenn das Gesetz es ausdrücklich bestimmt.",
+    "Der Versuch ist nur strafbar, wenn ein Schaden eingetreten ist."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Bei Verbrechen ist der Versuch immer strafbar. Bei Vergehen muss das Gesetz die Versuchsstrafbarkeit ausdrücklich anordnen, wie z. B. beim Diebstahl.",
+   "ref": "§ 23 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-008",
+   "type": "multi",
+   "q": "Bei welchen der folgenden Vergehen ist bereits der Versuch strafbar?",
+   "options": [
+    "Hausfriedensbruch (§ 123 StGB)",
+    "Diebstahl (§ 242 StGB)",
+    "Körperverletzung (§ 223 StGB)",
+    "Beleidigung (§ 185 StGB)"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Beim Diebstahl und bei der Körperverletzung ist der Versuch ausdrücklich strafbar (jeweils Absatz 2). Für Hausfriedensbruch und Beleidigung gibt es keine Versuchsstrafbarkeit.",
+   "ref": "§ 242 Abs. 2, § 223 Abs. 2 StGB"
+  },
+  {
+   "id": "A4-009",
+   "type": "single",
+   "q": "Wann beginnt nach dem Gesetz der Versuch einer Straftat?",
+   "options": [
+    "Sobald der Täter den Entschluss zur Tat fasst.",
+    "Wenn der Täter nach seiner Vorstellung von der Tat zur Verwirklichung des Tatbestandes unmittelbar ansetzt.",
+    "Sobald der Täter mit einem Freund über die Tat spricht.",
+    "Erst wenn der Taterfolg eingetreten ist."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Der bloße Plan oder Vorbereitungen sind meist noch kein Versuch. Der Versuch beginnt mit dem unmittelbaren Ansetzen zur Tat.",
+   "ref": "§ 22 StGB"
+  },
+  {
+   "id": "A4-010",
+   "type": "single",
+   "q": "Ein Täter will in eine Lagerhalle einbrechen, setzt schon das Werkzeug an der Tür an, bricht dann aber aus eigenem Entschluss ab und geht nach Hause. Was gilt?",
+   "options": [
+    "Er wird wegen des Versuchs nicht bestraft, wenn er freiwillig von der Tat zurückgetreten ist.",
+    "Er wird wegen vollendeten Diebstahls bestraft.",
+    "Er wird immer wegen versuchten Diebstahls bestraft, ein Rücktritt ist nicht möglich.",
+    "Er muss die doppelte Strafe zahlen, weil er die Tat geplant hat."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Wer freiwillig die weitere Ausführung der Tat aufgibt, wird wegen des Versuchs nicht bestraft (Rücktritt). Bereits verwirklichte andere Delikte, z. B. eine Sachbeschädigung an der Tür, können aber strafbar bleiben.",
+   "ref": "§ 24 StGB"
+  },
+  {
+   "id": "A4-011",
+   "type": "single",
+   "q": "Zwei Personen planen gemeinsam einen Einbruch. Einer steht Schmiere, der andere bricht ein; die Beute wollen sie teilen. Wie werden sie in der Regel bestraft?",
+   "options": [
+    "Nur derjenige, der eingebrochen ist, wird bestraft.",
+    "Beide gelten als Gehilfen und werden milder bestraft.",
+    "Keiner wird bestraft, weil keiner die Tat allein begangen hat.",
+    "Als Mittäter, weil sie die Tat gemeinschaftlich begehen; jeder wird als Täter bestraft."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Wer eine Tat gemeinschaftlich mit anderen begeht, ist Mittäter. Jeder Mittäter wird als Täter bestraft.",
+   "ref": "§ 25 Abs. 2 StGB"
+  },
+  {
+   "id": "A4-012",
+   "type": "multi",
+   "q": "Welche Aussagen zur Beihilfe sind richtig?",
+   "options": [
+    "Gehilfe ist, wer vorsätzlich einem anderen zu dessen vorsätzlich begangener rechtswidriger Tat Hilfe leistet.",
+    "Beihilfe ist nur bei Verbrechen strafbar.",
+    "Der Gehilfe wird immer härter bestraft als der Täter.",
+    "Die Strafe des Gehilfen ist nach dem Gesetz zu mildern."
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explain": "Beihilfe ist Hilfeleistung zur vorsätzlichen Tat eines anderen. Die Strafe für den Gehilfen ist zwingend zu mildern.",
+   "ref": "§ 27 StGB"
+  },
+  {
+   "id": "A4-013",
+   "type": "multi",
+   "q": "Welche Personen sind nach dem StGB Teilnehmer (und nicht Täter) einer Straftat?",
+   "options": [
+    "Der Anstifter",
+    "Der Mittäter",
+    "Der Gehilfe",
+    "Der mittelbare Täter"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Das Gesetz unterscheidet Täterschaft (unmittelbarer Täter, mittelbarer Täter, Mittäter) und Teilnahme (Anstiftung und Beihilfe).",
+   "ref": "§§ 25 bis 27 StGB"
+  },
+  {
+   "id": "A4-014",
+   "type": "single",
+   "q": "Ein 12-jähriges Kind sprüht Graffiti an die Fassade eines bewachten Gebäudes. Was gilt strafrechtlich?",
+   "options": [
+    "Das Kind wird nach dem Jugendstrafrecht bestraft.",
+    "Das Kind wird wie ein Erwachsener bestraft.",
+    "Das Kind ist schuldunfähig und kann nicht bestraft werden.",
+    "Die Eltern werden anstelle des Kindes bestraft."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Wer bei Begehung der Tat noch nicht 14 Jahre alt ist, ist schuldunfähig. Die Tat bleibt aber rechtswidrig, z. B. für die Frage der Notwehr.",
+   "ref": "§ 19 StGB"
+  },
+  {
+   "id": "A4-015",
+   "type": "single",
+   "q": "Wie definiert § 32 StGB die Notwehr?",
+   "options": [
+    "Jede Gegenwehr, die der Angegriffene für angemessen hält.",
+    "Die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden.",
+    "Die Bestrafung eines Täters nach einem Angriff.",
+    "Die Abwehr einer Gefahr, die von einer Sache oder einem Tier ausgeht."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Notwehr ist die erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff. Wer in Notwehr handelt, handelt nicht rechtswidrig.",
+   "ref": "§ 32 Abs. 2 StGB"
+  },
+  {
+   "id": "A4-016",
+   "type": "multi",
+   "q": "Welche Voraussetzungen muss ein Angriff erfüllen, damit eine Notwehrlage besteht?",
+   "options": [
+    "Der Angriff muss gegenwärtig sein.",
+    "Der Angriff muss rechtswidrig sein.",
+    "Der Angreifer muss schuldhaft handeln.",
+    "Der Angreifer muss die Straftat bereits vollendet haben."
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explain": "Der Angriff muss gegenwärtig und rechtswidrig sein. Schuld des Angreifers ist nicht erforderlich; auch gegen schuldlos Handelnde ist Notwehr möglich, allerdings eingeschränkt.",
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "A4-017",
+   "type": "single",
+   "q": "Ein Besucher holt im Eingangsbereich zum Faustschlag gegen einen Kollegen aus. Was darf der danebenstehende Sicherheitsmitarbeiter tun?",
+   "options": [
+    "Er darf Nothilfe leisten und den Angriff mit dem mildesten sicher wirksamen Mittel abwehren.",
+    "Nichts, nur der angegriffene Kollege selbst darf sich wehren.",
+    "Er muss erst den Einsatzleiter um Erlaubnis fragen.",
+    "Er darf erst eingreifen, wenn der Schlag getroffen hat."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Der Angriff steht unmittelbar bevor und ist damit gegenwärtig. Nothilfe ist zulässig, die Abwehr muss aber erforderlich sein.",
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "A4-018",
+   "type": "single",
+   "q": "Was bedeutet „erforderlich“ bei der Notwehr?",
+   "options": [
+    "Der Verteidiger muss die schärfste verfügbare Abwehr wählen.",
+    "Der Verteidiger muss immer zuerst fliehen.",
+    "Die Verletzung des Angreifers darf nie größer sein als der drohende Schaden.",
+    "Die Abwehr muss geeignet sein, den Angriff sofort und sicher zu beenden; von mehreren gleich wirksamen Mitteln ist das mildeste zu wählen."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Erforderlich ist die Abwehr, die den Angriff sicher beendet und dabei das mildeste von mehreren gleich wirksamen Mitteln ist.",
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "A4-019",
+   "type": "multi",
+   "q": "In welchen Fällen ist das Notwehrrecht nach der Rechtsprechung eingeschränkt (Gebotenheit)?",
+   "options": [
+    "Bei einem Messerangriff eines nüchternen Erwachsenen.",
+    "Bei einem Angriff auf das Leben eines Kollegen.",
+    "Bei einem Angriff durch ein erkennbar schuldlos handelndes kleines Kind.",
+    "Bei einem krassen Missverhältnis, z. B. schwere Verletzung des Angreifers wegen eines sehr geringwertigen Gegenstandes."
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explain": "Gegen erkennbar Schuldlose (z. B. Kinder) und bei krassem Missverhältnis ist die Notwehr nicht oder nur eingeschränkt geboten. Man muss dann z. B. ausweichen oder mildere Mittel wählen.",
+   "ref": "§ 32 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-020",
+   "type": "single",
+   "q": "Darf man sich gegen eine rechtmäßige Festnahme durch die Polizei mit Notwehr wehren?",
+   "options": [
+    "Ja, jede Festnahme ist ein Angriff.",
+    "Ja, wenn man sich unschuldig fühlt.",
+    "Nein, weil eine rechtmäßige Festnahme kein rechtswidriger Angriff ist.",
+    "Ja, aber nur mit leichter Gewalt."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Notwehr ist nur gegen rechtswidrige Angriffe zulässig. Rechtmäßiges Handeln der Polizei ist kein rechtswidriger Angriff.",
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "A4-021",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter überschreitet bei der Abwehr eines Angriffs aus Furcht die Grenzen der Notwehr. Was gilt nach § 33 StGB?",
+   "options": [
+    "Er wird immer wegen Körperverletzung bestraft.",
+    "Er wird nicht bestraft, wenn er die Grenzen aus Verwirrung, Furcht oder Schrecken überschritten hat.",
+    "Er wird nur bestraft, wenn der Angreifer einen Strafantrag stellt.",
+    "Seine Strafe wird verdoppelt."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Beim Notwehrexzess handelt der Verteidiger zwar rechtswidrig, ist aber entschuldigt und wird nicht bestraft, wenn er die Grenzen aus Verwirrung, Furcht oder Schrecken überschritten hat.",
+   "ref": "§ 33 StGB"
+  },
+  {
+   "id": "A4-022",
+   "type": "multi",
+   "q": "Welche Gemütszustände können bei einer Überschreitung der Notwehr nach § 33 StGB zur Straflosigkeit führen?",
+   "options": [
+    "Wut",
+    "Furcht",
+    "Rachegefühl",
+    "Verwirrung"
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "§ 33 StGB nennt nur Verwirrung, Furcht oder Schrecken. Aggressive Gefühle wie Wut oder Rache führen nicht zur Straflosigkeit.",
+   "ref": "§ 33 StGB"
+  },
+  {
+   "id": "A4-023",
+   "type": "single",
+   "q": "An einem heißen Sommertag sieht ein Sicherheitsmitarbeiter auf dem Parkplatz ein Kleinkind in einem verschlossenen, aufgeheizten Auto. Das Kind ist apathisch, der Halter ist nicht zu finden. Er schlägt eine Scheibe ein und befreit das Kind. Was gilt?",
+   "options": [
+    "Die Sachbeschädigung ist durch rechtfertigenden Notstand gerechtfertigt.",
+    "Er ist wegen Sachbeschädigung strafbar.",
+    "Er hätte auf den Halter warten müssen.",
+    "Er handelt in Notwehr gegen das Auto."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Es besteht eine gegenwärtige Gefahr für Leben und Gesundheit des Kindes, die nicht anders abwendbar ist. Das Leben überwiegt die beschädigte Scheibe wesentlich. Zusätzlich sollte der Notruf 112 verständigt werden.",
+   "ref": "§ 34 StGB"
+  },
+  {
+   "id": "A4-024",
+   "type": "multi",
+   "q": "Welche Voraussetzungen gehören zum rechtfertigenden Notstand nach § 34 StGB?",
+   "options": [
+    "Die Gefahr muss immer von einem Menschen ausgehen.",
+    "Eine gegenwärtige, nicht anders abwendbare Gefahr für ein Rechtsgut.",
+    "Das geschützte Interesse muss das beeinträchtigte Interesse wesentlich überwiegen.",
+    "Es dürfen nur Gefahren für das Leben abgewehrt werden."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "§ 34 StGB verlangt eine gegenwärtige, nicht anders abwendbare Gefahr und eine Interessenabwägung, bei der das geschützte Interesse wesentlich überwiegt. Die Tat muss zudem ein angemessenes Mittel sein.",
+   "ref": "§ 34 StGB"
+  },
+  {
+   "id": "A4-025",
+   "type": "multi",
+   "q": "Gefahren für welche Rechtsgüter nennt § 35 StGB (entschuldigender Notstand)?",
+   "options": [
+    "Leben",
+    "Eigentum",
+    "Ehre",
+    "Freiheit"
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explain": "§ 35 StGB erfasst nur Gefahren für Leben, Leib oder Freiheit des Täters, eines Angehörigen oder einer ihm nahestehenden Person.",
+   "ref": "§ 35 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-026",
+   "type": "single",
+   "q": "Worin unterscheidet sich ein Rechtfertigungsgrund von einem Entschuldigungsgrund?",
+   "options": [
+    "Es gibt keinen Unterschied.",
+    "Ein Entschuldigungsgrund macht die Tat rechtmäßig, ein Rechtfertigungsgrund nur straffrei.",
+    "Ein Rechtfertigungsgrund gilt nur für Polizeibeamte.",
+    "Ein Rechtfertigungsgrund (z. B. Notwehr) macht die Tat rechtmäßig; bei einem Entschuldigungsgrund (z. B. § 35 StGB) bleibt die Tat rechtswidrig, der Täter handelt aber ohne Schuld."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Rechtfertigungsgründe beseitigen die Rechtswidrigkeit, Entschuldigungsgründe nur die Schuld. Gegen eine nur entschuldigte, aber rechtswidrige Tat ist daher grundsätzlich Notwehr möglich.",
+   "ref": "§§ 32, 34, 35 StGB"
+  },
+  {
+   "id": "A4-027",
+   "type": "single",
+   "q": "Ein freilaufender Hund greift einen Sicherheitsmitarbeiter an; ein Halter ist nicht in der Nähe. Der Mitarbeiter wehrt den Hund ab und verletzt ihn dabei. Welche Rechtfertigung kommt in erster Linie in Betracht?",
+   "options": [
+    "Notwehr nach § 32 StGB, weil der Hund angreift.",
+    "Vorläufige Festnahme nach § 127 StPO.",
+    "Notstand (z. B. § 228 BGB), weil ein Tier keinen Angriff im Sinne der Notwehr ausführen kann.",
+    "Selbsthilfe nach § 229 BGB."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Ein Angriff im Sinne des § 32 StGB setzt menschliches Verhalten voraus. Gegen Gefahren durch Tiere hilft der Notstand. Hetzt ein Mensch den Hund auf, liegt dagegen ein Angriff dieses Menschen vor.",
+   "ref": "§ 228 BGB, § 34 StGB"
+  },
+  {
+   "id": "A4-028",
+   "type": "single",
+   "q": "Ein Dieb rennt mit einer gestohlenen Tasche davon. Ist der Angriff auf das Eigentum noch gegenwärtig?",
+   "options": [
+    "Nein, mit der Wegnahme ist der Angriff immer beendet.",
+    "Ja, solange der Täter die Beute noch nicht endgültig in Sicherheit gebracht hat.",
+    "Nein, Eigentum kann nicht durch Notwehr geschützt werden.",
+    "Ja, aber nur innerhalb des Gebäudes."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Der Angriff dauert an, solange der Dieb die Beute noch nicht gesichert hat, z. B. auf der Flucht. Die Abwehr muss aber erforderlich und geboten sein.",
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "A4-029",
+   "type": "multi",
+   "q": "Ein Angreifer schlägt mit Fäusten auf einen Sicherheitsmitarbeiter ein. Welche Reaktionen können durch Notwehr gerechtfertigt sein?",
+   "options": [
+    "Die Schläge abwehren und den Angreifer festhalten.",
+    "Dem Angreifer am nächsten Tag auflauern und ihn verprügeln.",
+    "Eine erforderliche Gegenwehr, die den Angriff sofort beendet.",
+    "Den Angreifer verfolgen und schlagen, nachdem er bereits geflohen ist und keine Gefahr mehr besteht."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Notwehr erlaubt nur die erforderliche Abwehr eines gegenwärtigen Angriffs. Rache oder Gewalt nach Ende des Angriffs sind nicht gerechtfertigt.",
+   "ref": "§ 32 StGB"
+  },
+  {
+   "id": "A4-030",
+   "type": "single",
+   "q": "Wodurch begeht man einen Hausfriedensbruch?",
+   "options": [
+    "Durch widerrechtliches Eindringen in geschützte Räume oder durch Verweilen ohne Befugnis trotz Aufforderung des Berechtigten, sich zu entfernen.",
+    "Durch jedes Betreten fremder Gebäude, auch mit Erlaubnis.",
+    "Nur durch gewaltsames Aufbrechen einer Tür.",
+    "Durch lautes Reden in einem Geschäft."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "§ 123 StGB kennt zwei Tathandlungen: das widerrechtliche Eindringen und das Verweilen ohne Befugnis, wenn man sich auf Aufforderung des Berechtigten nicht entfernt.",
+   "ref": "§ 123 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-031",
+   "type": "multi",
+   "q": "In welchen Fällen liegt ein Hausfriedensbruch vor?",
+   "options": [
+    "Eine Person übersteigt nachts ohne Erlaubnis den Zaun eines Firmengeländes.",
+    "Eine Person mit Hausverbot bleibt trotz Aufforderung durch den beauftragten Sicherheitsdienst im Kaufhaus.",
+    "Ein Kunde betritt während der Öffnungszeit ein Kaufhaus, um einzukaufen.",
+    "Ein Passant geht auf dem öffentlichen Gehweg vor dem Gebäude entlang."
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explain": "Das Übersteigen des Zauns ist ein Eindringen in befriedetes Besitztum. Das Bleiben trotz Aufforderung ist unbefugtes Verweilen. Ein normaler Kunde und ein Passant auf dem Gehweg begehen keinen Hausfriedensbruch.",
+   "ref": "§ 123 StGB"
+  },
+  {
+   "id": "A4-032",
+   "type": "multi",
+   "q": "Welche Örtlichkeiten sind durch § 123 StGB geschützt?",
+   "options": [
+    "Ein offener, frei zugänglicher Stadtpark",
+    "Eine öffentliche Straße",
+    "Wohnungen",
+    "Geschäftsräume"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explain": "Geschützt sind Wohnungen, Geschäftsräume, befriedetes Besitztum sowie abgeschlossene Räume, die zum öffentlichen Dienst oder Verkehr bestimmt sind. Frei zugängliche öffentliche Flächen gehören nicht dazu.",
+   "ref": "§ 123 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-033",
+   "type": "multi",
+   "q": "Welche Merkmale gehören zum Tatbestand des Diebstahls (§ 242 StGB)?",
+   "options": [
+    "Gewalt gegen eine Person",
+    "Wegnahme einer fremden beweglichen Sache",
+    "Täuschung des Opfers",
+    "Absicht, die Sache sich oder einem Dritten rechtswidrig zuzueignen"
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Diebstahl ist die Wegnahme einer fremden beweglichen Sache in der Absicht rechtswidriger Zueignung. Gewalt gegen Personen ist ein Merkmal des Raubes, Täuschung ein Merkmal des Betrugs.",
+   "ref": "§ 242 StGB"
+  },
+  {
+   "id": "A4-034",
+   "type": "single",
+   "q": "Ein Wachmann erhält vom Arbeitgeber ein Diensthandy, das ihm zur alleinigen Nutzung – auch außerhalb des Objekts – überlassen und anvertraut ist. Er verkauft es heimlich und behält das Geld. Welche Straftat kommt vor allem in Betracht?",
+   "options": [
+    "Raub",
+    "Hausfriedensbruch",
+    "Sachbeschädigung",
+    "Veruntreuende Unterschlagung"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Der Wachmann hatte das Handy bereits in seinem alleinigen Gewahrsam; er nimmt es also nicht weg, sondern eignet es sich rechtswidrig zu. Da es ihm anvertraut war, liegt eine veruntreuende Unterschlagung vor. Hätte der Arbeitgeber noch (Mit-)Gewahrsam, z. B. an einem Gerät, das im Objekt verbleibt und nur dort benutzt wird, käme eher Diebstahl in Betracht.",
+   "ref": "§ 246 Abs. 2 StGB"
+  },
+  {
+   "id": "A4-035",
+   "type": "single",
+   "q": "Was unterscheidet den Raub (§ 249 StGB) vom Diebstahl?",
+   "options": [
+    "Beim Raub ist die gestohlene Sache besonders wertvoll.",
+    "Beim Raub handelt der Täter nachts.",
+    "Beim Raub wird die Sache mit Gewalt gegen eine Person oder mit Drohung mit gegenwärtiger Gefahr für Leib oder Leben weggenommen.",
+    "Beim Raub handelt der Täter immer mit Komplizen."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Der Raub ist ein Diebstahl, bei dem der Täter Gewalt gegen eine Person einsetzt oder mit gegenwärtiger Gefahr für Leib oder Leben droht.",
+   "ref": "§ 249 StGB"
+  },
+  {
+   "id": "A4-036",
+   "type": "single",
+   "q": "Ein Ladendieb wird kurz nach der Tat am Ausgang vom Sicherheitsmitarbeiter angesprochen. Um die gestohlene Ware zu behalten, schlägt er den Mitarbeiter nieder. Welcher Straftatbestand kommt in Betracht?",
+   "options": [
+    "Nur Diebstahl",
+    "Räuberischer Diebstahl",
+    "Betrug",
+    "Unterschlagung"
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Wer bei einem Diebstahl auf frischer Tat betroffen wird und Gewalt gegen eine Person anwendet, um sich im Besitz der Beute zu halten, wird gleich einem Räuber bestraft.",
+   "ref": "§ 252 StGB"
+  },
+  {
+   "id": "A4-037",
+   "type": "multi",
+   "q": "Welche Merkmale gehören zum Betrug (§ 263 StGB)?",
+   "options": [
+    "Wegnahme einer Sache",
+    "Täuschung über Tatsachen",
+    "Vermögensschaden beim Opfer",
+    "Gewalt gegen eine Person"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Beim Betrug täuscht der Täter über Tatsachen, erregt einen Irrtum, das Opfer verfügt über Vermögen und erleidet einen Schaden. Der Täter handelt in Bereicherungsabsicht.",
+   "ref": "§ 263 StGB"
+  },
+  {
+   "id": "A4-038",
+   "type": "single",
+   "q": "Jugendliche sprühen großflächig Graffiti an eine frisch gestrichene Hauswand. Die Farbe lässt sich nur mit großem Aufwand entfernen. Welcher Tatbestand ist erfüllt?",
+   "options": [
+    "Sachbeschädigung, weil das Erscheinungsbild einer fremden Sache nicht nur unerheblich und nicht nur vorübergehend verändert wurde.",
+    "Keine Straftat, weil die Wand nicht zerstört wurde.",
+    "Hausfriedensbruch",
+    "Diebstahl"
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Seit der Erweiterung des § 303 StGB ist auch die unbefugte, nicht nur unerhebliche und nicht nur vorübergehende Veränderung des Erscheinungsbildes, z. B. durch Graffiti, strafbar.",
+   "ref": "§ 303 Abs. 2 StGB"
+  },
+  {
+   "id": "A4-039",
+   "type": "multi",
+   "q": "Welche Begehungsweisen machen eine Körperverletzung zur gefährlichen Körperverletzung (§ 224 StGB)?",
+   "options": [
+    "Mittels einer Waffe oder eines anderen gefährlichen Werkzeugs",
+    "Durch eine schriftliche Beleidigung",
+    "Durch eine Ohrfeige ohne weitere Umstände",
+    "Mit einem anderen Beteiligten gemeinschaftlich"
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explain": "§ 224 StGB nennt u. a. den Einsatz einer Waffe oder eines gefährlichen Werkzeugs, das gemeinschaftliche Handeln mit einem anderen Beteiligten, den hinterlistigen Überfall und die das Leben gefährdende Behandlung.",
+   "ref": "§ 224 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-040",
+   "type": "single",
+   "q": "Ein Türsteher schlägt einem Gast, der ihn nur verbal beschimpft hat, mit einer schweren Stabtaschenlampe auf den Arm. Welcher Tatbestand kommt in Betracht?",
+   "options": [
+    "Nur Beleidigung",
+    "Keine Straftat, da Notwehr gegen die Beschimpfung",
+    "Fahrlässige Körperverletzung",
+    "Gefährliche Körperverletzung"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Eine verbale Beschimpfung rechtfertigt keinen Schlag; zudem ist die Beleidigung bereits abgeschlossen. Die schwere Stabtaschenlampe ist ein gefährliches Werkzeug.",
+   "ref": "§ 224 Abs. 1 Nr. 2 StGB"
+  },
+  {
+   "id": "A4-041",
+   "type": "single",
+   "q": "Ein Hundeführer lässt seinen Diensthund aus Unachtsamkeit unangeleint in einem belebten Bereich laufen. Der Hund beißt einen Passanten. Welcher Tatbestand kommt für den Hundeführer vor allem in Betracht?",
+   "options": [
+    "Raub",
+    "Nötigung",
+    "Fahrlässige Körperverletzung",
+    "Hausfriedensbruch"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Der Hundeführer wollte niemanden verletzen, hat aber seine Sorgfaltspflicht verletzt. Das kann eine fahrlässige Körperverletzung sein.",
+   "ref": "§ 229 StGB"
+  },
+  {
+   "id": "A4-042",
+   "type": "single",
+   "q": "Wann wird eine einfache Körperverletzung (§ 223 StGB) verfolgt?",
+   "options": [
+    "Nur, wenn das Opfer zivilrechtlich klagt.",
+    "Auf Antrag oder von Amts wegen, wenn die Strafverfolgungsbehörde ein besonderes öffentliches Interesse bejaht.",
+    "Ausschließlich auf Antrag, ohne Ausnahme.",
+    "Nur, wenn ein Zeuge Strafanzeige erstattet."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Die einfache und die fahrlässige Körperverletzung sind relative Antragsdelikte. Die Staatsanwaltschaft kann bei besonderem öffentlichen Interesse auch ohne Antrag verfolgen.",
+   "ref": "§ 230 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-043",
+   "type": "single",
+   "q": "Was versteht man unter Nötigung (§ 240 StGB)?",
+   "options": [
+    "Einen anderen rechtswidrig mit Gewalt oder durch Drohung mit einem empfindlichen Übel zu einer Handlung, Duldung oder Unterlassung zwingen.",
+    "Jede unhöfliche Bitte.",
+    "Die Wegnahme einer fremden Sache.",
+    "Die Ankündigung, die Polizei zu rufen, wenn jemand eine Straftat begeht."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Nötigung ist das rechtswidrige Zwingen eines anderen durch Gewalt oder Drohung mit einem empfindlichen Übel. Der Hinweis, bei einer Straftat die Polizei zu rufen, ist in der Regel nicht verwerflich.",
+   "ref": "§ 240 StGB"
+  },
+  {
+   "id": "A4-044",
+   "type": "single",
+   "q": "Ein Mitarbeiter am Ausgang eines Supermarkts verlangt von allen Kunden ohne konkreten Verdacht, ihre Taschen zu öffnen, und droht, sonst die Tür nicht freizugeben. Wie ist das zu bewerten?",
+   "options": [
+    "Das ist durch das Hausrecht immer gedeckt.",
+    "Das ist erlaubt, weil Kunden zur Taschenkontrolle verpflichtet sind.",
+    "Das ist eine zulässige vorläufige Festnahme.",
+    "Das kann eine Nötigung sein, weil ohne konkreten Tatverdacht kein Recht besteht, eine Taschenkontrolle zu erzwingen."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Ohne Zustimmung des Kunden oder einen konkreten Tatverdacht darf eine Taschenkontrolle nicht erzwungen werden. Das Festhalten mit Drohung kann eine Nötigung, ggf. eine Freiheitsberaubung sein.",
+   "ref": "§ 240 StGB"
+  },
+  {
+   "id": "A4-045",
+   "type": "single",
+   "q": "Ein aufgebrachter Besucher sagt ernsthaft zu einem Sicherheitsmitarbeiter: „Ich bringe dich um!“ Welcher Tatbestand kommt in Betracht?",
+   "options": [
+    "Raub",
+    "Hausfriedensbruch",
+    "Bedrohung",
+    "Amtsanmaßung"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Wer einen Menschen mit der Begehung eines gegen ihn gerichteten Verbrechens bedroht, macht sich wegen Bedrohung strafbar. Die Drohung, jemanden umzubringen, betrifft ein Verbrechen (Totschlag oder Mord).",
+   "ref": "§ 241 Abs. 2 StGB"
+  },
+  {
+   "id": "A4-046",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter sperrt einen Jugendlichen, der ein Hausverbot missachtet hat, für mehrere Stunden in einen Abstellraum, ohne die Polizei zu verständigen. Welcher Tatbestand kommt in Betracht?",
+   "options": [
+    "Keine Straftat, weil Hausverbot bestand.",
+    "Freiheitsberaubung",
+    "Zulässige vorläufige Festnahme",
+    "Nur Beleidigung"
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Wer einen Menschen einsperrt oder auf andere Weise der Freiheit beraubt, begeht eine Freiheitsberaubung. Eine vorläufige Festnahme erlaubt nur ein kurzes Festhalten bis zur unverzüglichen Übergabe an die Polizei.",
+   "ref": "§ 239 StGB, § 127 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-047",
+   "type": "single",
+   "q": "Ein Besucher beschimpft einen Sicherheitsmitarbeiter mit einem groben Schimpfwort. Was gilt?",
+   "options": [
+    "Das ist eine Beleidigung, die nur auf Antrag verfolgt wird.",
+    "Das ist keine Straftat.",
+    "Das ist eine Bedrohung, die von Amts wegen verfolgt wird.",
+    "Das ist ein Verbrechen."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Die Kundgabe von Missachtung ist eine Beleidigung. Sie wird grundsätzlich nur auf Antrag des Verletzten verfolgt.",
+   "ref": "§§ 185, 194 StGB"
+  },
+  {
+   "id": "A4-048",
+   "type": "multi",
+   "q": "Ein Sicherheitsmitarbeiter sieht auf seinem Kontrollgang vor dem Objekt eine Person bewusstlos auf dem Gehweg liegen. Welche Aussagen sind richtig?",
+   "options": [
+    "Er muss Hilfe leisten, soweit erforderlich und zumutbar, z. B. Notruf absetzen und Erste Hilfe leisten.",
+    "Er muss nicht helfen, weil der Gehweg nicht zu seinem Bewachungsobjekt gehört.",
+    "Die Hilfeleistung ist zumutbar, wenn sie ohne erhebliche eigene Gefahr und ohne Verletzung anderer wichtiger Pflichten möglich ist.",
+    "Er muss sich zur Rettung auch in Lebensgefahr begeben."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Die Hilfspflicht gilt für jedermann, auch außerhalb des Objekts. Sie verlangt jedoch keine Selbstgefährdung in erheblichem Maß.",
+   "ref": "§ 323c StGB"
+  },
+  {
+   "id": "A4-049",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter gibt sich gegenüber einem Besucher als „Kriminalpolizei“ aus und nimmt unter Berufung darauf eine Durchsuchung vor. Welcher Tatbestand kommt in Betracht?",
+   "options": [
+    "Bedrohung",
+    "Unterschlagung",
+    "Betrug",
+    "Amtsanmaßung"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Wer sich unbefugt mit der Ausübung eines öffentlichen Amtes befasst oder eine Handlung vornimmt, die nur kraft eines öffentlichen Amtes vorgenommen werden darf, begeht Amtsanmaßung.",
+   "ref": "§ 132 StGB"
+  },
+  {
+   "id": "A4-050",
+   "type": "multi",
+   "q": "Welche Verhaltensweisen sind einem Sicherheitsmitarbeiter strafrechtlich verboten?",
+   "options": [
+    "Dienstkleidung tragen, die mit einer Polizeiuniform verwechselt werden kann.",
+    "Sich als Polizeibeamter ausgeben und unter Berufung auf polizeiliche Befugnisse einen Ausweis verlangen.",
+    "Den vorgeschriebenen Dienstausweis mitführen.",
+    "Im Auftrag des Hausrechtsinhabers ein Hausverbot aussprechen."
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explain": "Das Tragen verwechslungsfähiger Uniformen und das Auftreten als Amtsträger sind nach §§ 132a und 132 StGB strafbar. Dienstausweis und übertragenes Hausrecht sind dagegen zulässig.",
+   "ref": "§§ 132, 132a StGB"
+  },
+  {
+   "id": "A4-051",
+   "type": "single",
+   "q": "Was versteht man unter einem Offizialdelikt?",
+   "options": [
+    "Eine Straftat, die nur Beamte begehen können.",
+    "Eine Straftat, die nur auf Antrag des Verletzten verfolgt wird.",
+    "Eine Straftat, die von Amts wegen verfolgt wird, sobald die Strafverfolgungsbehörden davon erfahren.",
+    "Eine Ordnungswidrigkeit."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Offizialdelikte verfolgen Staatsanwaltschaft und Polizei von Amts wegen, auch ohne Strafantrag und gegen den Willen des Opfers.",
+   "ref": "§ 152 Abs. 2 StPO"
+  },
+  {
+   "id": "A4-052",
+   "type": "multi",
+   "q": "Welche der folgenden Straftaten sind absolute Antragsdelikte?",
+   "options": [
+    "Raub (§ 249 StGB)",
+    "Freiheitsberaubung (§ 239 StGB)",
+    "Hausfriedensbruch (§ 123 StGB)",
+    "Beleidigung (§ 185 StGB)"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explain": "Hausfriedensbruch und Beleidigung werden nur auf Antrag verfolgt (bei der Beleidigung gibt es in § 194 StGB nur wenige gesetzliche Ausnahmen). Raub und Freiheitsberaubung sind Offizialdelikte.",
+   "ref": "§ 123 Abs. 2, § 194 StGB"
+  },
+  {
+   "id": "A4-053",
+   "type": "multi",
+   "q": "Welche Aussagen zur Strafantragsfrist sind richtig?",
+   "options": [
+    "Die Frist beträgt eine Woche.",
+    "Die Frist beträgt drei Monate.",
+    "Die Frist beginnt immer am Tag der Tat, auch wenn der Täter unbekannt ist.",
+    "Die Frist beginnt mit Ablauf des Tages, an dem der Berechtigte von der Tat und der Person des Täters Kenntnis erlangt."
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Der Strafantrag muss innerhalb von drei Monaten gestellt werden. Die Frist beginnt erst, wenn der Berechtigte Tat und Täter kennt.",
+   "ref": "§ 77b StGB"
+  },
+  {
+   "id": "A4-054",
+   "type": "single",
+   "q": "Wer ist grundsätzlich berechtigt, einen Strafantrag zu stellen?",
+   "options": [
+    "Jeder Bürger.",
+    "Der Verletzte, z. B. beim Hausfriedensbruch der Inhaber des Hausrechts.",
+    "Nur die Polizei.",
+    "Nur ein Rechtsanwalt."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Antragsberechtigt ist grundsätzlich der Verletzte. Eine Strafanzeige kann dagegen jeder erstatten.",
+   "ref": "§ 77 Abs. 1 StGB"
+  },
+  {
+   "id": "A4-055",
+   "type": "single",
+   "q": "Welche Aussage zur Strafanzeige ist richtig?",
+   "options": [
+    "Eine Strafanzeige kann jeder mündlich oder schriftlich bei der Staatsanwaltschaft, der Polizei oder dem Amtsgericht erstatten.",
+    "Nur der Verletzte darf eine Strafanzeige erstatten.",
+    "Eine Strafanzeige muss innerhalb von drei Monaten erstattet werden.",
+    "Eine Strafanzeige kann nur bei Gericht erstattet werden."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Die Strafanzeige ist die Mitteilung eines Sachverhalts, der eine Straftat sein könnte. Jeder kann sie formlos bei den genannten Stellen erstatten.",
+   "ref": "§ 158 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-056",
+   "type": "single",
+   "q": "Unter welchen Voraussetzungen darf nach § 127 Abs. 1 StPO jedermann eine Person vorläufig festnehmen?",
+   "options": [
+    "Wenn die Person verdächtig aussieht.",
+    "Wenn die Person eine Ordnungswidrigkeit begangen hat.",
+    "Wenn der Auftraggeber dies wünscht, auch ohne Tat.",
+    "Wenn die Person auf frischer Tat betroffen oder verfolgt wird und sie der Flucht verdächtig ist oder ihre Identität nicht sofort festgestellt werden kann."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Es muss eine Tat auf frischer Tat vorliegen und zusätzlich Fluchtverdacht bestehen oder die Identität nicht sofort feststellbar sein.",
+   "ref": "§ 127 Abs. 1 Satz 1 StPO"
+  },
+  {
+   "id": "A4-057",
+   "type": "multi",
+   "q": "Welche Aussagen zur vorläufigen Festnahme nach § 127 Abs. 1 StPO sind richtig?",
+   "options": [
+    "Die Festnahme ist auch bei bloßen Ordnungswidrigkeiten zulässig.",
+    "Das Festnahmerecht steht jedermann zu, also auch Sicherheitsmitarbeitern.",
+    "Der Festgenommene ist unverzüglich der Polizei zu übergeben.",
+    "Der Festgenommene darf bis zum nächsten Tag im Objekt festgehalten werden."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "§ 127 Abs. 1 StPO ist ein Jedermannrecht für Straftaten. Die festgehaltene Person muss unverzüglich der Polizei übergeben werden.",
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-058",
+   "type": "single",
+   "q": "Was bedeutet „auf frischer Tat betroffen“?",
+   "options": [
+    "Der Täter wird einige Wochen nach der Tat erkannt.",
+    "Der Täter hat die Tat in der Vergangenheit schon einmal begangen.",
+    "Der Täter wird bei der Begehung der Tat oder unmittelbar danach am Tatort oder in dessen Nähe angetroffen.",
+    "Der Täter wird auf einem Video vom Vortag erkannt."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Frisch ist die Tat, wenn der Täter während der Tat oder unmittelbar danach in Tatortnähe gestellt wird. Bei sofortiger Verfolgung gilt er als „verfolgt“.",
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-059",
+   "type": "single",
+   "q": "Ein Ladendieb wird auf frischer Tat gestellt. Er ist dem Detektiv persönlich bekannt, legt seinen gültigen Personalausweis vor und macht keinerlei Anstalten zu fliehen. Was gilt?",
+   "options": [
+    "Er darf trotzdem bis zum Eintreffen der Polizei eingesperrt werden.",
+    "Ein Festnahmegrund nach § 127 Abs. 1 StPO liegt nicht vor, weil die Identität feststeht und kein Fluchtverdacht besteht.",
+    "Er muss seine Tasche vollständig ausleeren und darf dann bestraft werden.",
+    "Der Detektiv darf ihm eine Geldstrafe auferlegen."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Neben der frischen Tat ist ein Festnahmegrund nötig: Fluchtverdacht oder nicht sofort feststellbare Identität. Fehlt beides, ist eine Festnahme nicht zulässig; die Polizei kann trotzdem verständigt und Anzeige erstattet werden.",
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-060",
+   "type": "single",
+   "q": "Welche Mittel sind bei einer vorläufigen Festnahme nach § 127 Abs. 1 StPO grundsätzlich zulässig?",
+   "options": [
+    "Festhalten mit verhältnismäßiger körperlicher Kraft, soweit dies zur Durchführung der Festnahme erforderlich ist.",
+    "Schüsse auf die Beine, um die Flucht zu verhindern.",
+    "Schläge, um den Täter zu bestrafen.",
+    "Stundenlanges Fesseln an einen Heizkörper."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Zur Festnahme darf angemessener, verhältnismäßiger Zwang wie Festhalten angewendet werden. Lebensgefährliche Mittel wie Schusswaffengebrauch zur Fluchtverhinderung sind nicht erlaubt.",
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-061",
+   "type": "single",
+   "q": "Eine Person wirft vor dem bewachten Gebäude eine Zigarettenkippe auf den Gehweg und will gehen. Darf der Sicherheitsmitarbeiter sie nach § 127 Abs. 1 StPO festnehmen?",
+   "options": [
+    "Ja, jedes Fehlverhalten berechtigt zur Festnahme.",
+    "Ja, aber nur für höchstens zwei Stunden.",
+    "Ja, wenn die Person keinen Ausweis dabei hat.",
+    "Nein, weil es sich allenfalls um eine Ordnungswidrigkeit und nicht um eine Straftat handelt."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Das Festnahmerecht nach § 127 Abs. 1 StPO setzt eine Straftat voraus. Bei Ordnungswidrigkeiten besteht kein Jedermann-Festnahmerecht.",
+   "ref": "§ 127 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-062",
+   "type": "single",
+   "q": "Welche Pflichten hat ein Zeuge, der in einem Strafverfahren vom Gericht geladen wird?",
+   "options": [
+    "Er darf selbst entscheiden, ob er erscheint.",
+    "Er muss sich einen Rechtsanwalt nehmen.",
+    "Er muss erscheinen, aussagen und dabei die Wahrheit sagen, sofern kein gesetzliches Verweigerungsrecht besteht.",
+    "Er muss nur schriftlich Stellung nehmen."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Zeugen sind verpflichtet, zum Termin zu erscheinen und wahrheitsgemäß auszusagen, soweit kein Zeugnis- oder Auskunftsverweigerungsrecht besteht.",
+   "ref": "§ 48 Abs. 1 StPO"
+  },
+  {
+   "id": "A4-063",
+   "type": "multi",
+   "q": "In welchen Fällen darf ein Zeuge das Zeugnis oder die Auskunft verweigern?",
+   "options": [
+    "Wenn er der Ehegatte des Beschuldigten ist.",
+    "Wenn sein Arbeitgeber nicht möchte, dass er aussagt.",
+    "Wenn er an dem Tag keine Zeit hat.",
+    "Bei Fragen, deren Beantwortung ihn selbst der Gefahr der Strafverfolgung aussetzen würde."
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explain": "Angehörige wie Ehegatten haben ein Zeugnisverweigerungsrecht. Außerdem darf jeder Zeuge die Auskunft auf Fragen verweigern, mit denen er sich selbst belasten würde.",
+   "ref": "§§ 52, 55 StPO"
+  },
+  {
+   "id": "A4-064",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter entdeckt bei einem Rundgang einen Einbruch; ein Kollege liegt verletzt am Boden. Was hat Vorrang?",
+   "options": [
+    "Die Spuren fotografieren, bevor jemand etwas verändert.",
+    "Die Hilfe für den Verletzten und das Absetzen eines Notrufs.",
+    "Den Täter allein verfolgen.",
+    "Den Schaden für die Versicherung aufschreiben."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Menschenleben gehen immer vor. Erst Erste Hilfe und Notruf, dann – soweit möglich – Tatortsicherung.",
+   "ref": "§ 323c StGB"
+  },
+  {
+   "id": "A4-065",
+   "type": "multi",
+   "q": "Welche Maßnahmen gehören zur richtigen Sicherung eines Tatortes bis zum Eintreffen der Polizei?",
+   "options": [
+    "Den Tatort absperren und Unbefugte fernhalten.",
+    "Spuren abwischen und aufräumen, damit der Kunde keinen schlechten Eindruck bekommt.",
+    "Zeugen bitten zu bleiben bzw. ihre Personalien notieren.",
+    "Gefundene Beweismittel einsammeln und mit nach Hause nehmen."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Am Tatort soll nichts verändert werden. Absperren und Zeugen festhalten bzw. notieren hilft der Polizei bei der Aufklärung.",
+   "ref": ""
+  },
+  {
+   "id": "A4-066",
+   "type": "multi",
+   "q": "Was gehört in einen sachlichen Bericht über einen Vorfall, der später als Beweismittel dienen kann?",
+   "options": [
+    "Datum, Uhrzeit und Ort des Vorfalls",
+    "Beteiligte Personen und Zeugen sowie die beobachteten Handlungen",
+    "Persönliche Vermutungen über den Charakter der Beteiligten",
+    "Gerüchte, die von anderen Kollegen erzählt wurden"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explain": "Ein Bericht soll zeitnah, sachlich und vollständig sein (Wer? Was? Wann? Wo? Wie?). Vermutungen und Gerüchte gehören nicht hinein oder müssen deutlich gekennzeichnet werden.",
+   "ref": ""
+  },
+  {
+   "id": "A4-067",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter findet am Tatort eines Einbruchs ein Werkzeug, das der Täter vermutlich zurückgelassen hat. Wie sollte er sich verhalten?",
+   "options": [
+    "Das Werkzeug möglichst nicht berühren, liegen lassen und den Fundort der Polizei zeigen.",
+    "Das Werkzeug mit bloßen Händen aufheben und in den Müll werfen.",
+    "Das Werkzeug reinigen, damit es nicht verloren geht.",
+    "Das Werkzeug behalten, weil der Täter es aufgegeben hat."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Auf Werkzeugen können sich Fingerabdrücke oder DNA-Spuren befinden. Beweismittel sollen unverändert an ihrem Platz bleiben, bis die Polizei sie sichert.",
+   "ref": ""
+  },
+  {
+   "id": "A4-068",
+   "type": "single",
+   "q": "Wozu berechtigt eine Waffenbesitzkarte und wozu ein Waffenschein?",
+   "options": [
+    "Die Waffenbesitzkarte berechtigt zum Führen, der Waffenschein zum Erwerb.",
+    "Beide berechtigen zu genau denselben Tätigkeiten.",
+    "Der Waffenschein ist nur für Jäger vorgesehen.",
+    "Die Waffenbesitzkarte berechtigt zu Erwerb und Besitz der eingetragenen Schusswaffen, der Waffenschein zum Führen."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Für Erwerb und Besitz einer erlaubnispflichtigen Schusswaffe braucht man eine Waffenbesitzkarte, für das Führen zusätzlich einen Waffenschein.",
+   "ref": "§ 10 Abs. 1 und 4 WaffG"
+  },
+  {
+   "id": "A4-069",
+   "type": "single",
+   "q": "Was bedeutet „Führen“ einer Waffe im Sinne des Waffengesetzes?",
+   "options": [
+    "Die Waffe in einem Waffenschrank aufbewahren.",
+    "Die Waffe bei einem Händler kaufen.",
+    "Die tatsächliche Gewalt über die Waffe außerhalb der eigenen Wohnung, der eigenen Geschäftsräume, des eigenen befriedeten Besitztums oder einer Schießstätte ausüben.",
+    "Die Waffe reinigen."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Wer eine Waffe außerhalb der genannten eigenen Bereiche bei sich hat und darüber verfügen kann, führt sie.",
+   "ref": "Anlage 1 Abschnitt 2 Nr. 4 WaffG"
+  },
+  {
+   "id": "A4-070",
+   "type": "multi",
+   "q": "Welche Gegenstände sind Waffen im Sinne des § 1 Abs. 2 WaffG?",
+   "options": [
+    "Ein normales Küchenmesser im Haushalt",
+    "Ein Regenschirm",
+    "Schusswaffen",
+    "Tragbare Gegenstände, die ihrem Wesen nach dazu bestimmt sind, die Angriffs- oder Abwehrfähigkeit von Menschen zu beseitigen oder herabzusetzen, z. B. Schlagringe"
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explain": "Waffen sind Schusswaffen und ihnen gleichgestellte Gegenstände sowie tragbare Gegenstände, die ihrem Wesen nach zum Angriff oder zur Abwehr bestimmt sind. Alltagsgegenstände sind keine Waffen im Sinne des WaffG.",
+   "ref": "§ 1 Abs. 2 WaffG"
+  },
+  {
+   "id": "A4-071",
+   "type": "multi",
+   "q": "Welche Voraussetzungen gehören zu den allgemeinen Voraussetzungen für eine waffenrechtliche Erlaubnis nach § 4 WaffG?",
+   "options": [
+    "Besitz eines Führerscheins",
+    "Vollendung des 18. Lebensjahres",
+    "Mitgliedschaft in einem Sicherheitsunternehmen",
+    "Zuverlässigkeit und persönliche Eignung"
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Eine Erlaubnis setzt u. a. Volljährigkeit, Zuverlässigkeit, persönliche Eignung, Sachkunde und ein Bedürfnis voraus.",
+   "ref": "§ 4 Abs. 1 WaffG"
+  },
+  {
+   "id": "A4-072",
+   "type": "single",
+   "q": "Wann wird bei einem Bewachungsunternehmer ein Bedürfnis für Erwerb, Besitz und Führen von Schusswaffen anerkannt?",
+   "options": [
+    "Immer, sobald er eine Erlaubnis nach § 34a GewO hat.",
+    "Wenn er glaubhaft macht, dass er Bewachungsaufträge wahrnimmt, die aus Gründen der Sicherung einer gefährdeten Person oder eines gefährdeten Objekts Schusswaffen erfordern.",
+    "Wenn seine Mitarbeiter sich nachts unsicher fühlen.",
+    "Wenn er mehr als zehn Mitarbeiter beschäftigt."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Die Bewacher-Erlaubnis allein genügt nicht. Ein Bedürfnis besteht nur, wenn konkrete Aufträge wegen einer Gefährdung Schusswaffen erfordern.",
+   "ref": "§ 28 Abs. 1 WaffG"
+  },
+  {
+   "id": "A4-073",
+   "type": "multi",
+   "q": "Welche Aussagen zum Führen von Schusswaffen durch Wachpersonen eines Bewachungsunternehmens sind richtig?",
+   "options": [
+    "Jede Wachperson darf nach der Unterrichtung automatisch eine Schusswaffe führen.",
+    "Wachpersonen, die Schusswaffen des Unternehmers führen sollen, sind der Behörde vorher zu benennen; die Überlassung ist erst nach Zustimmung der Behörde zulässig.",
+    "Die Schusswaffen dürfen nur bei der tatsächlichen Durchführung eines konkreten Auftrags geführt werden.",
+    "Die Wachperson darf die Dienstwaffe auch in der Freizeit führen."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Wachpersonen brauchen die Zustimmung der Behörde und dürfen die Waffe nur im Rahmen eines konkreten Auftrags führen.",
+   "ref": "§ 28 Abs. 3 WaffG"
+  },
+  {
+   "id": "A4-074",
+   "type": "single",
+   "q": "Was gilt nach § 42 WaffG für das Führen von Waffen bei öffentlichen Veranstaltungen wie Volksfesten, Sportveranstaltungen oder Märkten?",
+   "options": [
+    "Waffen dürfen dort grundsätzlich nicht geführt werden; Ausnahmen bedürfen in der Regel einer Zulassung durch die zuständige Behörde.",
+    "Mit einem Waffenschein ist das Führen dort immer erlaubt.",
+    "Das Verbot gilt nur für Besucher unter 18 Jahren.",
+    "Das Führen ist erlaubt, wenn der Veranstalter zustimmt."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Bei öffentlichen Veranstaltungen ist das Führen von Waffen grundsätzlich verboten, seit Ende 2024 auch das Führen von Messern. Die zuständige Behörde kann Ausnahmen zulassen, z. B. für Bewachungspersonal, das auf Waffen nicht verzichten kann.",
+   "ref": "§ 42 Abs. 1 und 2 WaffG"
+  },
+  {
+   "id": "A4-075",
+   "type": "multi",
+   "q": "Wofür benötigt man den sogenannten „kleinen Waffenschein“?",
+   "options": [
+    "Für das Führen einer Schreckschusswaffe mit PTB-Zulassungszeichen",
+    "Für den Kauf einer Schreckschusswaffe",
+    "Für das Führen einer scharfen Pistole",
+    "Für das Führen einer Reizstoffwaffe (z. B. Reizstoffpistole) mit PTB-Zulassungszeichen"
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explain": "Der kleine Waffenschein berechtigt zum Führen von Schreckschuss-, Reizstoff- und Signalwaffen mit Zulassungszeichen. Für den Kauf ist er nicht nötig, für scharfe Waffen reicht er nicht.",
+   "ref": "§ 10 Abs. 4 WaffG"
+  },
+  {
+   "id": "A4-076",
+   "type": "multi",
+   "q": "Welche Aussagen zu Schreckschusswaffen mit PTB-Zulassungszeichen sind richtig?",
+   "options": [
+    "Erwerb und Besitz sind ab 18 Jahren ohne waffenrechtliche Erlaubnis möglich.",
+    "Für den Kauf ist immer ein großer Waffenschein nötig.",
+    "Das Schießen in der Öffentlichkeit ist grundsätzlich verboten.",
+    "Sie dürfen schon ab 16 Jahren in der Öffentlichkeit geführt werden."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Erwerb und Besitz sind ab 18 erlaubnisfrei, für das Führen braucht man den kleinen Waffenschein. Schießen außerhalb von Schießstätten erfordert grundsätzlich eine Schießerlaubnis; Notwehr bleibt unberührt.",
+   "ref": "§ 2 Abs. 1, § 10 Abs. 4 und 5 WaffG"
+  },
+  {
+   "id": "A4-077",
+   "type": "single",
+   "q": "Ein Bekannter bietet einem Sicherheitsmitarbeiter einen Schlagring „für den Nachtdienst“ an. Was gilt?",
+   "options": [
+    "Ein Schlagring ist mit kleinem Waffenschein erlaubt.",
+    "Ein Schlagring ist erlaubt, solange er nur im Dienst getragen wird.",
+    "Ein Schlagring ist keine Waffe im Sinne des WaffG.",
+    "Ein Schlagring ist ein verbotener Gegenstand; schon Erwerb und Besitz sind verboten."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Schlagringe gehören zu den verbotenen Waffen nach Anlage 2 zum WaffG. Der Umgang damit ist verboten.",
+   "ref": "§ 2 Abs. 3 WaffG i. V. m. Anlage 2 Abschnitt 1 WaffG"
+  },
+  {
+   "id": "A4-078",
+   "type": "multi",
+   "q": "Welche der folgenden Gegenstände sind nach dem Waffengesetz verbotene Waffen?",
+   "options": [
+    "Butterflymesser",
+    "Wurfstern",
+    "Taschenlampe",
+    "Kugelschreiber"
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "explain": "Butterflymesser und Wurfsterne sind in Anlage 2 Abschnitt 1 zum WaffG als verbotene Waffen aufgeführt. Taschenlampen und Kugelschreiber sind Alltagsgegenstände.",
+   "ref": "Anlage 2 Abschnitt 1 WaffG"
+  },
+  {
+   "id": "A4-079",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter trägt privat ein als „Tierabwehrspray“ verkauftes Pfefferspray bei sich. Was gilt für den Einsatz gegen Menschen?",
+   "options": [
+    "Er darf es vorsorglich gegen jede aufdringliche Person einsetzen.",
+    "Der Einsatz gegen Menschen ist immer straflos, weil es sich um ein freies Produkt handelt.",
+    "Der Einsatz gegen Menschen kann allenfalls in einer Notwehr- oder Nothilfelage gerechtfertigt sein und muss dann erforderlich sein.",
+    "Nur die Polizei darf solche Sprays besitzen."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Ein Tierabwehrspray ist zur Abwehr von Tieren bestimmt. Wird es gegen Menschen eingesetzt, ist das eine Körperverletzung, die nur bei Notwehr oder Nothilfe gerechtfertigt sein kann.",
+   "ref": "§§ 32, 223, 224 StGB"
+  },
+  {
+   "id": "A4-080",
+   "type": "single",
+   "q": "Ein bewaffneter Werttransportbegleiter mit behördlicher Zustimmung wird angegriffen. Auf welcher Rechtsgrundlage darf er die Schusswaffe gegen einen Menschen einsetzen?",
+   "options": [
+    "Auf Grund seines Waffenscheins darf er jederzeit schießen.",
+    "Nur im Rahmen der Jedermannrechte, insbesondere bei Notwehr oder Nothilfe, und nur als letztes Mittel.",
+    "Nach den Vorschriften für den polizeilichen Schusswaffengebrauch.",
+    "Immer dann, wenn ein Täter flieht."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Private Sicherheitskräfte haben keine polizeilichen Befugnisse. Der Schusswaffengebrauch gegen Menschen ist nur in Notwehr oder Nothilfe und nur als äußerstes, erforderliches Mittel zulässig.",
+   "ref": "§ 32 StGB, § 34a Abs. 5 GewO"
+  }
+ ]
 }
