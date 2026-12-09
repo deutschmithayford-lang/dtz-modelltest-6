@@ -61,7 +61,7 @@
       },
       {
         "heading": "Videoüberwachung öffentlich zugänglicher Räume",
-        "text": "§ 4 BDSG regelt die Videoüberwachung öffentlich zugänglicher Räume (z. B. Verkaufsräume, Bahnhofshallen, Eingangsbereiche). Sie ist nur zulässig, soweit sie erforderlich ist, zum Beispiel zur Wahrnehmung des Hausrechts oder berechtigter Interessen für konkret festgelegte Zwecke, und keine schutzwürdigen Interessen der Betroffenen überwiegen. Für private Stellen ist nach der Rechtsprechung vor allem Art. 6 Abs. 1 lit. f DSGVO die Rechtsgrundlage; die Prüfung ist inhaltlich ähnlich.\n\nDie Überwachung und der Name und die Kontaktdaten des Verantwortlichen müssen zum frühestmöglichen Zeitpunkt erkennbar sein, z. B. durch ein Hinweisschild vor dem überwachten Bereich. Die Daten sind unverzüglich zu löschen, wenn sie nicht mehr erforderlich sind. Die Aufsichtsbehörden nennen als Richtwert in der Regel 72 Stunden. Bilder eines Vorfalls dürfen zur Beweissicherung und Strafverfolgung länger gespeichert und an die Polizei gegeben werden.\n\nTabu sind Toiletten, Umkleiden und andere Intimbereiche. Tonaufnahmen von nichtöffentlich gesprochenen Worten sind strafbar (§ 201 StGB). Öffentliche Straßen und Gehwege dürfen Private grundsätzlich nicht überwachen. Monitore so aufstellen, dass Unbefugte nichts sehen.",
+        "text": "§ 4 BDSG regelt die Videoüberwachung öffentlich zugänglicher Räume (z. B. Verkaufsräume, Bahnhofshallen, Eingangsbereiche). Sie ist nur zulässig, soweit sie erforderlich ist, zum Beispiel zur Wahrnehmung des Hausrechts oder berechtigter Interessen für konkret festgelegte Zwecke, und keine schutzwürdigen Interessen der Betroffenen überwiegen. Wichtig: Nach dem Bundesverwaltungsgericht (Urteil vom 27.03.2019, 6 C 2.18) richtet sich die Videoüberwachung durch private Betreiber nicht nach § 4 Abs. 1 BDSG, sondern nach Art. 6 Abs. 1 lit. f DSGVO (berechtigte Interessen). Die Abwägung ist inhaltlich ähnlich; § 4 BDSG gilt vor allem für öffentliche Stellen.\n\nDie Überwachung und der Name und die Kontaktdaten des Verantwortlichen müssen zum frühestmöglichen Zeitpunkt erkennbar sein, z. B. durch ein Hinweisschild vor dem überwachten Bereich (§ 4 Abs. 2 BDSG; für private Betreiber Art. 13 DSGVO, dann u. a. auch mit Zweck, Rechtsgrundlage und Speicherdauer). Die Daten sind unverzüglich zu löschen, wenn sie nicht mehr erforderlich sind. Die Aufsichtsbehörden nennen als Richtwert in der Regel 72 Stunden. Bilder eines Vorfalls dürfen zur Beweissicherung und Strafverfolgung länger gespeichert und an die Polizei gegeben werden.\n\nTabu sind Toiletten, Umkleiden und andere Intimbereiche. Tonaufnahmen von nichtöffentlich gesprochenen Worten sind strafbar (§ 201 StGB). Öffentliche Straßen und Gehwege dürfen Private grundsätzlich nicht überwachen. Monitore so aufstellen, dass Unbefugte nichts sehen.",
         "bullets": [
           "Nur wenn erforderlich und keine überwiegenden Interessen der Betroffenen",
           "Hinweisschild: Überwachung erkennbar machen, Verantwortlicher mit Kontaktdaten",
@@ -69,7 +69,7 @@
           "Keine Kameras in Toiletten und Umkleiden, keine Tonaufzeichnung",
           "Vorfallsaufnahmen dürfen zur Strafverfolgung an die Polizei"
         ],
-        "law": "§ 4 BDSG; Art. 6 Abs. 1 lit. f, Art. 13 DSGVO; § 201 StGB"
+        "law": "§ 4 BDSG; Art. 6 Abs. 1 lit. f, Art. 13 DSGVO; § 201 StGB; BVerwG, Urteil vom 27.03.2019 – 6 C 2.18"
       },
       {
         "heading": "Datenpannen",
@@ -91,7 +91,7 @@
           "Übermittlung an Polizei zur Strafverfolgung zulässig",
           "Pflicht gilt auch nach Ende der Beschäftigung"
         ],
-        "law": "Art. 29, 32 Abs. 4 DSGVO; § 24 BDSG"
+        "law": "Art. 29, 32 Abs. 4 DSGVO; § 24 BDSG; § 17 Abs. 3 BewachV"
       },
       {
         "heading": "Besucherlisten und Ausweiskontrollen",
@@ -476,7 +476,7 @@
       "correct": [
         0
       ],
-      "explain": "§ 4 BDSG enthält Regeln zur Videoüberwachung öffentlich zugänglicher Räume.",
+      "explain": "§ 4 BDSG enthält Regeln zur Videoüberwachung öffentlich zugänglicher Räume. Für private Betreiber ist nach dem Bundesverwaltungsgericht (2019) allerdings Art. 6 Abs. 1 lit. f DSGVO die maßgebliche Rechtsgrundlage.",
       "ref": "§ 4 BDSG"
     },
     {
@@ -493,8 +493,8 @@
         0,
         1
       ],
-      "explain": "§ 4 Abs. 1 BDSG nennt unter anderem das Hausrecht und berechtigte Interessen für konkret festgelegte Zwecke. Die Interessen der Betroffenen dürfen nicht überwiegen.",
-      "ref": "§ 4 Abs. 1 BDSG"
+      "explain": "§ 4 Abs. 1 BDSG nennt unter anderem das Hausrecht und berechtigte Interessen für konkret festgelegte Zwecke. Die Interessen der Betroffenen dürfen nicht überwiegen. Für private Betreiber prüft man dasselbe nach Art. 6 Abs. 1 lit. f DSGVO (BVerwG 2019).",
+      "ref": "§ 4 Abs. 1 BDSG; Art. 6 Abs. 1 lit. f DSGVO"
     },
     {
       "id": "A2-021",
@@ -510,7 +510,7 @@
         0,
         3
       ],
-      "explain": "Nach § 4 Abs. 2 BDSG sind der Umstand der Beobachtung sowie Name und Kontaktdaten des Verantwortlichen erkennbar zu machen.",
+      "explain": "Nach § 4 Abs. 2 BDSG sind der Umstand der Beobachtung sowie Name und Kontaktdaten des Verantwortlichen erkennbar zu machen. Private Betreiber müssen nach Art. 13 DSGVO zusätzlich u. a. Zwecke, Rechtsgrundlage und Speicherdauer angeben.",
       "ref": "§ 4 Abs. 2 BDSG; Art. 13 DSGVO"
     },
     {
@@ -559,7 +559,7 @@
         2
       ],
       "explain": "Die Aufsichtsbehörden halten in der Regel eine Speicherung von bis zu 72 Stunden für ausreichend. Längere Fristen müssen besonders begründet werden.",
-      "ref": "§ 4 Abs. 5 BDSG; Orientierungshilfe der Datenschutzkonferenz"
+      "ref": "Art. 5 Abs. 1 lit. e, Art. 17 DSGVO; § 4 Abs. 5 BDSG; Orientierungshilfe Videoüberwachung der Datenschutzkonferenz"
     },
     {
       "id": "A2-025",
@@ -575,7 +575,7 @@
         0
       ],
       "explain": "Zur Verfolgung von Straftaten dürfen Aufnahmen weiterverarbeitet und an die Strafverfolgungsbehörden übermittelt werden.",
-      "ref": "§ 4 Abs. 3 BDSG; § 24 BDSG"
+      "ref": "Art. 6 Abs. 1 lit. f DSGVO; § 4 Abs. 3 BDSG; § 24 Abs. 1 Nr. 1 BDSG"
     },
     {
       "id": "A2-026",
@@ -691,7 +691,7 @@
         3
       ],
       "explain": "Sicherheitsmitarbeiter sind zur Verschwiegenheit verpflichtet. Presseanfragen beantwortet nur die zuständige Stelle.",
-      "ref": "Art. 29 DSGVO; BewachV"
+      "ref": "Art. 29 DSGVO; § 17 Abs. 3 BewachV"
     },
     {
       "id": "A2-033",
@@ -773,7 +773,7 @@
         3
       ],
       "explain": "Die Vertraulichkeit gilt gegenüber allen Unbefugten, für alle Arten von Informationen und auch nach Dienstende.",
-      "ref": "Art. 29, 32 Abs. 4 DSGVO; BewachV"
+      "ref": "Art. 29, 32 Abs. 4 DSGVO; § 17 Abs. 3 BewachV"
     },
     {
       "id": "A2-038",

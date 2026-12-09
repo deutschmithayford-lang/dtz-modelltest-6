@@ -51,7 +51,7 @@
       },
       {
         "heading": "Unterrichtung und Sachkundeprüfung",
-        "text": "Wachpersonen brauchen mindestens den Unterrichtungsnachweis der IHK. Die Unterrichtung dauert 40 Unterrichtseinheiten zu je 45 Minuten. Sie endet ohne Prüfung mit einer Bescheinigung der IHK.\n\nFür bestimmte Tätigkeiten ist die Sachkundeprüfung vor der IHK nötig (§ 34a Abs. 1a Satz 2 GewO): Kontrollgänge im öffentlichen Verkehrsraum oder in Hausrechtsbereichen mit tatsächlich öffentlichem Verkehr (z. B. Einkaufszentrum, Fußgängerzone), Schutz vor Ladendieben (Ladendetektiv), Bewachung im Einlassbereich von gastgewerblichen Diskotheken, Bewachung von Flüchtlings- und Asylunterkünften in leitender Funktion und Bewachung von zugangsgeschützten Großveranstaltungen in leitender Funktion.\n\nDie Sachkundeprüfung hat einen schriftlichen und einen mündlichen Teil. Zur mündlichen Prüfung wird nur zugelassen, wer den schriftlichen Teil bestanden hat. Wer die Sachkundeprüfung bestanden hat, braucht keine Unterrichtung mehr. Bestimmte Abschlüsse werden anerkannt, z. B. Fachkraft für Schutz und Sicherheit oder Geprüfte Schutz- und Sicherheitskraft.",
+        "text": "Wachpersonen brauchen mindestens den Unterrichtungsnachweis der IHK. Die Unterrichtung dauert 40 Unterrichtseinheiten zu je 45 Minuten. Sie endet ohne Prüfung mit einer Bescheinigung der IHK.\n\nFür bestimmte Tätigkeiten ist die Sachkundeprüfung vor der IHK nötig (§ 34a Abs. 1a Satz 2 GewO): Kontrollgänge im öffentlichen Verkehrsraum oder in Hausrechtsbereichen mit tatsächlich öffentlichem Verkehr (z. B. Einkaufszentrum, Fußgängerzone), Schutz vor Ladendieben (Ladendetektiv), Bewachung im Einlassbereich von gastgewerblichen Diskotheken, Bewachung von Flüchtlings- und Asylunterkünften in leitender Funktion und Bewachung von zugangsgeschützten Großveranstaltungen in leitender Funktion.\n\nDie Sachkundeprüfung hat einen schriftlichen und einen mündlichen Teil. Zur mündlichen Prüfung wird nur zugelassen, wer den schriftlichen Teil bestanden hat. Wer die Sachkundeprüfung bestanden hat, braucht keine Unterrichtung mehr. Bestimmte Abschlüsse werden anstelle von Unterrichtung bzw. Sachkundeprüfung anerkannt, z. B. Fachkraft für Schutz und Sicherheit oder Geprüfte Schutz- und Sicherheitskraft (§§ 8, 12 BewachV).",
         "bullets": [
           "Unterrichtung: 40 Unterrichtseinheiten, keine Prüfung, Bescheinigung der IHK",
           "Sachkundeprüfung: schriftlich und mündlich, bei der IHK",
@@ -59,40 +59,40 @@
           "Nur in leitender Funktion: Flüchtlingsunterkünfte, zugangsgeschützte Großveranstaltungen",
           "Für Objektschutz auf nicht öffentlich zugänglichem Gelände reicht die Unterrichtung"
         ],
-        "law": "§ 34a Abs. 1a GewO; BewachV"
+        "law": "§ 34a Abs. 1a GewO; §§ 4 bis 12 BewachV"
       },
       {
         "heading": "Zuverlässigkeit und Bewacherregister",
-        "text": "Gewerbetreibende und Wachpersonen müssen zuverlässig sein. Unzuverlässig ist in der Regel, wer Mitglied in einem verbotenen Verein oder einer verbotenen Partei ist oder wer in den letzten fünf Jahren rechtskräftig wegen eines Verbrechens oder bestimmter Vergehen (z. B. gegen Leben, Gesundheit, Freiheit, Eigentum) verurteilt wurde.\n\nDie Behörde holt dafür unter anderem eine unbeschränkte Auskunft aus dem Bundeszentralregister, eine Stellungnahme der Polizei und eine Abfrage bei der Verfassungsschutzbehörde ein. Die Zuverlässigkeit wird regelmäßig, spätestens nach fünf Jahren, erneut geprüft.\n\nDas Bewacherregister ist ein bundesweites elektronisches Register mit Daten über Bewachungsgewerbetreibende und Wachpersonen (§ 11b GewO). Der Gewerbetreibende muss jede Wachperson vor ihrer Beschäftigung über das Register melden. Wer von der Behörde als unzuverlässig eingestuft wird, darf nicht mit Bewachungsaufgaben beschäftigt werden.",
+        "text": "Gewerbetreibende und Wachpersonen müssen zuverlässig sein. Unzuverlässig ist in der Regel, wer Mitglied in einem verbotenen Verein oder einer verbotenen Partei ist oder wer in den letzten fünf Jahren wegen eines Verbrechens oder bestimmter Vergehen (z. B. gegen Leben, Gesundheit, Freiheit, Eigentum) rechtskräftig zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 90 Tagessätzen oder mehrfach zu einer geringeren Geldstrafe verurteilt wurde. Die Regelvermutung kann im Einzelfall widerlegt werden.\n\nDie Behörde holt dafür unter anderem eine unbeschränkte Auskunft aus dem Bundeszentralregister, eine Stellungnahme der Polizei und eine Abfrage bei der Verfassungsschutzbehörde ein. Die Zuverlässigkeit wird regelmäßig, spätestens nach fünf Jahren, erneut geprüft.\n\nDas Bewacherregister ist ein bundesweites elektronisches Register mit Daten über Bewachungsgewerbetreibende und Wachpersonen (§ 11b GewO). Registerbehörde ist heute das Statistische Bundesamt (früher das Bundesamt für Wirtschaft und Ausfuhrkontrolle). Der Gewerbetreibende muss jede Wachperson vor ihrer Beschäftigung über das Register anmelden (§ 16 BewachV). Wer von der Behörde als unzuverlässig eingestuft wird, darf nicht mit Bewachungsaufgaben beschäftigt werden.",
         "bullets": [
           "Regelunzuverlässigkeit z. B. bei Verurteilung wegen Verbrechen oder Gewaltdelikten in den letzten 5 Jahren",
           "Prüfung über Bundeszentralregister, Polizei und Verfassungsschutz",
           "Erneute Prüfung spätestens nach 5 Jahren",
           "Meldung jeder Wachperson im Bewacherregister vor Beschäftigung"
         ],
-        "law": "§ 34a Abs. 1, 1a GewO; § 11b GewO"
+        "law": "§ 34a Abs. 1, 1a GewO; § 11b GewO; § 16 BewachV"
       },
       {
         "heading": "Bewachungsverordnung: Pflichten im Dienst",
-        "text": "Die Bewachungsverordnung (BewachV) regelt die Pflichten des Gewerbetreibenden und der Wachpersonen. Der Gewerbetreibende muss eine Haftpflichtversicherung abschließen. Die Mindestversicherungssumme für Personenschäden beträgt 1 Million Euro.\n\nDer Gewerbetreibende regelt den Wachdienst durch eine Dienstanweisung. Sie muss den Hinweis enthalten, dass die Wachperson nicht die Eigenschaft und Befugnisse eines Polizeibeamten oder sonstigen Behördenbediensteten hat. Waffen (z. B. Schusswaffen, Reizstoffsprühgeräte) dürfen im Dienst nur mit Zustimmung des Gewerbetreibenden geführt werden; jeder Gebrauch ist unverzüglich zu melden. Die Wachperson erhält eine Abschrift und bestätigt den Empfang schriftlich.\n\nJede Wachperson erhält einen Dienstausweis (u. a. mit Lichtbild, Name der Wachperson, Name und Anschrift des Gewerbetreibenden). Sie muss ihn im Dienst mitführen und auf Verlangen der Polizei oder der zuständigen Behörde vorzeigen. Ausweis und Dienstkleidung dürfen nicht mit amtlichen Ausweisen oder Uniformen von Polizei oder Bundeswehr verwechselbar sein. Bei Kontrollgängen im öffentlichen Verkehrsraum ist ein sichtbares Schild mit Namen oder Kennnummer und dem Namen des Gewerbetreibenden zu tragen.",
+        "text": "Die Bewachungsverordnung (BewachV) regelt die Pflichten des Gewerbetreibenden und der Wachpersonen. Der Gewerbetreibende muss eine Haftpflichtversicherung abschließen. Die Mindestversicherungssummen je Schadensereignis betragen 1 Million Euro für Personenschäden, 250.000 Euro für Sachschäden, 15.000 Euro für das Abhandenkommen bewachter Sachen und 12.500 Euro für reine Vermögensschäden (§ 14 BewachV).\n\nDer Gewerbetreibende regelt den Wachdienst durch eine Dienstanweisung (§ 17 Abs. 1 BewachV). Sie muss den Hinweis enthalten, dass die Wachperson nicht die Eigenschaft und Befugnisse eines Polizeivollzugsbeamten oder sonstigen Behördenbediensteten hat. Waffen (z. B. Schusswaffen, Reizstoffsprühgeräte) dürfen im Dienst nur mit Zustimmung des Gewerbetreibenden geführt werden; jeder Gebrauch ist unverzüglich anzuzeigen (§§ 17, 20 BewachV). Die Wachperson erhält vor Dienstbeginn einen Abdruck gegen Empfangsbescheinigung (§ 17 Abs. 2 BewachV).\n\nJede Wachperson erhält einen Dienstausweis (u. a. mit Lichtbild, Name der Wachperson, Name und Anschrift des Gewerbetreibenden). Sie muss ihn im Dienst mitführen und auf Verlangen der Polizei oder der zuständigen Behörde vorzeigen (§ 18 BewachV). Ausweis und Dienstkleidung dürfen nicht mit amtlichen Ausweisen oder Uniformen von Polizei oder Bundeswehr verwechselbar sein (§§ 18, 19 BewachV). Bei Kontrollgängen im öffentlichen Verkehrsraum oder in Hausrechtsbereichen mit tatsächlich öffentlichem Verkehr, im Einlassbereich von Diskotheken sowie bei der Bewachung von Flüchtlingsunterkünften und zugangsgeschützten Großveranstaltungen ist sichtbar ein Schild mit Namen oder Kennnummer und dem Namen des Gewerbetreibenden zu tragen (§ 18 BewachV).",
         "bullets": [
-          "Haftpflichtversicherung: mindestens 1 Mio. Euro für Personenschäden",
-          "Dienstanweisung: keine Polizeibefugnisse, Waffen nur mit Zustimmung",
-          "Dienstausweis immer mitführen, auf Verlangen der Behörden vorzeigen",
-          "Dienstkleidung nicht verwechselbar mit Polizei- oder Bundeswehruniform",
-          "Namensschild oder Kennnummer bei Kontrollgängen im öffentlichen Raum"
+          "Haftpflichtversicherung (§ 14 BewachV): 1 Mio. Euro Personenschäden, 250.000 Euro Sachschäden, 15.000 Euro Abhandenkommen bewachter Sachen, 12.500 Euro reine Vermögensschäden",
+          "Dienstanweisung (§ 17 BewachV): keine Polizeibefugnisse, Waffen nur mit Zustimmung",
+          "Dienstausweis immer mitführen, auf Verlangen der Behörden vorzeigen (§ 18 BewachV)",
+          "Dienstkleidung nicht verwechselbar mit Polizei- oder Bundeswehruniform (§ 19 BewachV)",
+          "Namensschild oder Kennnummer z. B. bei Kontrollgängen im öffentlichen Raum (§ 18 BewachV)"
         ],
-        "law": "§ 34a GewO; BewachV"
+        "law": "§ 34a GewO; §§ 14, 17 bis 20 BewachV"
       },
       {
         "heading": "Verschwiegenheit und Datenschutz im Bewachungsgewerbe",
-        "text": "Wachpersonen erfahren viel über ihre Auftraggeber: Alarmcodes, Schließpläne, Personen, Abläufe. Sie sind zur Verschwiegenheit verpflichtet. Das gilt gegenüber Freunden, Familie, Presse und in sozialen Medien und auch nach dem Ende des Arbeitsverhältnisses.\n\nDaten dürfen nur für den Zweck der Bewachung genutzt werden. Vorfälle werden im Wachbuch dokumentiert und dem Vorgesetzten gemeldet. Fotos von Sicherheitseinrichtungen oder Personen im Objekt gehören nicht ins Internet.",
+        "text": "Wachpersonen erfahren viel über ihre Auftraggeber: Alarmcodes, Schließpläne, Personen, Abläufe. Sie sind zur Verschwiegenheit verpflichtet; der Gewerbetreibende muss sie vor Dienstbeginn schriftlich verpflichten, Geschäfts- und Betriebsgeheimnisse nicht unbefugt zu offenbaren (§ 17 Abs. 3 BewachV). Das gilt gegenüber Freunden, Familie, Presse und in sozialen Medien und auch nach dem Ende des Arbeitsverhältnisses.\n\nDaten dürfen nur für den Zweck der Bewachung genutzt werden. Vorfälle werden im Wachbuch dokumentiert und dem Vorgesetzten gemeldet. Fotos von Sicherheitseinrichtungen oder Personen im Objekt gehören nicht ins Internet.",
         "bullets": [
           "Verschwiegenheit über Betriebs- und Geschäftsgeheimnisse des Auftraggebers",
           "Pflicht gilt auch nach Ende der Beschäftigung",
           "Keine Informationen in sozialen Medien"
         ],
-        "law": "BewachV; DSGVO"
+        "law": "§ 17 Abs. 3 BewachV; Art. 29, 32 Abs. 4 DSGVO"
       },
       {
         "heading": "Ordnungswidrigkeiten und Straftaten",
@@ -156,11 +156,11 @@
       },
       {
         "term": "Zuverlässigkeit",
-        "def": "Persönliche Eignung; fehlt z. B. bei Verurteilung wegen Gewalt- oder Eigentumsdelikten in den letzten fünf Jahren."
+        "def": "Persönliche Eignung; fehlt in der Regel z. B. bei bestimmten rechtskräftigen Verurteilungen (etwa wegen Gewalt- oder Eigentumsdelikten) in den letzten fünf Jahren."
       },
       {
         "term": "Bewacherregister",
-        "def": "Bundesweites elektronisches Register über Bewachungsunternehmen und Wachpersonen."
+        "def": "Bundesweites elektronisches Register über Bewachungsunternehmen und Wachpersonen (§ 11b GewO), geführt vom Statistischen Bundesamt."
       },
       {
         "term": "Dienstanweisung",
@@ -355,7 +355,7 @@
         2
       ],
       "explain": "Die Sachkundeprüfung wird vor der IHK abgelegt.",
-      "ref": "§ 34a Abs. 1a GewO; BewachV"
+      "ref": "§ 34a Abs. 1a GewO; §§ 9 bis 11 BewachV"
     },
     {
       "id": "A1-011",
@@ -371,7 +371,7 @@
         0
       ],
       "explain": "Für Wachpersonen umfasst die Unterrichtung 40 Unterrichtseinheiten.",
-      "ref": "§ 34a Abs. 1a GewO; BewachV"
+      "ref": "§ 34a Abs. 1a GewO; §§ 4 bis 7 BewachV"
     },
     {
       "id": "A1-012",
@@ -388,7 +388,7 @@
         3
       ],
       "explain": "Die Unterrichtung hat keine Prüfung. Die Sachkundeprüfung bei der IHK ist schriftlich und mündlich. Für Ladendetektive ist die Sachkundeprüfung nötig.",
-      "ref": "§ 34a Abs. 1a GewO; BewachV"
+      "ref": "§ 34a Abs. 1a GewO; § 11 BewachV"
     },
     {
       "id": "A1-013",
@@ -535,7 +535,7 @@
         0,
         2
       ],
-      "explain": "Regelunzuverlässig ist z. B., wer Mitglied in einem verbotenen Verein ist oder in den letzten fünf Jahren wegen eines Gewaltdelikts verurteilt wurde. Falschparken oder die Staatsangehörigkeit spielen keine Rolle.",
+      "explain": "Regelunzuverlässig ist z. B., wer Mitglied in einem verbotenen Verein ist oder in den letzten fünf Jahren wegen bestimmter Delikte (z. B. vorsätzliche Körperverletzung) zu einer Freiheitsstrafe oder einer erheblichen Geldstrafe verurteilt wurde. Falschparken oder die Staatsangehörigkeit spielen keine Rolle.",
       "ref": "§ 34a Abs. 1 GewO"
     },
     {
@@ -552,7 +552,7 @@
         2
       ],
       "explain": "Die Zuverlässigkeit wird regelmäßig, spätestens nach fünf Jahren, erneut überprüft.",
-      "ref": "§ 34a Abs. 1 GewO"
+      "ref": "§ 34a Abs. 1, 1a GewO"
     },
     {
       "id": "A1-023",
@@ -585,7 +585,7 @@
         0,
         1
       ],
-      "explain": "Das Bewacherregister nach § 11b GewO speichert bundesweit Daten zu Bewachungsunternehmen und Wachpersonen. Es ersetzt keine Qualifikation.",
+      "explain": "Das Bewacherregister nach § 11b GewO speichert bundesweit Daten zu Bewachungsunternehmen und Wachpersonen. Registerbehörde ist das Statistische Bundesamt, nicht die Polizei. Es ersetzt keine Qualifikation.",
       "ref": "§ 11b GewO"
     },
     {
@@ -602,7 +602,7 @@
         2
       ],
       "explain": "Wachpersonen müssen vor ihrer Beschäftigung über das Bewacherregister gemeldet werden, damit die Behörde die Zuverlässigkeit prüfen kann.",
-      "ref": "§ 11b GewO; BewachV"
+      "ref": "§ 11b GewO; § 16 BewachV"
     },
     {
       "id": "A1-026",
@@ -617,8 +617,8 @@
       "correct": [
         1
       ],
-      "explain": "Nach der BewachV muss der Gewerbetreibende den Wachdienst durch eine Dienstanweisung regeln.",
-      "ref": "BewachV (Dienstanweisung)"
+      "explain": "Nach § 17 Abs. 1 BewachV muss der Gewerbetreibende den Wachdienst durch eine Dienstanweisung regeln.",
+      "ref": "§ 17 Abs. 1 BewachV"
     },
     {
       "id": "A1-027",
@@ -634,8 +634,8 @@
         1,
         3
       ],
-      "explain": "Die Dienstanweisung muss klarstellen, dass die Wachperson keine Polizeibefugnisse hat, und das Führen von Waffen von der Zustimmung des Gewerbetreibenden abhängig machen.",
-      "ref": "BewachV (Dienstanweisung)"
+      "explain": "Die Dienstanweisung muss klarstellen, dass die Wachperson keine Befugnisse eines Polizeivollzugsbeamten hat, und das Führen von Waffen von der Zustimmung des Gewerbetreibenden abhängig machen (§ 17 Abs. 1 BewachV).",
+      "ref": "§ 17 Abs. 1 BewachV"
     },
     {
       "id": "A1-028",
@@ -650,8 +650,8 @@
       "correct": [
         0
       ],
-      "explain": "Die Wachperson bekommt eine Abschrift der Dienstanweisung und bestätigt schriftlich, dass sie sie erhalten hat.",
-      "ref": "BewachV (Dienstanweisung)"
+      "explain": "Die Wachperson bekommt vor Aufnahme der Tätigkeit einen Abdruck der Dienstanweisung und bestätigt den Empfang schriftlich (§ 17 Abs. 2 BewachV).",
+      "ref": "§ 17 Abs. 2 BewachV"
     },
     {
       "id": "A1-029",
@@ -666,8 +666,8 @@
       "correct": [
         3
       ],
-      "explain": "Nach der Dienstanweisung muss jeder Gebrauch von Waffen im Dienst unverzüglich gemeldet werden.",
-      "ref": "BewachV (Dienstanweisung)"
+      "explain": "Nach der Dienstanweisung (§ 17 Abs. 1 BewachV) muss jeder Gebrauch von Waffen im Dienst unverzüglich angezeigt werden; § 20 BewachV regelt die weitere Anzeigepflicht nach Waffengebrauch.",
+      "ref": "§§ 17 Abs. 1, 20 BewachV"
     },
     {
       "id": "A1-030",
@@ -684,7 +684,7 @@
         3
       ],
       "explain": "Der Dienstausweis enthält unter anderem Name und Lichtbild der Wachperson sowie Name und Anschrift des Gewerbetreibenden. Private Adresse oder Religion gehören nicht hinein.",
-      "ref": "BewachV (Ausweis)"
+      "ref": "§ 18 BewachV"
     },
     {
       "id": "A1-031",
@@ -701,7 +701,7 @@
         3
       ],
       "explain": "Der Dienstausweis ist im Dienst mitzuführen und Polizei bzw. zuständiger Behörde auf Verlangen vorzuzeigen.",
-      "ref": "BewachV (Ausweis)"
+      "ref": "§ 18 BewachV"
     },
     {
       "id": "A1-032",
@@ -717,7 +717,7 @@
         0
       ],
       "explain": "Ausweise dürfen nicht mit amtlichen Ausweisen verwechselt werden können. Private Wachpersonen sollen nicht wie Amtspersonen wirken.",
-      "ref": "BewachV (Ausweis)"
+      "ref": "§ 18 BewachV"
     },
     {
       "id": "A1-033",
@@ -734,7 +734,7 @@
         3
       ],
       "explain": "Dienstkleidung und Abzeichen dürfen nicht wie Uniformen oder Abzeichen von Polizei oder Bundeswehr aussehen. Sie geben keine Befugnisse.",
-      "ref": "BewachV (Dienstkleidung)"
+      "ref": "§ 19 BewachV"
     },
     {
       "id": "A1-034",
@@ -751,7 +751,7 @@
         2
       ],
       "explain": "Bei Kontrollgängen im öffentlichen Verkehrsraum muss ein Schild mit Namen oder Kennnummer und dem Namen des Unternehmens sichtbar getragen werden.",
-      "ref": "BewachV (Kennzeichnung); § 34a Abs. 1a Satz 2 Nr. 1 GewO"
+      "ref": "§ 18 BewachV; § 34a Abs. 1a Satz 2 Nr. 1 GewO"
     },
     {
       "id": "A1-035",
@@ -766,8 +766,8 @@
       "correct": [
         0
       ],
-      "explain": "Für Personenschäden schreibt die BewachV mindestens 1 Million Euro vor. 250.000 Euro ist die Mindestsumme für Sachschäden.",
-      "ref": "BewachV (Haftpflichtversicherung)"
+      "explain": "Nach § 14 BewachV beträgt die Mindestversicherungssumme für Personenschäden 1 Million Euro. Für Sachschäden sind es 250.000 Euro, für das Abhandenkommen bewachter Sachen 15.000 Euro und für reine Vermögensschäden 12.500 Euro.",
+      "ref": "§ 14 BewachV"
     },
     {
       "id": "A1-036",
@@ -783,7 +783,7 @@
         2
       ],
       "explain": "Die Haftpflichtversicherung schützt Auftraggeber und Dritte vor Schäden aus der Bewachungstätigkeit. Sie ist Voraussetzung für die Erlaubnis.",
-      "ref": "§ 34a Abs. 1 GewO; BewachV"
+      "ref": "§ 34a Abs. 1 GewO; § 14 BewachV"
     },
     {
       "id": "A1-037",
@@ -799,8 +799,8 @@
         1,
         2
       ],
-      "explain": "Die Verschwiegenheit gilt gegenüber allen Unbefugten, auch Freunden und Familie, und auch nach dem Ausscheiden aus dem Unternehmen.",
-      "ref": "BewachV"
+      "explain": "Die Wachpersonen werden schriftlich verpflichtet, Geschäfts- und Betriebsgeheimnisse auch nach ihrem Ausscheiden nicht unbefugt zu offenbaren (§ 17 Abs. 3 BewachV). Das gilt gegenüber allen Unbefugten, auch Freunden und Familie.",
+      "ref": "§ 17 Abs. 3 BewachV"
     },
     {
       "id": "A1-038",
@@ -816,7 +816,7 @@
         1
       ],
       "explain": "Informationen über Sicherheitstechnik und Streifenzeiten sind vertraulich. Sie dürfen Unbefugten nie mitgeteilt werden.",
-      "ref": "BewachV"
+      "ref": "§ 17 Abs. 3 BewachV"
     },
     {
       "id": "A1-039",
@@ -833,7 +833,7 @@
         2
       ],
       "explain": "Interne Informationen dürfen nicht an Unbefugte gelangen. Dokumentation im Wachbuch und Meldung an Vorgesetzte gehören dagegen zu den Dienstpflichten.",
-      "ref": "BewachV; DSGVO"
+      "ref": "§ 17 Abs. 3 BewachV; Art. 29, 32 Abs. 4 DSGVO"
     },
     {
       "id": "A1-040",
@@ -1062,8 +1062,8 @@
         2,
         3
       ],
-      "explain": "Die BewachV erkennt bestimmte Abschlüsse aus dem Sicherheitsbereich als Nachweis an. Führerschein oder Erste-Hilfe-Kurs gehören nicht dazu.",
-      "ref": "BewachV (anerkannte Abschlüsse)"
+      "explain": "Die BewachV erkennt bestimmte Abschlüsse aus dem Sicherheitsbereich als Nachweis an (§ 8 BewachV); ihre Inhaber brauchen keine Sachkundeprüfung (§ 12 BewachV). Führerschein oder Erste-Hilfe-Kurs gehören nicht dazu.",
+      "ref": "§§ 8, 12 BewachV"
     },
     {
       "id": "A1-054",
@@ -1291,7 +1291,7 @@
         1
       ],
       "explain": "Eine Unterrichtungseinheit dauert 45 Minuten.",
-      "ref": "BewachV"
+      "ref": "§ 34a Abs. 1a GewO; §§ 4 bis 7 BewachV"
     },
     {
       "id": "A1-068",
@@ -1307,7 +1307,7 @@
         1
       ],
       "explain": "Die mündliche Prüfung setzt das Bestehen des schriftlichen Teils voraus.",
-      "ref": "BewachV"
+      "ref": "§ 11 BewachV"
     },
     {
       "id": "A1-069",
@@ -1323,7 +1323,7 @@
         2
       ],
       "explain": "Der Dienstausweis ist im Dienst mitzuführen. Der Arbeitgeber stellt ihn aus und muss vom Verlust erfahren, damit Missbrauch verhindert wird.",
-      "ref": "BewachV (Ausweis)"
+      "ref": "§ 18 BewachV"
     },
     {
       "id": "A1-070",
@@ -1356,7 +1356,7 @@
         3
       ],
       "explain": "Der Gewerbetreibende darf nur zuverlässiges und qualifiziertes Personal einsetzen und muss es vorher im Bewacherregister melden.",
-      "ref": "§ 34a Abs. 1a GewO; § 11b GewO"
+      "ref": "§ 34a Abs. 1a GewO; § 11b GewO; § 16 BewachV"
     },
     {
       "id": "A1-072",
@@ -1372,7 +1372,7 @@
         1
       ],
       "explain": "Nach der BewachV muss die Dienstanweisung bestimmen, dass Waffen wie Reizstoffsprühgeräte im Dienst nur mit Zustimmung des Gewerbetreibenden geführt werden.",
-      "ref": "BewachV (Dienstanweisung)"
+      "ref": "§ 17 Abs. 1 BewachV"
     },
     {
       "id": "A1-073",
@@ -1470,7 +1470,7 @@
         3
       ],
       "explain": "Die Sachkundeprüfung umfasst unter anderem Recht der öffentlichen Sicherheit und Ordnung, Datenschutzrecht, BGB, Strafrecht, UVV, Umgang mit Menschen und Sicherheitstechnik.",
-      "ref": "§ 34a Abs. 1a GewO; BewachV"
+      "ref": "§ 34a Abs. 1a GewO; § 9 BewachV"
     },
     {
       "id": "A1-079",
