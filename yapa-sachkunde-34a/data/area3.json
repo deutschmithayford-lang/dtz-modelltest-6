@@ -1,1188 +1,1188 @@
 {
-  "area": 3,
-  "title": "Bürgerliches Gesetzbuch",
-  "learn": {
-    "intro": "Das Bürgerliche Gesetzbuch (BGB) regelt die Rechtsbeziehungen zwischen Privatpersonen. Für Sicherheitsmitarbeiter sind vor allem Besitz und Eigentum, die zivilrechtlichen Notrechte (Notwehr, Notstand, Selbsthilfe, Besitzwehr), das Hausrecht und die Haftung für Schäden wichtig. Diese Rechte gelten für jeden Menschen und geben keine hoheitlichen Befugnisse.",
-    "sections": [
-      {
-        "heading": "Rechtsfähigkeit und Geschäftsfähigkeit",
-        "text": "Rechtsfähigkeit bedeutet, Träger von Rechten und Pflichten zu sein. Sie beginnt beim Menschen mit der Vollendung der Geburt.\n\nGeschäftsfähigkeit ist die Fähigkeit, wirksam Rechtsgeschäfte (z. B. Verträge) abzuschließen. Kinder unter 7 Jahren sind geschäftsunfähig. Minderjährige von 7 bis unter 18 Jahren sind beschränkt geschäftsfähig: Sie brauchen für Geschäfte, die ihnen nicht nur einen rechtlichen Vorteil bringen, grundsätzlich die Zustimmung der Eltern. Ausnahme ist der sogenannte Taschengeldparagraph. Mit 18 Jahren tritt die Volljährigkeit und damit die volle Geschäftsfähigkeit ein.\n\nDeliktsfähigkeit ist die Verantwortlichkeit für Schäden. Kinder unter 7 Jahren sind für einen Schaden, den sie einem anderen zufügen, nicht verantwortlich.",
-        "bullets": [
-          "Rechtsfähigkeit: ab Vollendung der Geburt (§ 1 BGB)",
-          "Geschäftsunfähig: unter 7 Jahren (§ 104 BGB)",
-          "Beschränkt geschäftsfähig: 7 bis unter 18 Jahre (§ 106 BGB)",
-          "Volljährig mit 18 Jahren (§ 2 BGB)",
-          "Taschengeldparagraph (§ 110 BGB)",
-          "Kinder unter 7 Jahren sind nicht deliktsfähig (§ 828 Abs. 1 BGB)"
-        ],
-        "law": "§§ 1, 2, 104, 106, 107, 110, 828 BGB"
-      },
-      {
-        "heading": "Besitz, Eigentum und Besitzdiener",
-        "text": "Besitz ist die tatsächliche Gewalt über eine Sache (wer die Sache hat). Eigentum ist die rechtliche Herrschaft über eine Sache (wem die Sache gehört). Der Eigentümer kann mit der Sache nach Belieben verfahren und andere von jeder Einwirkung ausschließen, soweit nicht das Gesetz oder Rechte Dritter entgegenstehen.\n\nBesitzer und Eigentümer können verschiedene Personen sein: Wer ein Fahrrad leiht, ist Besitzer, der Verleiher bleibt Eigentümer. Auch ein Dieb ist Besitzer, er wird aber nicht Eigentümer.\n\nBesitzdiener ist, wer die tatsächliche Gewalt für einen anderen in dessen Haushalt, in dessen Erwerbsgeschäft oder in einem ähnlichen Verhältnis nach dessen Weisungen ausübt. Besitzer ist dann nur der andere. Sicherheitsmitarbeiter sind in Bezug auf Sachen des Arbeitgebers (z. B. Funkgerät, Dienstschlüssel) in der Regel Besitzdiener. Der Besitzdiener darf die Rechte aus § 859 BGB für den Besitzer ausüben (§ 860 BGB).",
-        "bullets": [
-          "Besitz = tatsächliche Gewalt (§ 854 BGB)",
-          "Eigentum = rechtliche Herrschaft (§ 903 BGB)",
-          "Ein Dieb ist Besitzer, aber nicht Eigentümer",
-          "Besitzdiener handelt nach Weisungen, ist selbst kein Besitzer (§ 855 BGB)",
-          "Besitzdiener darf Besitzwehr und Besitzkehr ausüben (§ 860 BGB)"
-        ],
-        "law": "§§ 854, 855, 860, 903 BGB"
-      },
-      {
-        "heading": "Verbotene Eigenmacht, Besitzwehr und Besitzkehr",
-        "text": "Verbotene Eigenmacht begeht, wer dem Besitzer ohne dessen Willen den Besitz entzieht oder ihn im Besitz stört, wenn das Gesetz dies nicht erlaubt (§ 858 BGB).\n\nBesitzwehr: Der Besitzer darf sich verbotener Eigenmacht mit Gewalt erwehren (§ 859 Abs. 1 BGB), also einen laufenden Angriff auf seinen Besitz abwehren.\n\nBesitzkehr: Wird eine bewegliche Sache weggenommen, darf der Besitzer sie dem auf frischer Tat betroffenen oder verfolgten Täter mit Gewalt wieder abnehmen (§ 859 Abs. 2 BGB). Bei einem Grundstück darf er sich sofort nach der Entziehung des Besitzes durch Entsetzung des Täters wieder bemächtigen (§ 859 Abs. 3 BGB). Die Gewalt muss immer auf das Erforderliche beschränkt bleiben.",
-        "bullets": [
-          "Besitzwehr: Abwehr während der verbotenen Eigenmacht",
-          "Besitzkehr: Zurückholen auf frischer Tat oder bei sofortiger Verfolgung",
-          "Bei Grundstücken: sofort nach der Entziehung",
-          "Nur erforderliche Gewalt"
-        ],
-        "law": "§§ 858, 859, 860 BGB"
-      },
-      {
-        "heading": "Notwehr (§ 227 BGB)",
-        "text": "Eine durch Notwehr gebotene Handlung ist nicht widerrechtlich. Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden. Die Verteidigung eines anderen nennt man Nothilfe.\n\nGegenwärtig ist ein Angriff, der unmittelbar bevorsteht, gerade stattfindet oder noch andauert. Ist der Angriff beendet (z. B. der Angreifer flieht ohne Beute und gibt auf), gibt es keine Notwehr mehr.\n\nErforderlich ist die Verteidigung, die den Angriff sicher beendet und dabei das mildeste von mehreren gleich wirksamen Mitteln ist. Eine Abwägung der Rechtsgüter wie beim Notstand findet grundsätzlich nicht statt. Die Notwehr im Strafrecht (§ 32 StGB) ist inhaltlich gleich aufgebaut.",
-        "bullets": [
-          "Gegenwärtiger, rechtswidriger Angriff",
-          "Verteidigung von sich oder einem anderen (Nothilfe)",
-          "Erforderlich: mildestes gleich wirksames Mittel",
-          "Handlung in Notwehr ist nicht widerrechtlich, daher kein Schadensersatz"
-        ],
-        "law": "§ 227 BGB, § 32 StGB"
-      },
-      {
-        "heading": "Defensivnotstand und Aggressivnotstand",
-        "text": "Defensivnotstand (§ 228 BGB): Wer eine fremde Sache beschädigt oder zerstört, um eine durch diese Sache drohende Gefahr von sich oder einem anderen abzuwenden, handelt nicht widerrechtlich, wenn die Handlung erforderlich ist und der Schaden nicht außer Verhältnis zur Gefahr steht. Die Gefahr geht also von der Sache selbst aus, zum Beispiel von einem angreifenden Hund (Tiere werden rechtlich wie Sachen behandelt, § 90a BGB). Hat der Handelnde die Gefahr verschuldet, muss er Schadensersatz leisten.\n\nAggressivnotstand (§ 904 BGB): Der Eigentümer muss die Einwirkung eines anderen auf seine Sache dulden, wenn sie zur Abwendung einer gegenwärtigen Gefahr notwendig ist und der drohende Schaden gegenüber dem Schaden an der Sache unverhältnismäßig groß ist. Hier ist die Sache unbeteiligt, zum Beispiel ein fremder Feuerlöscher, der zum Löschen eines Brandes benutzt wird. Der Eigentümer kann Ersatz des entstandenen Schadens verlangen.",
-        "bullets": [
-          "§ 228: Gefahr geht von der Sache aus (z. B. angreifender Hund)",
-          "§ 228: Schaden nicht außer Verhältnis zur Gefahr",
-          "§ 904: Sache ist an der Gefahr unbeteiligt",
-          "§ 904: drohender Schaden muss unverhältnismäßig groß sein",
-          "§ 904: Eigentümer hat Anspruch auf Schadensersatz",
-          "Notstand richtet sich gegen Sachen, nicht gegen Menschen"
-        ],
-        "law": "§§ 228, 904, 90a BGB"
-      },
-      {
-        "heading": "Selbsthilfe (§§ 229 bis 231 BGB)",
-        "text": "Selbsthilfe dient der Sicherung eines eigenen zivilrechtlichen Anspruchs, wenn staatliche (obrigkeitliche) Hilfe nicht rechtzeitig zu erlangen ist und ohne sofortiges Eingreifen die Gefahr besteht, dass der Anspruch vereitelt oder wesentlich erschwert wird.\n\nErlaubt sind dann: Wegnahme, Zerstörung oder Beschädigung einer Sache, die Festnahme des Verpflichteten, der der Flucht verdächtig ist, und die Beseitigung seines Widerstands gegen eine Handlung, die er dulden muss.\n\nDie Selbsthilfe darf nicht weiter gehen, als zur Abwendung der Gefahr erforderlich ist. Wird der Festgenommene nicht wieder freigelassen, ist beim Amtsgericht des Bezirks der persönliche Sicherheitsarrest zu beantragen und der Festgenommene unverzüglich dem Gericht vorzuführen (§ 230 Abs. 3 BGB); in der Praxis wird die Polizei verständigt. Wer irrtümlich glaubt, zur Selbsthilfe berechtigt zu sein, muss den Schaden ersetzen, auch wenn ihn kein Verschulden trifft (§ 231 BGB).",
-        "bullets": [
-          "Voraussetzung: obrigkeitliche Hilfe nicht rechtzeitig erreichbar",
-          "Gefahr, dass der Anspruch vereitelt oder wesentlich erschwert wird",
-          "Festnahme nur bei Fluchtverdacht",
-          "Nicht mehr als erforderlich (§ 230 BGB)",
-          "Irrtümliche Selbsthilfe: Schadensersatz ohne Verschulden (§ 231 BGB)"
-        ],
-        "law": "§§ 229, 230, 231 BGB"
-      },
-      {
-        "heading": "Schadensersatz und Schmerzensgeld",
-        "text": "Nach § 823 Abs. 1 BGB muss Schadensersatz leisten, wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt. Das Vermögen als solches gehört nicht zu diesen Rechtsgütern. Wer gerechtfertigt handelt (z. B. in Notwehr), handelt nicht widerrechtlich.\n\nSchadensersatz bedeutet grundsätzlich, den Zustand herzustellen, der ohne das schädigende Ereignis bestehen würde (§ 249 BGB).\n\nSchmerzensgeld ist eine billige Entschädigung in Geld für einen Schaden, der kein Vermögensschaden ist. Es kann bei Verletzung des Körpers, der Gesundheit, der Freiheit oder der sexuellen Selbstbestimmung verlangt werden (§ 253 Abs. 2 BGB). Eine rechtswidrige Festnahme kann also auch Schmerzensgeld auslösen.",
-        "bullets": [
-          "§ 823 Abs. 1: Rechtsgutverletzung, Widerrechtlichkeit, Verschulden, Schaden",
-          "Verschulden = Vorsatz oder Fahrlässigkeit",
-          "Naturalrestitution (§ 249 BGB)",
-          "Schmerzensgeld bei Körper, Gesundheit, Freiheit, sexueller Selbstbestimmung (§ 253 Abs. 2 BGB)"
-        ],
-        "law": "§§ 249, 253, 823 BGB"
-      },
-      {
-        "heading": "Haftung für Verrichtungsgehilfen (§ 831 BGB)",
-        "text": "Wer einen anderen zu einer Verrichtung bestellt (z. B. ein Bewachungsunternehmen seinen angestellten Sicherheitsmitarbeiter), haftet für den Schaden, den dieser in Ausführung der Verrichtung einem Dritten widerrechtlich zufügt.\n\nDer Geschäftsherr kann sich entlasten, wenn er bei der Auswahl des Gehilfen und, soweit er die Ausführung zu leiten hat, bei der Leitung die erforderliche Sorgfalt beachtet hat. Schäden, die der Mitarbeiter nur privat, zum Beispiel in seiner Freizeit, verursacht, fallen nicht unter § 831 BGB.\n\nDer Mitarbeiter selbst kann daneben persönlich nach § 823 BGB haften.",
-        "bullets": [
-          "Verrichtungsgehilfe: weisungsabhängig für einen anderen tätig",
-          "Haftung nur für Schäden in Ausführung der Verrichtung",
-          "Entlastung durch sorgfältige Auswahl und Leitung möglich",
-          "Daneben eigene Haftung des Mitarbeiters nach § 823 BGB"
-        ],
-        "law": "§§ 823, 831 BGB"
-      },
-      {
-        "heading": "Fundsachen (§§ 965 ff. BGB)",
-        "text": "Wer eine verlorene Sache findet und an sich nimmt, muss dies unverzüglich dem Verlierer, dem Eigentümer oder einem sonstigen Empfangsberechtigten anzeigen. Kennt er diese nicht, muss er den Fund unverzüglich der zuständigen Behörde (Fundbüro) anzeigen. Bei Sachen bis zu 10 Euro Wert ist die Anzeige bei der Behörde nicht erforderlich.\n\nDer Finder muss die Sache verwahren. Er kann einen Finderlohn verlangen: 5 Prozent vom Wert bis 500 Euro, vom Mehrwert 3 Prozent, bei Tieren 3 Prozent (§ 971 Abs. 1 BGB). Wer die Anzeigepflicht verletzt oder den Fund auf Nachfrage verheimlicht, verliert den Anspruch auf Finderlohn (§ 971 Abs. 2 BGB). Meldet sich niemand, erwirbt der Finder in der Regel nach sechs Monaten nach der Anzeige bei der Behörde das Eigentum.\n\nFunde in Räumen einer Behörde oder in Verkehrsmitteln öffentlicher Verkehrsanstalten (z. B. Bahn, Bus) müssen unverzüglich dort abgeliefert werden (§ 978 Abs. 1 BGB). Ein Finderlohn steht dem Finder dann nur zu, wenn die Sache mindestens 50 Euro wert ist; er beträgt die Hälfte des normalen Finderlohns (§ 978 Abs. 2 BGB). Im Dienst gefundene Sachen behandelt ein Sicherheitsmitarbeiter nach der Dienstanweisung.",
-        "bullets": [
-          "Anzeigepflicht unverzüglich (§ 965 BGB)",
-          "Bagatellgrenze 10 Euro für die Anzeige bei der Behörde",
-          "Verwahrungspflicht (§ 966 BGB)",
-          "Finderlohn 5 % bis 500 Euro, darüber 3 %, bei Tieren 3 % (§ 971 BGB)",
-          "Eigentumserwerb nach 6 Monaten (§ 973 BGB)",
-          "Funde in Behörden und Verkehrsmitteln abliefern (§ 978 BGB)"
-        ],
-        "law": "§§ 965 bis 978 BGB"
-      },
-      {
-        "heading": "Hausrecht und Bewachungsvertrag",
-        "text": "Das Hausrecht ergibt sich aus dem Eigentum (§§ 903, 1004 BGB) oder aus dem Besitz (§§ 858 ff. BGB). Inhaber ist zum Beispiel der Eigentümer oder der Mieter. Der Inhaber des Hausrechts entscheidet, wer ein Grundstück oder Gebäude betreten und sich dort aufhalten darf, und kann ein Hausverbot aussprechen. Er kann die Ausübung des Hausrechts auf einen Sicherheitsdienst übertragen. Bei Störungen kann der Eigentümer Beseitigung und, wenn weitere Störungen drohen, Unterlassung verlangen (§ 1004 BGB).\n\nEin Vertrag kommt durch zwei übereinstimmende Willenserklärungen zustande: Angebot und Annahme. Der Bewachungsvertrag wird zwischen dem Bewachungsunternehmen und dem Auftraggeber geschlossen. Er ist in der Regel ein Dienstvertrag (§ 611 BGB): Geschuldet wird die vereinbarte Tätigkeit, nicht ein bestimmter Erfolg. Der Sicherheitsmitarbeiter hat einen Arbeitsvertrag mit dem Bewachungsunternehmen, nicht mit dem Kunden.",
-        "bullets": [
-          "Hausrecht aus Eigentum oder Besitz",
-          "Übertragung auf Sicherheitsdienst möglich",
-          "§ 1004 BGB: Beseitigung und Unterlassung",
-          "Vertrag = Angebot + Annahme",
-          "Bewachungsvertrag = in der Regel Dienstvertrag (§ 611 BGB)",
-          "Werkvertrag (§ 631 BGB) schuldet einen Erfolg"
-        ],
-        "law": "§§ 145 ff., 611, 631, 903, 1004 BGB"
-      }
+ "area": 3,
+ "title": "Bürgerliches Gesetzbuch",
+ "learn": {
+  "intro": "Das Bürgerliche Gesetzbuch (BGB) regelt die Rechtsbeziehungen zwischen Privatpersonen. Für Sicherheitsmitarbeiter sind vor allem Besitz und Eigentum, die zivilrechtlichen Notrechte (Notwehr, Notstand, Selbsthilfe, Besitzwehr), das Hausrecht und die Haftung für Schäden wichtig. Diese Rechte gelten für jeden Menschen und geben keine hoheitlichen Befugnisse.",
+  "sections": [
+   {
+    "heading": "Rechtsfähigkeit und Geschäftsfähigkeit",
+    "text": "Rechtsfähigkeit bedeutet, Träger von Rechten und Pflichten zu sein. Sie beginnt beim Menschen mit der Vollendung der Geburt.\n\nGeschäftsfähigkeit ist die Fähigkeit, wirksam Rechtsgeschäfte (z. B. Verträge) abzuschließen. Kinder unter 7 Jahren sind geschäftsunfähig. Minderjährige von 7 bis unter 18 Jahren sind beschränkt geschäftsfähig: Sie brauchen für Geschäfte, die ihnen nicht nur einen rechtlichen Vorteil bringen, grundsätzlich die Zustimmung der Eltern. Ausnahme ist der sogenannte Taschengeldparagraph. Mit 18 Jahren tritt die Volljährigkeit und damit die volle Geschäftsfähigkeit ein.\n\nDeliktsfähigkeit ist die Verantwortlichkeit für Schäden. Kinder unter 7 Jahren sind für einen Schaden, den sie einem anderen zufügen, nicht verantwortlich.",
+    "bullets": [
+     "Rechtsfähigkeit: ab Vollendung der Geburt (§ 1 BGB)",
+     "Geschäftsunfähig: unter 7 Jahren (§ 104 BGB)",
+     "Beschränkt geschäftsfähig: 7 bis unter 18 Jahre (§ 106 BGB)",
+     "Volljährig mit 18 Jahren (§ 2 BGB)",
+     "Taschengeldparagraph (§ 110 BGB)",
+     "Kinder unter 7 Jahren sind nicht deliktsfähig (§ 828 Abs. 1 BGB)"
     ],
-    "keyterms": [
-      {
-        "term": "Rechtsfähigkeit",
-        "def": "Fähigkeit, Träger von Rechten und Pflichten zu sein; beginnt mit Vollendung der Geburt."
-      },
-      {
-        "term": "Geschäftsfähigkeit",
-        "def": "Fähigkeit, Rechtsgeschäfte selbst wirksam vorzunehmen; voll ab 18 Jahren."
-      },
-      {
-        "term": "Besitz",
-        "def": "Tatsächliche Gewalt über eine Sache."
-      },
-      {
-        "term": "Eigentum",
-        "def": "Rechtliche Herrschaft über eine Sache."
-      },
-      {
-        "term": "Besitzdiener",
-        "def": "Person, die die tatsächliche Gewalt für einen anderen nach dessen Weisungen ausübt, z. B. als Arbeitnehmer; sie ist selbst nicht Besitzer (§ 855 BGB)."
-      },
-      {
-        "term": "Verbotene Eigenmacht",
-        "def": "Entzug oder Störung des Besitzes ohne Willen des Besitzers und ohne gesetzliche Erlaubnis."
-      },
-      {
-        "term": "Besitzwehr",
-        "def": "Abwehr verbotener Eigenmacht mit Gewalt, solange sie andauert."
-      },
-      {
-        "term": "Besitzkehr",
-        "def": "Wiederabnahme einer weggenommenen Sache vom auf frischer Tat betroffenen oder verfolgten Täter."
-      },
-      {
-        "term": "Notwehr",
-        "def": "Erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff auf sich oder einen anderen."
-      },
-      {
-        "term": "Nothilfe",
-        "def": "Notwehr zugunsten einer anderen Person."
-      },
-      {
-        "term": "Defensivnotstand",
-        "def": "Beschädigung einer Sache, von der selbst die Gefahr ausgeht (§ 228 BGB)."
-      },
-      {
-        "term": "Aggressivnotstand",
-        "def": "Einwirkung auf eine unbeteiligte fremde Sache zur Abwendung einer größeren Gefahr (§ 904 BGB)."
-      },
-      {
-        "term": "Selbsthilfe",
-        "def": "Eigenmächtige Sicherung eines Anspruchs, wenn staatliche Hilfe nicht rechtzeitig erreichbar ist (§ 229 BGB)."
-      },
-      {
-        "term": "Verrichtungsgehilfe",
-        "def": "Weisungsabhängige Person, die für einen anderen eine Tätigkeit ausführt (§ 831 BGB)."
-      },
-      {
-        "term": "Schmerzensgeld",
-        "def": "Geldentschädigung für Nichtvermögensschäden, z. B. bei Körperverletzung oder Freiheitsentzug (§ 253 Abs. 2 BGB)."
-      },
-      {
-        "term": "Finderlohn",
-        "def": "Anspruch des Finders: 5 % des Werts bis 500 Euro, vom Mehrwert 3 %, bei Tieren 3 % (§ 971 BGB)."
-      },
-      {
-        "term": "Hausrecht",
-        "def": "Recht, über Zutritt und Aufenthalt in Räumen oder auf einem Grundstück zu bestimmen; folgt aus Eigentum oder Besitz."
-      },
-      {
-        "term": "Dienstvertrag",
-        "def": "Vertrag, bei dem eine Tätigkeit, aber kein Erfolg geschuldet wird (§ 611 BGB)."
-      }
-    ]
-  },
-  "questions": [
-    {
-      "id": "A3-001",
-      "type": "single",
-      "q": "Wann beginnt nach dem BGB die Rechtsfähigkeit eines Menschen?",
-      "options": [
-        "Mit Vollendung des 7. Lebensjahres",
-        "Mit Vollendung der Geburt",
-        "Mit Vollendung des 18. Lebensjahres",
-        "Mit der Eintragung in das Geburtenregister"
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Nach § 1 BGB beginnt die Rechtsfähigkeit mit der Vollendung der Geburt. Schon ein Baby kann also Träger von Rechten sein, zum Beispiel Erbe.",
-      "ref": "§ 1 BGB"
-    },
-    {
-      "id": "A3-002",
-      "type": "single",
-      "q": "Ab welchem Alter ist ein Mensch voll geschäftsfähig?",
-      "options": [
-        "Ab 14 Jahren",
-        "Ab 16 Jahren",
-        "Ab 21 Jahren",
-        "Ab 18 Jahren"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Mit 18 Jahren tritt die Volljährigkeit ein (§ 2 BGB). Damit ist man voll geschäftsfähig.",
-      "ref": "§ 2 BGB"
-    },
-    {
-      "id": "A3-003",
-      "type": "single",
-      "q": "Ein sechsjähriges Kind möchte im Kiosk eine Zeitschrift kaufen. Wie ist das Kind rechtlich einzuordnen?",
-      "options": [
-        "Es ist beschränkt geschäftsfähig.",
-        "Es ist voll geschäftsfähig.",
-        "Es ist geschäftsunfähig.",
-        "Es ist geschäftsfähig, wenn es das Geld selbst bezahlt."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Wer das 7. Lebensjahr noch nicht vollendet hat, ist geschäftsunfähig (§ 104 Nr. 1 BGB). Seine Willenserklärungen sind nichtig.",
-      "ref": "§§ 104, 105 BGB"
-    },
-    {
-      "id": "A3-004",
-      "type": "multi",
-      "q": "Welche Aussagen zur beschränkten Geschäftsfähigkeit sind richtig?",
-      "options": [
-        "Beschränkt Geschäftsfähige können überhaupt keine wirksamen Verträge schließen.",
-        "Beschränkt geschäftsfähig sind Minderjährige, die das 7. Lebensjahr vollendet haben.",
-        "Die beschränkte Geschäftsfähigkeit endet mit 21 Jahren.",
-        "Ein Geschäft, das dem Minderjährigen nur einen rechtlichen Vorteil bringt, ist auch ohne Zustimmung der Eltern wirksam."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Minderjährige ab 7 Jahren sind beschränkt geschäftsfähig (§ 106 BGB). Rechtlich nur vorteilhafte Geschäfte, z. B. ein Geschenk, dürfen sie ohne Zustimmung abschließen (§ 107 BGB).",
-      "ref": "§§ 106, 107 BGB"
-    },
-    {
-      "id": "A3-005",
-      "type": "single",
-      "q": "Ein 15-Jähriger kauft von seinem Taschengeld ein Buch und bezahlt es sofort. Ist der Kaufvertrag wirksam?",
-      "options": [
-        "Nein, die Eltern müssen bei Minderjährigen immer vorher zustimmen.",
-        "Ja, wenn er die Leistung mit Mitteln bewirkt, die ihm zu diesem Zweck oder zur freien Verfügung überlassen wurden.",
-        "Nur, wenn der Verkäufer ihn für volljährig gehalten hat.",
-        "Nur, wenn der Kaufpreis unter 10 Euro liegt."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Nach dem sogenannten Taschengeldparagraphen (§ 110 BGB) ist ein solcher Vertrag von Anfang an wirksam, wenn der Minderjährige mit überlassenen Mitteln bezahlt.",
-      "ref": "§ 110 BGB"
-    },
-    {
-      "id": "A3-006",
-      "type": "single",
-      "q": "Was versteht man rechtlich unter Besitz?",
-      "options": [
-        "Die rechtliche Herrschaft über eine Sache",
-        "Das Recht, eine Sache zu verkaufen",
-        "Die tatsächliche Gewalt über eine Sache",
-        "Die Eintragung als Inhaber im Grundbuch"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Der Besitz einer Sache wird durch die Erlangung der tatsächlichen Gewalt über die Sache erworben (§ 854 BGB). Besitzer ist also, wer die Sache tatsächlich hat.",
-      "ref": "§ 854 BGB"
-    },
-    {
-      "id": "A3-007",
-      "type": "multi",
-      "q": "Welche Aussagen zum Eigentum sind richtig?",
-      "options": [
-        "Der Eigentümer kann mit der Sache nach Belieben verfahren und andere von jeder Einwirkung ausschließen, soweit Gesetz oder Rechte Dritter nicht entgegenstehen.",
-        "Eigentümer ist immer derjenige, der die Sache gerade in der Hand hält.",
-        "Eigentum entsteht automatisch, wenn man eine Sache länger als einen Monat benutzt.",
-        "Eigentümer und Besitzer einer Sache können verschiedene Personen sein."
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "explain": "Eigentum ist die rechtliche Herrschaft über eine Sache (§ 903 BGB). Wer eine Sache verleiht oder vermietet, bleibt Eigentümer, der andere wird Besitzer.",
-      "ref": "§ 903 BGB"
-    },
-    {
-      "id": "A3-008",
-      "type": "single",
-      "q": "Herr Arslan leiht seinem Nachbarn Herrn Becker für eine Woche sein Fahrrad. Was gilt während dieser Woche?",
-      "options": [
-        "Herr Becker wird Eigentümer, Herr Arslan bleibt Besitzer.",
-        "Beide sind gemeinsam Eigentümer des Fahrrads.",
-        "Herr Arslan ist weiterhin unmittelbarer Besitzer und Eigentümer.",
-        "Herr Becker ist unmittelbarer Besitzer, Herr Arslan bleibt Eigentümer."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Durch das Leihen erhält Herr Becker die tatsächliche Gewalt, also den unmittelbaren Besitz. Das Eigentum bleibt bei Herrn Arslan.",
-      "ref": "§§ 854, 868, 903 BGB"
-    },
-    {
-      "id": "A3-009",
-      "type": "multi",
-      "q": "Ein Dieb stiehlt in einem Kaufhaus ein Smartphone und steckt es ein. Welche Aussagen sind richtig?",
-      "options": [
-        "Der Dieb wird durch die Wegnahme Eigentümer des Smartphones.",
-        "Der Dieb hat die tatsächliche Gewalt über das Smartphone und ist damit (unrechtmäßiger) Besitzer.",
-        "Das Eigentum bleibt beim bisherigen Eigentümer.",
-        "Das Kaufhaus verliert sofort alle Rechte an dem Smartphone."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Besitz ist die tatsächliche Gewalt, daher ist auch der Dieb Besitzer. Durch einen Diebstahl kann man aber kein Eigentum erwerben.",
-      "ref": "§§ 854, 903 BGB"
-    },
-    {
-      "id": "A3-010",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter benutzt im Dienst ein Funkgerät seines Arbeitgebers nach dessen Weisungen. Wie ist seine Stellung in Bezug auf das Funkgerät?",
-      "options": [
-        "Er ist Eigentümer des Funkgeräts, solange er im Dienst ist.",
-        "Er ist alleiniger unmittelbarer Besitzer.",
-        "Er ist Besitzdiener; Besitzer ist der Arbeitgeber.",
-        "Er ist Mitbesitzer zusammen mit dem Arbeitgeber."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Wer die tatsächliche Gewalt für einen anderen in dessen Erwerbsgeschäft nach dessen Weisungen ausübt, ist Besitzdiener. Besitzer ist nur der andere (§ 855 BGB).",
-      "ref": "§ 855 BGB"
-    },
-    {
-      "id": "A3-011",
-      "type": "multi",
-      "q": "Welche Aussagen zum Besitzdiener sind richtig?",
-      "options": [
-        "Er übt die tatsächliche Gewalt nach den Weisungen eines anderen aus.",
-        "Er ist selbst Besitzer der Sache.",
-        "Er darf die Sache nach eigenem Ermessen verkaufen.",
-        "Er darf die Rechte der Besitzwehr und Besitzkehr für den Besitzer ausüben."
-      ],
-      "correct": [
-        0,
-        3
-      ],
-      "explain": "Der Besitzdiener handelt weisungsgebunden (§ 855 BGB) und ist selbst nicht Besitzer. Nach § 860 BGB darf er aber die Rechte aus § 859 BGB für den Besitzer ausüben.",
-      "ref": "§§ 855, 860 BGB"
-    },
-    {
-      "id": "A3-012",
-      "type": "single",
-      "q": "Was ist „verbotene Eigenmacht“ im Sinne des BGB?",
-      "options": [
-        "Jede Benutzung einer fremden Sache mit Erlaubnis des Besitzers",
-        "Das Aussprechen eines Hausverbots durch den Eigentümer",
-        "Der Entzug oder die Störung des Besitzes ohne den Willen des Besitzers, wenn das Gesetz dies nicht gestattet",
-        "Die Festnahme eines Täters durch die Polizei"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "§ 858 BGB definiert verbotene Eigenmacht als Entziehung oder Störung des Besitzes ohne Willen des Besitzers, sofern nicht das Gesetz dies gestattet.",
-      "ref": "§ 858 BGB"
-    },
-    {
-      "id": "A3-013",
-      "type": "multi",
-      "q": "Welche Aussagen zur Besitzwehr nach § 859 Abs. 1 BGB sind richtig?",
-      "options": [
-        "Der Besitzer darf sich verbotener Eigenmacht mit Gewalt erwehren.",
-        "Der Besitzer darf den Täter noch Tage später bestrafen.",
-        "Die Gewalt muss auf das zur Abwehr Erforderliche beschränkt bleiben.",
-        "Der Besitzer darf den Täter in jedem Fall bis zum nächsten Tag einsperren."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Die Besitzwehr erlaubt, einen gerade stattfindenden Eingriff in den Besitz mit Gewalt abzuwehren. Die Gewalt darf aber nicht über das Erforderliche hinausgehen.",
-      "ref": "§ 859 Abs. 1 BGB"
-    },
-    {
-      "id": "A3-014",
-      "type": "single",
-      "q": "Ein Ladendieb flüchtet mit einer Jacke aus dem Geschäft. Der Sicherheitsmitarbeiter verfolgt ihn sofort und holt ihn 200 Meter weiter ein. Darf er dem Täter die Jacke mit der erforderlichen Gewalt wieder abnehmen?",
-      "options": [
-        "Nein, das darf nur die Polizei.",
-        "Nein, weil der Täter das Geschäft bereits verlassen hat.",
-        "Ja, aber nur wenn der Täter vorher schriftlich gewarnt wurde.",
-        "Ja, im Rahmen der Besitzkehr, weil der Täter bei sofortiger Verfolgung gestellt wurde."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Nach § 859 Abs. 2 BGB darf eine weggenommene bewegliche Sache dem auf frischer Tat betroffenen oder verfolgten Täter mit Gewalt wieder abgenommen werden. Der Mitarbeiter darf dieses Recht für den Besitzer ausüben (§ 860 BGB).",
-      "ref": "§§ 859 Abs. 2, 860 BGB"
-    },
-    {
-      "id": "A3-015",
-      "type": "single",
-      "q": "In welchem Fall ist die Besitzkehr bei einer beweglichen Sache zulässig?",
-      "options": [
-        "Innerhalb von 24 Stunden nach der Tat",
-        "Innerhalb einer Woche, wenn der Täter bekannt ist",
-        "Wenn der Täter auf frischer Tat betroffen oder verfolgt wird",
-        "Jederzeit, solange die Sache noch nicht verkauft wurde"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Die Besitzkehr ist zeitlich eng begrenzt: Der Täter muss auf frischer Tat betroffen oder unmittelbar verfolgt werden. Später muss man den Rechtsweg gehen.",
-      "ref": "§ 859 Abs. 2 BGB"
-    },
-    {
-      "id": "A3-016",
-      "type": "single",
-      "q": "Unbefugte Personen stellen auf einem bewachten Firmengelände ein Zelt auf und richten sich dort ein. Was erlaubt § 859 Abs. 3 BGB dem Besitzer?",
-      "options": [
-        "Er darf erst nach einem Gerichtsurteil handeln.",
-        "Er darf sich sofort nach der Entziehung des Besitzes durch Entsetzung der Täter wieder des Grundstücks bemächtigen.",
-        "Er darf die Täter bestrafen und ihr Eigentum behalten.",
-        "Er darf nur die Feuerwehr rufen."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Bei einem Grundstück darf sich der Besitzer sofort nach der Entziehung durch Entsetzung des Täters wieder in den Besitz setzen. Die Gewalt muss dabei erforderlich und angemessen bleiben.",
-      "ref": "§ 859 Abs. 3 BGB"
-    },
-    {
-      "id": "A3-017",
-      "type": "single",
-      "q": "Wie definiert § 227 BGB die Notwehr?",
-      "options": [
-        "Jede Handlung, die einen Schaden an einer fremden Sache verhindert",
-        "Die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden",
-        "Die Festnahme eines Täters, der auf frischer Tat betroffen wird",
-        "Die Sicherung eines Anspruchs, wenn keine staatliche Hilfe erreichbar ist"
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "So lautet die Definition in § 227 Abs. 2 BGB. Eine durch Notwehr gebotene Handlung ist nicht widerrechtlich.",
-      "ref": "§ 227 BGB"
-    },
-    {
-      "id": "A3-018",
-      "type": "multi",
-      "q": "Welche Voraussetzungen müssen für Notwehr vorliegen?",
-      "options": [
-        "Der Angriff muss gegenwärtig sein.",
-        "Der Angreifer muss schuldhaft handeln.",
-        "Der Angriff muss rechtswidrig sein.",
-        "Der Angriff muss sich gegen den Verteidiger selbst richten."
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Notwehr setzt einen gegenwärtigen und rechtswidrigen Angriff voraus. Schuld des Angreifers ist nicht nötig, und man darf auch andere verteidigen (Nothilfe).",
-      "ref": "§ 227 BGB"
-    },
-    {
-      "id": "A3-019",
-      "type": "single",
-      "q": "Ein Kollege wird während der Schicht von einem Besucher geschlagen. Darf der Sicherheitsmitarbeiter eingreifen und den Angriff abwehren?",
-      "options": [
-        "Nein, Notwehr gilt nur für den Angegriffenen selbst.",
-        "Nur, wenn der Kollege vorher ausdrücklich um Hilfe gebeten hat.",
-        "Ja, die Notwehr umfasst auch die Verteidigung eines anderen (Nothilfe).",
-        "Nur, wenn die Polizei bereits informiert wurde."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Nach § 227 BGB darf man einen Angriff auch von einem anderen abwenden. Das nennt man Nothilfe.",
-      "ref": "§ 227 BGB"
-    },
-    {
-      "id": "A3-020",
-      "type": "multi",
-      "q": "Wann ist ein Angriff „gegenwärtig“?",
-      "options": [
-        "Wenn er unmittelbar bevorsteht",
-        "Wenn er vor einer Stunde beendet wurde",
-        "Wenn er gerade stattfindet oder noch andauert",
-        "Wenn er für die nächste Woche angekündigt wurde"
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Gegenwärtig ist ein Angriff, der unmittelbar bevorsteht, gerade stattfindet oder noch fortdauert. Vergangene oder nur zukünftig angekündigte Angriffe sind nicht gegenwärtig.",
-      "ref": "§ 227 BGB"
-    },
-    {
-      "id": "A3-021",
-      "type": "single",
-      "q": "Ein Mann hat einen Sicherheitsmitarbeiter beschimpft und geschubst. Jetzt dreht er sich um und geht davon. Der Mitarbeiter läuft hinterher und schlägt ihn. Ist das durch Notwehr gerechtfertigt?",
-      "options": [
-        "Ja, weil der Mann vorher angegriffen hat.",
-        "Ja, Notwehr gilt bis zu einer Stunde nach dem Angriff.",
-        "Nein, der Angriff ist beendet und damit nicht mehr gegenwärtig.",
-        "Ja, wenn der Mitarbeiter sich sehr geärgert hat."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Notwehr ist nur gegen einen gegenwärtigen Angriff erlaubt. Ein Schlag nach dem Ende des Angriffs ist Vergeltung und nicht gerechtfertigt.",
-      "ref": "§ 227 BGB, § 32 StGB"
-    },
-    {
-      "id": "A3-022",
-      "type": "multi",
-      "q": "Welche Aussagen zur Erforderlichkeit und Abwägung bei der Notwehr sind richtig?",
-      "options": [
-        "Der Verteidiger muss immer die stärkste verfügbare Verteidigung wählen.",
-        "Von mehreren gleich wirksamen Mitteln ist das mildeste zu wählen.",
-        "Eine Abwägung der Rechtsgüter wie beim Notstand findet grundsätzlich nicht statt.",
-        "Zulässig ist nur eine Verteidigung, die vorher mit dem Vorgesetzten abgesprochen wurde."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Der Verteidiger darf das Mittel wählen, das den Angriff sicher beendet. Stehen mehrere gleich wirksame Mittel zur Verfügung, muss er das mildeste wählen. Anders als beim Notstand wird grundsätzlich nicht abgewogen, welches Rechtsgut wertvoller ist.",
-      "ref": "§ 227 BGB"
-    },
-    {
-      "id": "A3-023",
-      "type": "single",
-      "q": "Ein freilaufender Hund, dessen Halter nicht in der Nähe ist, greift einen Sicherheitsmitarbeiter an. Der Mitarbeiter wehrt ihn mit einem Tritt ab, der Hund wird verletzt. Welche Vorschrift rechtfertigt die Abwehr?",
-      "options": [
-        "§ 228 BGB (Defensivnotstand)",
-        "§ 904 BGB (Aggressivnotstand)",
-        "§ 229 BGB (Selbsthilfe)",
-        "§ 965 BGB (Fundsachen)"
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Die Gefahr geht vom Hund selbst aus. Tiere werden rechtlich wie Sachen behandelt (§ 90a BGB). Deshalb gilt der Defensivnotstand nach § 228 BGB, wenn die Abwehr erforderlich und nicht unverhältnismäßig ist.",
-      "ref": "§§ 228, 90a BGB"
-    },
-    {
-      "id": "A3-024",
-      "type": "multi",
-      "q": "Welche Aussagen zum Defensivnotstand nach § 228 BGB sind richtig?",
-      "options": [
-        "Er gilt nur für Gefahren, die von Grundstücken ausgehen.",
-        "Die Gefahr muss von der Sache ausgehen, die beschädigt oder zerstört wird.",
-        "Der Schaden an der Sache darf nicht außer Verhältnis zur Gefahr stehen.",
-        "Der Handelnde muss in jedem Fall Schadensersatz leisten."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "§ 228 BGB erlaubt die Beschädigung einer Sache, von der die Gefahr ausgeht, wenn dies erforderlich und nicht unverhältnismäßig ist. Schadensersatz schuldet nur, wer die Gefahr selbst verschuldet hat.",
-      "ref": "§ 228 BGB"
-    },
-    {
-      "id": "A3-025",
-      "type": "single",
-      "q": "Im Lager bricht ein Feuer aus. Der eigene Feuerlöscher ist leer. Ein Sicherheitsmitarbeiter schlägt die Scheibe eines fremden, verschlossenen Fahrzeugs ein, um den darin liegenden Feuerlöscher zu benutzen. Welche Vorschrift rechtfertigt das?",
-      "options": [
-        "§ 228 BGB (Defensivnotstand)",
-        "§ 859 BGB (Besitzwehr)",
-        "§ 904 BGB (Aggressivnotstand)",
-        "§ 227 BGB (Notwehr)"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Das Fahrzeug ist an der Gefahr unbeteiligt. Der Eingriff in eine unbeteiligte Sache zur Abwendung einer viel größeren Gefahr ist nach § 904 BGB erlaubt.",
-      "ref": "§ 904 BGB"
-    },
-    {
-      "id": "A3-026",
-      "type": "single",
-      "q": "Wer im Aggressivnotstand nach § 904 BGB eine fremde Sache beschädigt hat, handelt rechtmäßig. Welche Folge hat das für den Eigentümer der Sache?",
-      "options": [
-        "Er muss den Schaden selbst tragen.",
-        "Er kann Ersatz des ihm entstandenen Schadens verlangen.",
-        "Er muss dem Handelnden einen Finderlohn zahlen.",
-        "Er kann nur Strafanzeige erstatten."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Nach § 904 Satz 2 BGB kann der Eigentümer Ersatz des ihm entstehenden Schadens verlangen, obwohl der Eingriff erlaubt war.",
-      "ref": "§ 904 BGB"
-    },
-    {
-      "id": "A3-027",
-      "type": "multi",
-      "q": "Welche Aussagen zum Unterschied zwischen § 228 BGB und § 904 BGB sind richtig?",
-      "options": [
-        "Beide Vorschriften setzen einen Angriff durch einen Menschen voraus.",
-        "§ 904 BGB erlaubt auch die Verletzung unbeteiligter Menschen.",
-        "Bei § 228 BGB geht die Gefahr von der Sache aus, die beschädigt wird.",
-        "Bei § 904 BGB muss der drohende Schaden gegenüber dem Schaden an der fremden Sache unverhältnismäßig groß sein."
-      ],
-      "correct": [
-        2,
-        3
-      ],
-      "explain": "Beim Defensivnotstand stammt die Gefahr von der Sache selbst. Beim Aggressivnotstand wird eine unbeteiligte Sache genutzt; dafür muss der drohende Schaden deutlich größer sein. Beide Vorschriften betreffen nur Sachen.",
-      "ref": "§§ 228, 904 BGB"
-    },
-    {
-      "id": "A3-028",
-      "type": "multi",
-      "q": "Welche Voraussetzungen gehören zur Selbsthilfe nach § 229 BGB?",
-      "options": [
-        "Wenn der Anspruch höher als 1.000 Euro ist",
-        "Wenn obrigkeitliche Hilfe nicht rechtzeitig zu erlangen ist",
-        "Wenn ohne sofortiges Eingreifen die Gefahr besteht, dass die Verwirklichung des Anspruchs vereitelt oder wesentlich erschwert wird",
-        "Wenn der Gläubiger keinen Anwalt hat"
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Selbsthilfe ist nur erlaubt, wenn staatliche Hilfe (z. B. Polizei, Gericht) nicht rechtzeitig erreichbar ist und sonst die Durchsetzung des Anspruchs vereitelt oder wesentlich erschwert würde.",
-      "ref": "§ 229 BGB"
-    },
-    {
-      "id": "A3-029",
-      "type": "single",
-      "q": "Ein Gast will eine Diskothek verlassen, ohne seine Getränkerechnung zu bezahlen. Er nennt seinen Namen nicht und will weglaufen. Die Polizei ist nicht rechtzeitig erreichbar. Was darf der Sicherheitsmitarbeiter im Auftrag des Betreibers nach dem BGB tun?",
-      "options": [
-        "Nichts, weil es nur um Geld geht",
-        "Den Gast bestrafen, damit er nicht wiederkommt",
-        "Den Gast im Rahmen der Selbsthilfe festhalten, bis seine Identität geklärt werden kann",
-        "Den Gast bis zum nächsten Morgen einschließen"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Ist der Verpflichtete der Flucht verdächtig und staatliche Hilfe nicht rechtzeitig zu erlangen, erlaubt § 229 BGB die Festnahme zur Sicherung des Anspruchs. Sie darf nicht weiter gehen als erforderlich (§ 230 BGB).",
-      "ref": "§§ 229, 230 BGB"
-    },
-    {
-      "id": "A3-030",
-      "type": "single",
-      "q": "Welche Grenze gilt nach § 230 Abs. 1 BGB für die Selbsthilfe?",
-      "options": [
-        "Sie darf höchstens 30 Minuten dauern.",
-        "Sie ist nur gegenüber Minderjährigen erlaubt.",
-        "Sie darf nur mit Hilfsmitteln wie Handfesseln erfolgen.",
-        "Sie darf nicht weiter gehen, als zur Abwendung der Gefahr erforderlich ist."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "§ 230 Abs. 1 BGB begrenzt die Selbsthilfe auf das Erforderliche.",
-      "ref": "§ 230 Abs. 1 BGB"
-    },
-    {
-      "id": "A3-031",
-      "type": "single",
-      "q": "Was schreibt § 230 Abs. 3 BGB nach einer Festnahme im Rahmen der Selbsthilfe vor, wenn der Festgenommene nicht wieder freigelassen wird?",
-      "options": [
-        "Beim Amtsgericht ist der persönliche Sicherheitsarrest zu beantragen, und der Festgenommene ist unverzüglich dem Gericht vorzuführen.",
-        "Der Festgenommene darf bis zur Zahlung festgehalten werden.",
-        "Der Festgenommene muss innerhalb einer Woche schriftlich angehört werden.",
-        "Es ist nichts weiter zu veranlassen."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Nach § 230 Abs. 3 BGB ist, sofern der Festgenommene nicht wieder freigelassen wird, beim Amtsgericht des Bezirks der persönliche Sicherheitsarrest zu beantragen; der Festgenommene ist unverzüglich dem Gericht vorzuführen. In der Praxis wird sofort die Polizei verständigt, die den Fall übernimmt.",
-      "ref": "§ 230 Abs. 3 BGB"
-    },
-    {
-      "id": "A3-032",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter hält einen Kunden fest, weil er irrtümlich glaubt, dieser wolle ohne Bezahlung gehen. Der Irrtum war für ihn nicht vorhersehbar. Was gilt nach § 231 BGB?",
-      "options": [
-        "Er haftet nicht, weil er ohne Verschulden gehandelt hat.",
-        "Er ist dem Kunden zum Schadensersatz verpflichtet, auch wenn der Irrtum nicht auf Fahrlässigkeit beruht.",
-        "Nur der Kunde muss Schadensersatz leisten.",
-        "Es gibt keine Folgen, weil er im Auftrag gehandelt hat."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Wer in der irrigen Annahme handelt, zur Selbsthilfe berechtigt zu sein, muss den Schaden ersetzen, auch ohne Verschulden. Die Selbsthilfe verlangt daher besondere Sorgfalt.",
-      "ref": "§ 231 BGB"
-    },
-    {
-      "id": "A3-033",
-      "type": "multi",
-      "q": "Welche Handlungen können nach § 229 BGB im Rahmen der Selbsthilfe erlaubt sein?",
-      "options": [
-        "Die Wegnahme einer Sache",
-        "Eine Ohrfeige als Strafe für den Schuldner",
-        "Die Festnahme des Verpflichteten, der der Flucht verdächtig ist",
-        "Das Verhängen eines Bußgeldes"
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "§ 229 BGB nennt die Wegnahme, Zerstörung oder Beschädigung einer Sache, die Festnahme des fluchtverdächtigen Verpflichteten und die Beseitigung seines Widerstands. Strafen sind nie erlaubt.",
-      "ref": "§ 229 BGB"
-    },
-    {
-      "id": "A3-034",
-      "type": "single",
-      "q": "Welches der folgenden Rechtsgüter ist in § 823 Abs. 1 BGB NICHT ausdrücklich geschützt?",
-      "options": [
-        "Die Gesundheit",
-        "Die Freiheit",
-        "Das Eigentum",
-        "Das Vermögen als solches"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "§ 823 Abs. 1 BGB schützt Leben, Körper, Gesundheit, Freiheit, Eigentum und sonstige Rechte. Das bloße Vermögen gehört nicht dazu.",
-      "ref": "§ 823 Abs. 1 BGB"
-    },
-    {
-      "id": "A3-035",
-      "type": "multi",
-      "q": "Welche Voraussetzungen gehören zum Schadensersatzanspruch nach § 823 Abs. 1 BGB?",
-      "options": [
-        "Der Geschädigte muss zuerst Strafanzeige erstatten.",
-        "Der Schädiger muss vorsätzlich oder fahrlässig gehandelt haben.",
-        "Der Schaden muss mindestens 500 Euro betragen.",
-        "Die Verletzung des Rechtsguts muss widerrechtlich sein."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "§ 823 Abs. 1 BGB verlangt eine widerrechtliche und schuldhafte (vorsätzliche oder fahrlässige) Verletzung eines geschützten Rechtsguts. Eine Mindesthöhe oder Strafanzeige ist nicht nötig.",
-      "ref": "§ 823 Abs. 1 BGB"
-    },
-    {
-      "id": "A3-036",
-      "type": "multi",
-      "q": "Ein Sicherheitsmitarbeiter beschädigt beim Umparken eines Dienstwagens aus Unachtsamkeit das Auto eines Besuchers. Nach welchen Vorschriften kommt eine Haftung in Betracht?",
-      "options": [
-        "§ 904 BGB (Aggressivnotstand)",
-        "§ 831 BGB für den Arbeitgeber (Haftung für Verrichtungsgehilfen)",
-        "§ 823 Abs. 1 BGB für den Mitarbeiter persönlich",
-        "§ 965 BGB (Fundsachen)"
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Wer fahrlässig fremdes Eigentum widerrechtlich verletzt, haftet nach § 823 Abs. 1 BGB. Daneben kann der Arbeitgeber nach § 831 BGB haften, wenn er sich nicht entlasten kann.",
-      "ref": "§§ 823 Abs. 1, 831 BGB"
-    },
-    {
-      "id": "A3-037",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter verletzt einen Angreifer in gerechtfertigter Notwehr. Muss er dem Angreifer nach § 823 BGB Schadensersatz leisten?",
-      "options": [
-        "Ja, jede Verletzung führt zum Schadensersatz.",
-        "Nein, eine durch Notwehr gebotene Handlung ist nicht widerrechtlich.",
-        "Ja, aber nur die Hälfte des Schadens.",
-        "Nur, wenn der Angreifer jünger als 18 Jahre ist."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "§ 227 Abs. 1 BGB stellt klar, dass eine durch Notwehr gebotene Handlung nicht widerrechtlich ist. Ohne Widerrechtlichkeit gibt es keinen Anspruch aus § 823 BGB.",
-      "ref": "§§ 227, 823 BGB"
-    },
-    {
-      "id": "A3-038",
-      "type": "single",
-      "q": "Wer haftet nach § 831 BGB für einen Schaden, den ein angestellter Sicherheitsmitarbeiter in Ausführung seiner Tätigkeit einem Dritten widerrechtlich zufügt?",
-      "options": [
-        "Nur der Kunde, in dessen Objekt der Schaden entstand",
-        "Nur die Berufsgenossenschaft",
-        "Niemand, weil der Mitarbeiter nur Weisungen ausgeführt hat",
-        "Der Arbeitgeber als Geschäftsherr, wenn er sich nicht entlasten kann"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Wer einen anderen zu einer Verrichtung bestellt, haftet für Schäden, die dieser in Ausführung der Verrichtung widerrechtlich zufügt. Er kann sich aber durch den Nachweis sorgfältiger Auswahl und Leitung entlasten.",
-      "ref": "§ 831 BGB"
-    },
-    {
-      "id": "A3-039",
-      "type": "multi",
-      "q": "Womit kann sich ein Bewachungsunternehmen nach § 831 Abs. 1 Satz 2 BGB von der Haftung für seinen Mitarbeiter entlasten?",
-      "options": [
-        "Mit dem Nachweis, dass es den Mitarbeiter sorgfältig ausgewählt hat",
-        "Mit dem Nachweis, dass der Mitarbeiter eine private Haftpflichtversicherung hat",
-        "Mit dem Nachweis, dass es bei der Leitung der Tätigkeit die erforderliche Sorgfalt beachtet hat",
-        "Mit dem Nachweis, dass der Schaden unter 1.000 Euro liegt"
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "Die Ersatzpflicht tritt nicht ein, wenn der Geschäftsherr bei der Auswahl und, soweit er die Ausführung zu leiten hat, bei der Leitung die im Verkehr erforderliche Sorgfalt beachtet hat (Entlastungsbeweis).",
-      "ref": "§ 831 Abs. 1 Satz 2 BGB"
-    },
-    {
-      "id": "A3-040",
-      "type": "single",
-      "q": "Wer ist typischerweise ein Verrichtungsgehilfe im Sinne von § 831 BGB?",
-      "options": [
-        "Ein selbstständiger Handwerker, der frei über seine Arbeit entscheidet",
-        "Ein Kunde, der das Objekt besucht",
-        "Ein angestellter Sicherheitsmitarbeiter, der nach Weisungen seines Arbeitgebers tätig ist",
-        "Ein Polizeibeamter bei einer Kontrolle"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Verrichtungsgehilfe ist, wer weisungsabhängig für einen anderen tätig ist. Das trifft auf angestellte Sicherheitsmitarbeiter zu.",
-      "ref": "§ 831 BGB"
-    },
-    {
-      "id": "A3-041",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter beschädigt nach Feierabend auf einer privaten Feier das Auto eines Bekannten. Haftet sein Arbeitgeber dafür nach § 831 BGB?",
-      "options": [
-        "Ja, der Arbeitgeber haftet immer für seine Mitarbeiter.",
-        "Nein, der Schaden entstand nicht in Ausführung der Verrichtung.",
-        "Ja, wenn der Mitarbeiter Dienstkleidung getragen hat.",
-        "Nur, wenn der Schaden höher als 500 Euro ist."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "§ 831 BGB erfasst nur Schäden, die der Gehilfe in Ausführung der übertragenen Tätigkeit verursacht. Für private Handlungen haftet der Mitarbeiter allein.",
-      "ref": "§ 831 BGB"
-    },
-    {
-      "id": "A3-042",
-      "type": "single",
-      "q": "Was ist Schmerzensgeld im Sinne von § 253 Abs. 2 BGB?",
-      "options": [
-        "Eine Geldstrafe, die an den Staat gezahlt wird",
-        "Eine billige Entschädigung in Geld für einen Schaden, der kein Vermögensschaden ist",
-        "Der Ersatz von Reparaturkosten an einem Fahrzeug",
-        "Der Lohn, den ein verletzter Arbeitnehmer weiter erhält"
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Schmerzensgeld gleicht immaterielle Schäden aus, zum Beispiel Schmerzen oder seelische Belastungen nach einer Verletzung.",
-      "ref": "§ 253 Abs. 2 BGB"
-    },
-    {
-      "id": "A3-043",
-      "type": "multi",
-      "q": "Bei welchen Rechtsgutverletzungen kann nach § 253 Abs. 2 BGB Schmerzensgeld verlangt werden?",
-      "options": [
-        "Bei einer Verletzung des Körpers oder der Gesundheit",
-        "Bei der Beschädigung eines Autos",
-        "Bei einer Verletzung der Freiheit",
-        "Bei einer verspäteten Lieferung"
-      ],
-      "correct": [
-        0,
-        2
-      ],
-      "explain": "§ 253 Abs. 2 BGB nennt die Verletzung des Körpers, der Gesundheit, der Freiheit und der sexuellen Selbstbestimmung. Reine Sachschäden begründen kein Schmerzensgeld.",
-      "ref": "§ 253 Abs. 2 BGB"
-    },
-    {
-      "id": "A3-044",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter hält eine Person ohne rechtlichen Grund zwei Stunden in einem Raum fest. Welche zivilrechtlichen Folgen kommen in Betracht?",
-      "options": [
-        "Keine, weil er im Auftrag seines Arbeitgebers gehandelt hat",
-        "Nur ein Hausverbot für den Mitarbeiter",
-        "Schadensersatz nach § 823 Abs. 1 BGB wegen Verletzung der Freiheit und Schmerzensgeld nach § 253 Abs. 2 BGB",
-        "Nur ein Anspruch auf Entschuldigung"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Die Freiheit ist in § 823 Abs. 1 BGB geschützt. Bei einer widerrechtlichen Freiheitsentziehung kann auch Schmerzensgeld verlangt werden. Strafrechtlich kommt zusätzlich Freiheitsberaubung (§ 239 StGB) in Betracht.",
-      "ref": "§§ 823, 253 Abs. 2 BGB"
-    },
-    {
-      "id": "A3-045",
-      "type": "single",
-      "q": "Was ist nach § 249 Abs. 1 BGB der Grundsatz beim Schadensersatz?",
-      "options": [
-        "Der Schädiger muss immer den doppelten Wert zahlen.",
-        "Der Geschädigte erhält stets nur einen Gutschein.",
-        "Es ist der Zustand herzustellen, der ohne das schädigende Ereignis bestehen würde.",
-        "Der Schaden wird zwischen beiden Parteien geteilt."
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Nach § 249 Abs. 1 BGB gilt die Naturalrestitution: Der frühere Zustand ist wiederherzustellen. Bei Sachschäden kann stattdessen (§ 249 Abs. 2 BGB) der dafür nötige Geldbetrag verlangt werden.",
-      "ref": "§ 249 BGB"
-    },
-    {
-      "id": "A3-046",
-      "type": "multi",
-      "q": "Ein fünfjähriges Kind zerkratzt auf einem bewachten Parkplatz absichtlich ein Auto. Welche Aussagen sind nach dem BGB richtig?",
-      "options": [
-        "Das Kind haftet voll, weil es absichtlich gehandelt hat.",
-        "Das Kind ist für den Schaden nicht verantwortlich, weil es noch nicht sieben Jahre alt ist.",
-        "Eine Haftung der Eltern wegen Verletzung der Aufsichtspflicht kann in Betracht kommen.",
-        "Das Kind haftet, wenn es den Schaden zugibt."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Wer nicht das siebente Lebensjahr vollendet hat, ist für einen Schaden, den er einem anderen zufügt, nicht verantwortlich (§ 828 Abs. 1 BGB). Eine Haftung der Aufsichtspflichtigen nach § 832 BGB ist möglich.",
-      "ref": "§§ 828, 832 BGB"
-    },
-    {
-      "id": "A3-047",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter findet auf dem privaten Heimweg auf dem Gehweg eine Geldbörse mit 80 Euro, aber ohne Ausweis oder Hinweis auf den Eigentümer. Er nimmt sie an sich. Was muss er tun?",
-      "options": [
-        "Er darf das Geld behalten, weil der Eigentümer unbekannt ist.",
-        "Er muss die Geldbörse sofort wieder auf den Boden legen.",
-        "Er muss den Fund nur melden, wenn der Wert über 100 Euro liegt.",
-        "Er muss den Fund unverzüglich der zuständigen Behörde (z. B. Fundbüro) anzeigen."
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Ist der Empfangsberechtigte unbekannt, muss der Finder den Fund unverzüglich der zuständigen Behörde anzeigen (§ 965 Abs. 2 BGB). Die Bagatellgrenze von 10 Euro ist hier überschritten.",
-      "ref": "§ 965 BGB"
-    },
-    {
-      "id": "A3-048",
-      "type": "single",
-      "q": "Bis zu welchem Wert einer Fundsache ist die Anzeige bei der zuständigen Behörde nach § 965 Abs. 2 BGB nicht erforderlich?",
-      "options": [
-        "Bis 5 Euro",
-        "Bis 10 Euro",
-        "Bis 50 Euro",
-        "Bis 100 Euro"
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Ist die Sache nicht mehr als 10 Euro wert, bedarf es der Anzeige bei der Behörde nicht.",
-      "ref": "§ 965 Abs. 2 BGB"
-    },
-    {
-      "id": "A3-049",
-      "type": "single",
-      "q": "Eine Fundsache hat einen Wert von 300 Euro. Wie hoch ist der gesetzliche Finderlohn?",
-      "options": [
-        "15 Euro",
-        "9 Euro",
-        "30 Euro",
-        "Es gibt keinen gesetzlichen Finderlohn."
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "Der Finderlohn beträgt von dem Wert der Sache bis 500 Euro 5 Prozent, vom Mehrwert 3 Prozent (§ 971 BGB). 5 Prozent von 300 Euro sind 15 Euro.",
-      "ref": "§ 971 BGB"
-    },
-    {
-      "id": "A3-050",
-      "type": "single",
-      "q": "Wann erwirbt ein Finder in der Regel das Eigentum an einer Fundsache, die er bei der Behörde angezeigt hat?",
-      "options": [
-        "Sofort mit dem Fund",
-        "Nach zwei Wochen",
-        "Nach drei Jahren",
-        "Mit Ablauf von sechs Monaten nach der Anzeige, wenn sich kein Empfangsberechtigter gemeldet hat"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Nach § 973 BGB erwirbt der Finder mit Ablauf von sechs Monaten nach der Anzeige bei der Behörde das Eigentum, wenn kein Empfangsberechtigter bekannt geworden ist oder sein Recht angemeldet hat.",
-      "ref": "§ 973 BGB"
-    },
-    {
-      "id": "A3-051",
-      "type": "multi",
-      "q": "Welche Pflichten hat ein Finder nach dem BGB?",
-      "options": [
-        "Er darf die Sache bis zur Rückgabe privat benutzen.",
-        "Er muss den Fund unverzüglich anzeigen.",
-        "Er muss die Sache verwahren.",
-        "Er muss die Sache sofort verkaufen und den Erlös aufbewahren."
-      ],
-      "correct": [
-        1,
-        2
-      ],
-      "explain": "Der Finder hat eine Anzeigepflicht (§ 965 BGB) und eine Verwahrungspflicht (§ 966 BGB). Eine Versteigerung ist nur in Ausnahmefällen, etwa bei drohendem Verderb, vorgesehen.",
-      "ref": "§§ 965, 966 BGB"
-    },
-    {
-      "id": "A3-052",
-      "type": "single",
-      "q": "Ein Fahrgast findet in einem Linienbus ein Smartphone. Was ist nach § 978 BGB vorgeschrieben?",
-      "options": [
-        "Er darf es behalten, wenn sich der Eigentümer nicht innerhalb eines Tages meldet.",
-        "Er muss es unverzüglich beim Verkehrsunternehmen bzw. dessen Personal abliefern.",
-        "Er muss es zur nächsten Polizeidienststelle bringen und dort sechs Monate warten.",
-        "Er muss es dem nächsten Fahrgast übergeben."
-      ],
-      "correct": [
-        1
-      ],
-      "explain": "Wer eine Sache in den Räumen einer Behörde oder in einem Verkehrsmittel einer öffentlichen Verkehrsanstalt findet, muss sie unverzüglich dort abliefern. Einen Finderlohn gibt es hier nur, wenn die Sache mindestens 50 Euro wert ist, und zwar nur in halber Höhe (§ 978 Abs. 2 BGB).",
-      "ref": "§ 978 BGB"
-    },
-    {
-      "id": "A3-053",
-      "type": "multi",
-      "q": "Woraus kann sich das Hausrecht ergeben?",
-      "options": [
-        "Aus dem Gewaltmonopol des Staates",
-        "Aus dem Eigentum an einem Grundstück oder Gebäude",
-        "Aus dem Bewacherregister",
-        "Aus dem Besitz, zum Beispiel als Mieter"
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Das Hausrecht folgt aus dem Eigentum (§§ 903, 1004 BGB) oder dem Besitz (§§ 858 ff. BGB). Der Inhaber bestimmt, wer die Räume betreten darf.",
-      "ref": "§§ 903, 1004, 858 ff. BGB"
-    },
-    {
-      "id": "A3-054",
-      "type": "multi",
-      "q": "Wer kann das Hausrecht ausüben?",
-      "options": [
-        "Jeder Passant, der eine Störung bemerkt",
-        "Der Mieter einer Wohnung",
-        "Der Vermieter in der vermieteten Wohnung jederzeit auch gegen den Willen des Mieters",
-        "Ein vom Hausrechtsinhaber beauftragter Sicherheitsdienst im Rahmen des Auftrags"
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Der Mieter hat als Besitzer das Hausrecht in seiner Wohnung, auch gegenüber dem Vermieter. Der Hausrechtsinhaber kann die Ausübung des Hausrechts auf einen Sicherheitsdienst übertragen.",
-      "ref": "§§ 858 ff., 903, 1004 BGB"
-    },
-    {
-      "id": "A3-055",
-      "type": "single",
-      "q": "Was kann ein Eigentümer nach § 1004 BGB verlangen, wenn sein Eigentum gestört wird?",
-      "options": [
-        "Die Beseitigung der Beeinträchtigung und bei Wiederholungsgefahr Unterlassung",
-        "Nur eine Geldstrafe für den Störer",
-        "Die sofortige Inhaftierung des Störers",
-        "Nur eine Entschuldigung"
-      ],
-      "correct": [
-        0
-      ],
-      "explain": "§ 1004 BGB gibt dem Eigentümer einen Beseitigungsanspruch und, wenn weitere Beeinträchtigungen drohen, einen Unterlassungsanspruch. Darauf beruht zum Beispiel ein Hausverbot.",
-      "ref": "§ 1004 BGB"
-    },
-    {
-      "id": "A3-056",
-      "type": "single",
-      "q": "Ein Sicherheitsmitarbeiter fordert in einem Einkaufszentrum eine Person, die Kunden belästigt, im Auftrag des Betreibers auf, das Gebäude zu verlassen. Auf welcher Grundlage handelt er?",
-      "options": [
-        "Auf Grundlage polizeilicher Befugnisse",
-        "Auf Grundlage des Strafantrags",
-        "Auf Grundlage des ihm vom Betreiber übertragenen Hausrechts",
-        "Auf Grundlage der Selbsthilfe nach § 229 BGB"
-      ],
-      "correct": [
-        2
-      ],
-      "explain": "Der Betreiber hat als Eigentümer oder Besitzer das Hausrecht und kann dessen Ausübung dem Sicherheitsdienst übertragen. Sicherheitsmitarbeiter haben keine polizeilichen Befugnisse.",
-      "ref": "§§ 903, 1004, 859 BGB"
-    },
-    {
-      "id": "A3-057",
-      "type": "single",
-      "q": "Welcher Vertragstyp liegt bei einem Bewachungsvertrag in der Regel vor?",
-      "options": [
-        "Kaufvertrag",
-        "Werkvertrag",
-        "Mietvertrag",
-        "Dienstvertrag"
-      ],
-      "correct": [
-        3
-      ],
-      "explain": "Beim Bewachungsvertrag wird in der Regel die Bewachungstätigkeit geschuldet, nicht ein bestimmter Erfolg. Daher ist er grundsätzlich ein Dienstvertrag (§ 611 BGB).",
-      "ref": "§ 611 BGB"
-    },
-    {
-      "id": "A3-058",
-      "type": "multi",
-      "q": "Welche Aussagen zum Bewachungsvertrag als Dienstvertrag sind richtig?",
-      "options": [
-        "Das Bewachungsunternehmen garantiert, dass im Objekt niemals ein Schaden entsteht.",
-        "Das Bewachungsunternehmen schuldet die vereinbarte Bewachungstätigkeit.",
-        "Das Bewachungsunternehmen wird Eigentümer des bewachten Objekts.",
-        "Der Auftraggeber schuldet die vereinbarte Vergütung."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Beim Dienstvertrag wird die Tätigkeit geschuldet, nicht der Erfolg (anders beim Werkvertrag, § 631 BGB). Der Auftraggeber schuldet die Vergütung.",
-      "ref": "§§ 611, 631 BGB"
-    },
-    {
-      "id": "A3-059",
-      "type": "multi",
-      "q": "Welche Aussagen zu den Vertragsbeziehungen im Bewachungsgewerbe sind richtig?",
-      "options": [
-        "Der Sicherheitsmitarbeiter schließt im Regelfall selbst einen Vertrag mit dem Kunden.",
-        "Der Bewachungsvertrag wird zwischen dem Bewachungsunternehmen und dem Auftraggeber geschlossen.",
-        "Die Polizei ist immer Vertragspartner des Bewachungsvertrags.",
-        "Der Sicherheitsmitarbeiter steht in einem Arbeitsvertrag mit dem Bewachungsunternehmen."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Vertragspartner des Kunden ist das Bewachungsunternehmen. Der Mitarbeiter ist beim Unternehmen angestellt (Arbeitsvertrag, § 611a BGB) und wird in dessen Auftrag beim Kunden tätig.",
-      "ref": "§§ 611, 611a BGB"
-    },
-    {
-      "id": "A3-060",
-      "type": "multi",
-      "q": "Welche Aussagen zum Vertragsschluss nach dem BGB sind richtig?",
-      "options": [
-        "Ein Vertrag ist immer nur mit notarieller Beurkundung wirksam.",
-        "Ein Vertrag kommt durch zwei übereinstimmende Willenserklärungen zustande: Angebot und Annahme.",
-        "Ein Vertrag wird erst durch die Anmeldung beim Gewerbeamt wirksam.",
-        "Viele Verträge können auch mündlich wirksam geschlossen werden."
-      ],
-      "correct": [
-        1,
-        3
-      ],
-      "explain": "Ein Vertrag entsteht durch Angebot und Annahme (§§ 145 ff. BGB). Viele Verträge sind formfrei, also auch mündlich wirksam.",
-      "ref": "§§ 145 ff. BGB"
-    }
+    "law": "§§ 1, 2, 104, 106, 107, 110, 828 BGB"
+   },
+   {
+    "heading": "Besitz, Eigentum und Besitzdiener",
+    "text": "Besitz ist die tatsächliche Gewalt über eine Sache (wer die Sache hat). Eigentum ist die rechtliche Herrschaft über eine Sache (wem die Sache gehört). Der Eigentümer kann mit der Sache nach Belieben verfahren und andere von jeder Einwirkung ausschließen, soweit nicht das Gesetz oder Rechte Dritter entgegenstehen.\n\nBesitzer und Eigentümer können verschiedene Personen sein: Wer ein Fahrrad leiht, ist Besitzer, der Verleiher bleibt Eigentümer. Auch ein Dieb ist Besitzer, er wird aber nicht Eigentümer.\n\nBesitzdiener ist, wer die tatsächliche Gewalt für einen anderen in dessen Haushalt, in dessen Erwerbsgeschäft oder in einem ähnlichen Verhältnis nach dessen Weisungen ausübt. Besitzer ist dann nur der andere. Sicherheitsmitarbeiter sind in Bezug auf Sachen des Arbeitgebers (z. B. Funkgerät, Dienstschlüssel) in der Regel Besitzdiener. Der Besitzdiener darf die Rechte aus § 859 BGB für den Besitzer ausüben (§ 860 BGB).",
+    "bullets": [
+     "Besitz = tatsächliche Gewalt (§ 854 BGB)",
+     "Eigentum = rechtliche Herrschaft (§ 903 BGB)",
+     "Ein Dieb ist Besitzer, aber nicht Eigentümer",
+     "Besitzdiener handelt nach Weisungen, ist selbst kein Besitzer (§ 855 BGB)",
+     "Besitzdiener darf Besitzwehr und Besitzkehr ausüben (§ 860 BGB)"
+    ],
+    "law": "§§ 854, 855, 860, 903 BGB"
+   },
+   {
+    "heading": "Verbotene Eigenmacht, Besitzwehr und Besitzkehr",
+    "text": "Verbotene Eigenmacht begeht, wer dem Besitzer ohne dessen Willen den Besitz entzieht oder ihn im Besitz stört, wenn das Gesetz dies nicht erlaubt (§ 858 BGB).\n\nBesitzwehr: Der Besitzer darf sich verbotener Eigenmacht mit Gewalt erwehren (§ 859 Abs. 1 BGB), also einen laufenden Angriff auf seinen Besitz abwehren.\n\nBesitzkehr: Wird eine bewegliche Sache weggenommen, darf der Besitzer sie dem auf frischer Tat betroffenen oder verfolgten Täter mit Gewalt wieder abnehmen (§ 859 Abs. 2 BGB). Bei einem Grundstück darf er sich sofort nach der Entziehung des Besitzes durch Entsetzung des Täters wieder bemächtigen (§ 859 Abs. 3 BGB). Die Gewalt muss immer auf das Erforderliche beschränkt bleiben.",
+    "bullets": [
+     "Besitzwehr: Abwehr während der verbotenen Eigenmacht",
+     "Besitzkehr: Zurückholen auf frischer Tat oder bei sofortiger Verfolgung",
+     "Bei Grundstücken: sofort nach der Entziehung",
+     "Nur erforderliche Gewalt"
+    ],
+    "law": "§§ 858, 859, 860 BGB"
+   },
+   {
+    "heading": "Notwehr (§ 227 BGB)",
+    "text": "Eine durch Notwehr gebotene Handlung ist nicht widerrechtlich. Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden. Die Verteidigung eines anderen nennt man Nothilfe.\n\nGegenwärtig ist ein Angriff, der unmittelbar bevorsteht, gerade stattfindet oder noch andauert. Ist der Angriff beendet (z. B. der Angreifer flieht ohne Beute und gibt auf), gibt es keine Notwehr mehr.\n\nErforderlich ist die Verteidigung, die den Angriff sicher beendet und dabei das mildeste von mehreren gleich wirksamen Mitteln ist. Eine Abwägung der Rechtsgüter wie beim Notstand findet grundsätzlich nicht statt. Die Notwehr im Strafrecht (§ 32 StGB) ist inhaltlich gleich aufgebaut.",
+    "bullets": [
+     "Gegenwärtiger, rechtswidriger Angriff",
+     "Verteidigung von sich oder einem anderen (Nothilfe)",
+     "Erforderlich: mildestes gleich wirksames Mittel",
+     "Handlung in Notwehr ist nicht widerrechtlich, daher kein Schadensersatz"
+    ],
+    "law": "§ 227 BGB, § 32 StGB"
+   },
+   {
+    "heading": "Defensivnotstand und Aggressivnotstand",
+    "text": "Defensivnotstand (§ 228 BGB): Wer eine fremde Sache beschädigt oder zerstört, um eine durch diese Sache drohende Gefahr von sich oder einem anderen abzuwenden, handelt nicht widerrechtlich, wenn die Handlung erforderlich ist und der Schaden nicht außer Verhältnis zur Gefahr steht. Die Gefahr geht also von der Sache selbst aus, zum Beispiel von einem angreifenden Hund (Tiere werden rechtlich wie Sachen behandelt, § 90a BGB). Hat der Handelnde die Gefahr verschuldet, muss er Schadensersatz leisten.\n\nAggressivnotstand (§ 904 BGB): Der Eigentümer muss die Einwirkung eines anderen auf seine Sache dulden, wenn sie zur Abwendung einer gegenwärtigen Gefahr notwendig ist und der drohende Schaden gegenüber dem Schaden an der Sache unverhältnismäßig groß ist. Hier ist die Sache unbeteiligt, zum Beispiel ein fremder Feuerlöscher, der zum Löschen eines Brandes benutzt wird. Der Eigentümer kann Ersatz des entstandenen Schadens verlangen.",
+    "bullets": [
+     "§ 228: Gefahr geht von der Sache aus (z. B. angreifender Hund)",
+     "§ 228: Schaden nicht außer Verhältnis zur Gefahr",
+     "§ 904: Sache ist an der Gefahr unbeteiligt",
+     "§ 904: drohender Schaden muss unverhältnismäßig groß sein",
+     "§ 904: Eigentümer hat Anspruch auf Schadensersatz",
+     "Zivilrechtlicher Notstand (§§ 228, 904 BGB) richtet sich gegen Sachen, nicht gegen Menschen"
+    ],
+    "law": "§§ 228, 904, 90a BGB"
+   },
+   {
+    "heading": "Selbsthilfe (§§ 229 bis 231 BGB)",
+    "text": "Selbsthilfe dient der Sicherung eines eigenen zivilrechtlichen Anspruchs, wenn staatliche (obrigkeitliche) Hilfe nicht rechtzeitig zu erlangen ist und ohne sofortiges Eingreifen die Gefahr besteht, dass der Anspruch vereitelt oder wesentlich erschwert wird.\n\nErlaubt sind dann: Wegnahme, Zerstörung oder Beschädigung einer Sache, die Festnahme des Verpflichteten, der der Flucht verdächtig ist, und die Beseitigung seines Widerstands gegen eine Handlung, die er dulden muss.\n\nDie Selbsthilfe darf nicht weiter gehen, als zur Abwendung der Gefahr erforderlich ist. Wird der Festgenommene nicht wieder freigelassen, ist beim Amtsgericht des Bezirks der persönliche Sicherheitsarrest zu beantragen und der Festgenommene unverzüglich dem Gericht vorzuführen (§ 230 Abs. 3 BGB); in der Praxis wird die Polizei verständigt. Wer irrtümlich glaubt, zur Selbsthilfe berechtigt zu sein, muss den Schaden ersetzen, auch wenn ihn kein Verschulden trifft (§ 231 BGB).",
+    "bullets": [
+     "Voraussetzung: obrigkeitliche Hilfe nicht rechtzeitig erreichbar",
+     "Gefahr, dass der Anspruch vereitelt oder wesentlich erschwert wird",
+     "Festnahme nur bei Fluchtverdacht",
+     "Nicht mehr als erforderlich (§ 230 BGB)",
+     "Irrtümliche Selbsthilfe: Schadensersatz ohne Verschulden (§ 231 BGB)"
+    ],
+    "law": "§§ 229, 230, 231 BGB"
+   },
+   {
+    "heading": "Schadensersatz und Schmerzensgeld",
+    "text": "Nach § 823 Abs. 1 BGB muss Schadensersatz leisten, wer vorsätzlich oder fahrlässig das Leben, den Körper, die Gesundheit, die Freiheit, das Eigentum oder ein sonstiges Recht eines anderen widerrechtlich verletzt. Das Vermögen als solches gehört nicht zu diesen Rechtsgütern. Wer gerechtfertigt handelt (z. B. in Notwehr), handelt nicht widerrechtlich.\n\nSchadensersatz bedeutet grundsätzlich, den Zustand herzustellen, der ohne das schädigende Ereignis bestehen würde (§ 249 BGB).\n\nSchmerzensgeld ist eine billige Entschädigung in Geld für einen Schaden, der kein Vermögensschaden ist. Es kann bei Verletzung des Körpers, der Gesundheit, der Freiheit oder der sexuellen Selbstbestimmung verlangt werden (§ 253 Abs. 2 BGB). Eine rechtswidrige Festnahme kann also auch Schmerzensgeld auslösen.",
+    "bullets": [
+     "§ 823 Abs. 1: Rechtsgutverletzung, Widerrechtlichkeit, Verschulden, Schaden",
+     "Verschulden = Vorsatz oder Fahrlässigkeit",
+     "Naturalrestitution (§ 249 BGB)",
+     "Schmerzensgeld bei Körper, Gesundheit, Freiheit, sexueller Selbstbestimmung (§ 253 Abs. 2 BGB)"
+    ],
+    "law": "§§ 249, 253, 823 BGB"
+   },
+   {
+    "heading": "Haftung für Verrichtungsgehilfen (§ 831 BGB)",
+    "text": "Wer einen anderen zu einer Verrichtung bestellt (z. B. ein Bewachungsunternehmen seinen angestellten Sicherheitsmitarbeiter), haftet für den Schaden, den dieser in Ausführung der Verrichtung einem Dritten widerrechtlich zufügt.\n\nDer Geschäftsherr kann sich entlasten, wenn er bei der Auswahl des Gehilfen und, soweit er die Ausführung zu leiten hat, bei der Leitung die erforderliche Sorgfalt beachtet hat. Schäden, die der Mitarbeiter nur privat, zum Beispiel in seiner Freizeit, verursacht, fallen nicht unter § 831 BGB.\n\nDer Mitarbeiter selbst kann daneben persönlich nach § 823 BGB haften.",
+    "bullets": [
+     "Verrichtungsgehilfe: weisungsabhängig für einen anderen tätig",
+     "Haftung nur für Schäden in Ausführung der Verrichtung",
+     "Entlastung durch sorgfältige Auswahl und Leitung möglich",
+     "Daneben eigene Haftung des Mitarbeiters nach § 823 BGB"
+    ],
+    "law": "§§ 823, 831 BGB"
+   },
+   {
+    "heading": "Fundsachen (§§ 965 ff. BGB)",
+    "text": "Wer eine verlorene Sache findet und an sich nimmt, muss dies unverzüglich dem Verlierer, dem Eigentümer oder einem sonstigen Empfangsberechtigten anzeigen. Kennt er diese nicht, muss er den Fund unverzüglich der zuständigen Behörde (Fundbüro) anzeigen. Bei Sachen bis zu 10 Euro Wert ist die Anzeige bei der Behörde nicht erforderlich.\n\nDer Finder muss die Sache verwahren. Er kann einen Finderlohn verlangen: 5 Prozent vom Wert bis 500 Euro, vom Mehrwert 3 Prozent, bei Tieren 3 Prozent (§ 971 Abs. 1 BGB). Wer die Anzeigepflicht verletzt oder den Fund auf Nachfrage verheimlicht, verliert den Anspruch auf Finderlohn (§ 971 Abs. 2 BGB). Meldet sich niemand, erwirbt der Finder in der Regel nach sechs Monaten nach der Anzeige bei der Behörde das Eigentum.\n\nFunde in den Geschäftsräumen oder Beförderungsmitteln einer Behörde oder einer öffentlichen Verkehrsanstalt (z. B. Bahnhof, Bahn, Bus) müssen unverzüglich dort bzw. bei deren Personal abgeliefert werden (§ 978 Abs. 1 BGB). Ein Finderlohn steht dem Finder dann nur zu, wenn die Sache mindestens 50 Euro wert ist; er beträgt die Hälfte des normalen Finderlohns (§ 978 Abs. 2 BGB). Im Dienst gefundene Sachen behandelt ein Sicherheitsmitarbeiter nach der Dienstanweisung.",
+    "bullets": [
+     "Anzeigepflicht unverzüglich (§ 965 BGB)",
+     "Bagatellgrenze 10 Euro für die Anzeige bei der Behörde",
+     "Verwahrungspflicht (§ 966 BGB)",
+     "Finderlohn 5 % bis 500 Euro, darüber 3 %, bei Tieren 3 % (§ 971 BGB)",
+     "Eigentumserwerb nach 6 Monaten (§ 973 BGB)",
+     "Funde in Behörden und Verkehrsmitteln abliefern (§ 978 BGB)"
+    ],
+    "law": "§§ 965 bis 978 BGB"
+   },
+   {
+    "heading": "Hausrecht und Bewachungsvertrag",
+    "text": "Das Hausrecht ergibt sich aus dem Eigentum (§§ 903, 1004 BGB) oder aus dem Besitz (§§ 858 ff. BGB). Inhaber ist zum Beispiel der Eigentümer oder der Mieter. Der Inhaber des Hausrechts entscheidet, wer ein Grundstück oder Gebäude betreten und sich dort aufhalten darf, und kann ein Hausverbot aussprechen. Er kann die Ausübung des Hausrechts auf einen Sicherheitsdienst übertragen. Bei Störungen kann der Eigentümer Beseitigung und, wenn weitere Störungen drohen, Unterlassung verlangen (§ 1004 BGB).\n\nEin Vertrag kommt durch zwei übereinstimmende Willenserklärungen zustande: Angebot und Annahme. Der Bewachungsvertrag wird zwischen dem Bewachungsunternehmen und dem Auftraggeber geschlossen. Er ist in der Regel ein Dienstvertrag (§ 611 BGB): Geschuldet wird die vereinbarte Tätigkeit, nicht ein bestimmter Erfolg. Der Sicherheitsmitarbeiter hat einen Arbeitsvertrag mit dem Bewachungsunternehmen, nicht mit dem Kunden.",
+    "bullets": [
+     "Hausrecht aus Eigentum oder Besitz",
+     "Übertragung auf Sicherheitsdienst möglich",
+     "§ 1004 BGB: Beseitigung und Unterlassung",
+     "Vertrag = Angebot + Annahme",
+     "Bewachungsvertrag = in der Regel Dienstvertrag (§ 611 BGB)",
+     "Werkvertrag (§ 631 BGB) schuldet einen Erfolg"
+    ],
+    "law": "§§ 145 ff., 611, 631, 903, 1004 BGB"
+   }
+  ],
+  "keyterms": [
+   {
+    "term": "Rechtsfähigkeit",
+    "def": "Fähigkeit, Träger von Rechten und Pflichten zu sein; beginnt mit Vollendung der Geburt."
+   },
+   {
+    "term": "Geschäftsfähigkeit",
+    "def": "Fähigkeit, Rechtsgeschäfte selbst wirksam vorzunehmen; voll ab 18 Jahren."
+   },
+   {
+    "term": "Besitz",
+    "def": "Tatsächliche Gewalt über eine Sache."
+   },
+   {
+    "term": "Eigentum",
+    "def": "Rechtliche Herrschaft über eine Sache."
+   },
+   {
+    "term": "Besitzdiener",
+    "def": "Person, die die tatsächliche Gewalt für einen anderen nach dessen Weisungen ausübt, z. B. als Arbeitnehmer; sie ist selbst nicht Besitzer (§ 855 BGB)."
+   },
+   {
+    "term": "Verbotene Eigenmacht",
+    "def": "Entzug oder Störung des Besitzes ohne Willen des Besitzers und ohne gesetzliche Erlaubnis."
+   },
+   {
+    "term": "Besitzwehr",
+    "def": "Abwehr verbotener Eigenmacht mit Gewalt, solange sie andauert."
+   },
+   {
+    "term": "Besitzkehr",
+    "def": "Wiederabnahme einer weggenommenen Sache vom auf frischer Tat betroffenen oder verfolgten Täter."
+   },
+   {
+    "term": "Notwehr",
+    "def": "Erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff auf sich oder einen anderen."
+   },
+   {
+    "term": "Nothilfe",
+    "def": "Notwehr zugunsten einer anderen Person."
+   },
+   {
+    "term": "Defensivnotstand",
+    "def": "Beschädigung einer Sache, von der selbst die Gefahr ausgeht (§ 228 BGB)."
+   },
+   {
+    "term": "Aggressivnotstand",
+    "def": "Einwirkung auf eine unbeteiligte fremde Sache zur Abwendung einer größeren Gefahr (§ 904 BGB)."
+   },
+   {
+    "term": "Selbsthilfe",
+    "def": "Eigenmächtige Sicherung eines Anspruchs, wenn staatliche Hilfe nicht rechtzeitig erreichbar ist (§ 229 BGB)."
+   },
+   {
+    "term": "Verrichtungsgehilfe",
+    "def": "Weisungsabhängige Person, die für einen anderen eine Tätigkeit ausführt (§ 831 BGB)."
+   },
+   {
+    "term": "Schmerzensgeld",
+    "def": "Geldentschädigung für Nichtvermögensschäden, z. B. bei Körperverletzung oder Freiheitsentzug (§ 253 Abs. 2 BGB)."
+   },
+   {
+    "term": "Finderlohn",
+    "def": "Anspruch des Finders: 5 % des Werts bis 500 Euro, vom Mehrwert 3 %, bei Tieren 3 % (§ 971 BGB)."
+   },
+   {
+    "term": "Hausrecht",
+    "def": "Recht, über Zutritt und Aufenthalt in Räumen oder auf einem Grundstück zu bestimmen; folgt aus Eigentum oder Besitz."
+   },
+   {
+    "term": "Dienstvertrag",
+    "def": "Vertrag, bei dem eine Tätigkeit, aber kein Erfolg geschuldet wird (§ 611 BGB)."
+   }
   ]
+ },
+ "questions": [
+  {
+   "id": "A3-001",
+   "type": "single",
+   "q": "Wann beginnt nach dem BGB die Rechtsfähigkeit eines Menschen?",
+   "options": [
+    "Mit Vollendung des 7. Lebensjahres",
+    "Mit Vollendung der Geburt",
+    "Mit Vollendung des 18. Lebensjahres",
+    "Mit der Eintragung in das Geburtenregister"
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Nach § 1 BGB beginnt die Rechtsfähigkeit mit der Vollendung der Geburt. Schon ein Baby kann also Träger von Rechten sein, zum Beispiel Erbe.",
+   "ref": "§ 1 BGB"
+  },
+  {
+   "id": "A3-002",
+   "type": "single",
+   "q": "Ab welchem Alter ist ein Mensch voll geschäftsfähig?",
+   "options": [
+    "Ab 14 Jahren",
+    "Ab 16 Jahren",
+    "Ab 21 Jahren",
+    "Ab 18 Jahren"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Mit 18 Jahren tritt die Volljährigkeit ein (§ 2 BGB). Damit ist man voll geschäftsfähig.",
+   "ref": "§ 2 BGB"
+  },
+  {
+   "id": "A3-003",
+   "type": "single",
+   "q": "Ein sechsjähriges Kind möchte im Kiosk eine Zeitschrift kaufen. Wie ist das Kind rechtlich einzuordnen?",
+   "options": [
+    "Es ist beschränkt geschäftsfähig.",
+    "Es ist voll geschäftsfähig.",
+    "Es ist geschäftsunfähig.",
+    "Es ist geschäftsfähig, wenn es das Geld selbst bezahlt."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Wer das 7. Lebensjahr noch nicht vollendet hat, ist geschäftsunfähig (§ 104 Nr. 1 BGB). Seine Willenserklärungen sind nichtig.",
+   "ref": "§§ 104, 105 BGB"
+  },
+  {
+   "id": "A3-004",
+   "type": "multi",
+   "q": "Welche Aussagen zur beschränkten Geschäftsfähigkeit sind richtig?",
+   "options": [
+    "Beschränkt Geschäftsfähige können überhaupt keine wirksamen Verträge schließen.",
+    "Beschränkt geschäftsfähig sind Minderjährige, die das 7. Lebensjahr vollendet haben.",
+    "Die beschränkte Geschäftsfähigkeit endet mit 21 Jahren.",
+    "Ein Geschäft, das dem Minderjährigen nur einen rechtlichen Vorteil bringt, ist auch ohne Zustimmung der Eltern wirksam."
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Minderjährige ab 7 Jahren sind beschränkt geschäftsfähig (§ 106 BGB). Rechtlich nur vorteilhafte Geschäfte, z. B. ein Geschenk, dürfen sie ohne Zustimmung abschließen (§ 107 BGB).",
+   "ref": "§§ 106, 107 BGB"
+  },
+  {
+   "id": "A3-005",
+   "type": "single",
+   "q": "Ein 15-Jähriger kauft von seinem Taschengeld ein Buch und bezahlt es sofort. Ist der Kaufvertrag wirksam?",
+   "options": [
+    "Nein, die Eltern müssen bei Minderjährigen immer vorher zustimmen.",
+    "Ja, wenn er die Leistung mit Mitteln bewirkt, die ihm zu diesem Zweck oder zur freien Verfügung überlassen wurden.",
+    "Nur, wenn der Verkäufer ihn für volljährig gehalten hat.",
+    "Nur, wenn der Kaufpreis unter 10 Euro liegt."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Nach dem sogenannten Taschengeldparagraphen (§ 110 BGB) ist ein solcher Vertrag von Anfang an wirksam, wenn der Minderjährige mit überlassenen Mitteln bezahlt.",
+   "ref": "§ 110 BGB"
+  },
+  {
+   "id": "A3-006",
+   "type": "single",
+   "q": "Was versteht man rechtlich unter Besitz?",
+   "options": [
+    "Die rechtliche Herrschaft über eine Sache",
+    "Das Recht, eine Sache zu verkaufen",
+    "Die tatsächliche Gewalt über eine Sache",
+    "Die Eintragung als Inhaber im Grundbuch"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Der Besitz einer Sache wird durch die Erlangung der tatsächlichen Gewalt über die Sache erworben (§ 854 BGB). Besitzer ist also, wer die Sache tatsächlich hat.",
+   "ref": "§ 854 BGB"
+  },
+  {
+   "id": "A3-007",
+   "type": "multi",
+   "q": "Welche Aussagen zum Eigentum sind richtig?",
+   "options": [
+    "Der Eigentümer kann mit der Sache nach Belieben verfahren und andere von jeder Einwirkung ausschließen, soweit Gesetz oder Rechte Dritter nicht entgegenstehen.",
+    "Eigentümer ist immer derjenige, der die Sache gerade in der Hand hält.",
+    "Eigentum entsteht automatisch, wenn man eine Sache länger als einen Monat benutzt.",
+    "Eigentümer und Besitzer einer Sache können verschiedene Personen sein."
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explain": "Eigentum ist die rechtliche Herrschaft über eine Sache (§ 903 BGB). Wer eine Sache verleiht oder vermietet, bleibt Eigentümer, der andere wird Besitzer.",
+   "ref": "§ 903 BGB"
+  },
+  {
+   "id": "A3-008",
+   "type": "single",
+   "q": "Herr Arslan leiht seinem Nachbarn Herrn Becker für eine Woche sein Fahrrad. Was gilt während dieser Woche?",
+   "options": [
+    "Herr Becker wird Eigentümer, Herr Arslan bleibt Besitzer.",
+    "Beide sind gemeinsam Eigentümer des Fahrrads.",
+    "Herr Arslan ist weiterhin unmittelbarer Besitzer und Eigentümer.",
+    "Herr Becker ist unmittelbarer Besitzer, Herr Arslan bleibt Eigentümer."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Durch das Leihen erhält Herr Becker die tatsächliche Gewalt, also den unmittelbaren Besitz. Das Eigentum bleibt bei Herrn Arslan.",
+   "ref": "§§ 854, 868, 903 BGB"
+  },
+  {
+   "id": "A3-009",
+   "type": "multi",
+   "q": "Ein Dieb stiehlt in einem Kaufhaus ein Smartphone und steckt es ein. Welche Aussagen sind richtig?",
+   "options": [
+    "Der Dieb wird durch die Wegnahme Eigentümer des Smartphones.",
+    "Der Dieb hat die tatsächliche Gewalt über das Smartphone und ist damit (unrechtmäßiger) Besitzer.",
+    "Das Eigentum bleibt beim bisherigen Eigentümer.",
+    "Das Kaufhaus verliert sofort alle Rechte an dem Smartphone."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Besitz ist die tatsächliche Gewalt, daher ist auch der Dieb Besitzer. Durch einen Diebstahl kann man aber kein Eigentum erwerben.",
+   "ref": "§§ 854, 903 BGB"
+  },
+  {
+   "id": "A3-010",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter benutzt im Dienst ein Funkgerät seines Arbeitgebers nach dessen Weisungen. Wie ist seine Stellung in Bezug auf das Funkgerät?",
+   "options": [
+    "Er ist Eigentümer des Funkgeräts, solange er im Dienst ist.",
+    "Er ist alleiniger unmittelbarer Besitzer.",
+    "Er ist Besitzdiener; Besitzer ist der Arbeitgeber.",
+    "Er ist Mitbesitzer zusammen mit dem Arbeitgeber."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Wer die tatsächliche Gewalt für einen anderen in dessen Erwerbsgeschäft nach dessen Weisungen ausübt, ist Besitzdiener. Besitzer ist nur der andere (§ 855 BGB).",
+   "ref": "§ 855 BGB"
+  },
+  {
+   "id": "A3-011",
+   "type": "multi",
+   "q": "Welche Aussagen zum Besitzdiener sind richtig?",
+   "options": [
+    "Er übt die tatsächliche Gewalt nach den Weisungen eines anderen aus.",
+    "Er ist selbst Besitzer der Sache.",
+    "Er darf die Sache nach eigenem Ermessen verkaufen.",
+    "Er darf die Rechte der Besitzwehr und Besitzkehr für den Besitzer ausüben."
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "explain": "Der Besitzdiener handelt weisungsgebunden (§ 855 BGB) und ist selbst nicht Besitzer. Nach § 860 BGB darf er aber die Rechte aus § 859 BGB für den Besitzer ausüben.",
+   "ref": "§§ 855, 860 BGB"
+  },
+  {
+   "id": "A3-012",
+   "type": "single",
+   "q": "Was ist „verbotene Eigenmacht“ im Sinne des BGB?",
+   "options": [
+    "Jede Benutzung einer fremden Sache mit Erlaubnis des Besitzers",
+    "Das Aussprechen eines Hausverbots durch den Eigentümer",
+    "Der Entzug oder die Störung des Besitzes ohne den Willen des Besitzers, wenn das Gesetz dies nicht gestattet",
+    "Die Festnahme eines Täters durch die Polizei"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "§ 858 BGB definiert verbotene Eigenmacht als Entziehung oder Störung des Besitzes ohne Willen des Besitzers, sofern nicht das Gesetz dies gestattet.",
+   "ref": "§ 858 BGB"
+  },
+  {
+   "id": "A3-013",
+   "type": "multi",
+   "q": "Welche Aussagen zur Besitzwehr nach § 859 Abs. 1 BGB sind richtig?",
+   "options": [
+    "Der Besitzer darf sich verbotener Eigenmacht mit Gewalt erwehren.",
+    "Der Besitzer darf den Täter noch Tage später bestrafen.",
+    "Die Gewalt muss auf das zur Abwehr Erforderliche beschränkt bleiben.",
+    "Der Besitzer darf den Täter in jedem Fall bis zum nächsten Tag einsperren."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Die Besitzwehr erlaubt, einen gerade stattfindenden Eingriff in den Besitz mit Gewalt abzuwehren. Die Gewalt darf aber nicht über das Erforderliche hinausgehen.",
+   "ref": "§ 859 Abs. 1 BGB"
+  },
+  {
+   "id": "A3-014",
+   "type": "single",
+   "q": "Ein Ladendieb flüchtet mit einer Jacke aus dem Geschäft. Der Sicherheitsmitarbeiter verfolgt ihn sofort und holt ihn 200 Meter weiter ein. Darf er dem Täter die Jacke mit der erforderlichen Gewalt wieder abnehmen?",
+   "options": [
+    "Nein, das darf nur die Polizei.",
+    "Nein, weil der Täter das Geschäft bereits verlassen hat.",
+    "Ja, aber nur wenn der Täter vorher schriftlich gewarnt wurde.",
+    "Ja, im Rahmen der Besitzkehr, weil der Täter bei sofortiger Verfolgung gestellt wurde."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Nach § 859 Abs. 2 BGB darf eine weggenommene bewegliche Sache dem auf frischer Tat betroffenen oder verfolgten Täter mit Gewalt wieder abgenommen werden. Der Mitarbeiter darf dieses Recht für den Besitzer ausüben (§ 860 BGB).",
+   "ref": "§§ 859 Abs. 2, 860 BGB"
+  },
+  {
+   "id": "A3-015",
+   "type": "single",
+   "q": "In welchem Fall ist die Besitzkehr bei einer beweglichen Sache zulässig?",
+   "options": [
+    "Innerhalb von 24 Stunden nach der Tat",
+    "Innerhalb einer Woche, wenn der Täter bekannt ist",
+    "Wenn der Täter auf frischer Tat betroffen oder verfolgt wird",
+    "Jederzeit, solange die Sache noch nicht verkauft wurde"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Die Besitzkehr ist zeitlich eng begrenzt: Der Täter muss auf frischer Tat betroffen oder unmittelbar verfolgt werden. Später muss man den Rechtsweg gehen.",
+   "ref": "§ 859 Abs. 2 BGB"
+  },
+  {
+   "id": "A3-016",
+   "type": "single",
+   "q": "Unbefugte Personen stellen auf einem bewachten Firmengelände ein Zelt auf und richten sich dort ein. Was erlaubt § 859 Abs. 3 BGB dem Besitzer?",
+   "options": [
+    "Er darf erst nach einem Gerichtsurteil handeln.",
+    "Er darf sich sofort nach der Entziehung des Besitzes durch Entsetzung der Täter wieder des Grundstücks bemächtigen.",
+    "Er darf die Täter bestrafen und ihr Eigentum behalten.",
+    "Er darf nur die Feuerwehr rufen."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Bei einem Grundstück darf sich der Besitzer sofort nach der Entziehung durch Entsetzung des Täters wieder in den Besitz setzen. Die Gewalt muss dabei auf das Erforderliche beschränkt bleiben.",
+   "ref": "§ 859 Abs. 3 BGB"
+  },
+  {
+   "id": "A3-017",
+   "type": "single",
+   "q": "Wie definiert § 227 BGB die Notwehr?",
+   "options": [
+    "Jede Handlung, die einen Schaden an einer fremden Sache verhindert",
+    "Die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden",
+    "Die Festnahme eines Täters, der auf frischer Tat betroffen wird",
+    "Die Sicherung eines Anspruchs, wenn keine staatliche Hilfe erreichbar ist"
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "So lautet die Definition in § 227 Abs. 2 BGB. Eine durch Notwehr gebotene Handlung ist nicht widerrechtlich.",
+   "ref": "§ 227 BGB"
+  },
+  {
+   "id": "A3-018",
+   "type": "multi",
+   "q": "Welche Voraussetzungen müssen für Notwehr vorliegen?",
+   "options": [
+    "Der Angriff muss gegenwärtig sein.",
+    "Der Angreifer muss schuldhaft handeln.",
+    "Der Angriff muss rechtswidrig sein.",
+    "Der Angriff muss sich gegen den Verteidiger selbst richten."
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Notwehr setzt einen gegenwärtigen und rechtswidrigen Angriff voraus. Schuld des Angreifers ist nicht nötig, und man darf auch andere verteidigen (Nothilfe).",
+   "ref": "§ 227 BGB"
+  },
+  {
+   "id": "A3-019",
+   "type": "single",
+   "q": "Ein Kollege wird während der Schicht von einem Besucher geschlagen. Darf der Sicherheitsmitarbeiter eingreifen und den Angriff abwehren?",
+   "options": [
+    "Nein, Notwehr gilt nur für den Angegriffenen selbst.",
+    "Nur, wenn der Kollege vorher ausdrücklich um Hilfe gebeten hat.",
+    "Ja, die Notwehr umfasst auch die Verteidigung eines anderen (Nothilfe).",
+    "Nur, wenn die Polizei bereits informiert wurde."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Nach § 227 BGB darf man einen Angriff auch von einem anderen abwenden. Das nennt man Nothilfe.",
+   "ref": "§ 227 BGB"
+  },
+  {
+   "id": "A3-020",
+   "type": "multi",
+   "q": "Wann ist ein Angriff „gegenwärtig“?",
+   "options": [
+    "Wenn er unmittelbar bevorsteht",
+    "Wenn er vor einer Stunde beendet wurde",
+    "Wenn er gerade stattfindet oder noch andauert",
+    "Wenn er für die nächste Woche angekündigt wurde"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Gegenwärtig ist ein Angriff, der unmittelbar bevorsteht, gerade stattfindet oder noch fortdauert. Vergangene oder nur zukünftig angekündigte Angriffe sind nicht gegenwärtig.",
+   "ref": "§ 227 BGB"
+  },
+  {
+   "id": "A3-021",
+   "type": "single",
+   "q": "Ein Mann hat einen Sicherheitsmitarbeiter beschimpft und geschubst. Jetzt dreht er sich um und geht davon. Der Mitarbeiter läuft hinterher und schlägt ihn. Ist das durch Notwehr gerechtfertigt?",
+   "options": [
+    "Ja, weil der Mann vorher angegriffen hat.",
+    "Ja, Notwehr gilt bis zu einer Stunde nach dem Angriff.",
+    "Nein, der Angriff ist beendet und damit nicht mehr gegenwärtig.",
+    "Ja, wenn der Mitarbeiter sich sehr geärgert hat."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Notwehr ist nur gegen einen gegenwärtigen Angriff erlaubt. Ein Schlag nach dem Ende des Angriffs ist Vergeltung und nicht gerechtfertigt.",
+   "ref": "§ 227 BGB, § 32 StGB"
+  },
+  {
+   "id": "A3-022",
+   "type": "multi",
+   "q": "Welche Aussagen zur Erforderlichkeit und Abwägung bei der Notwehr sind richtig?",
+   "options": [
+    "Der Verteidiger muss immer die stärkste verfügbare Verteidigung wählen.",
+    "Von mehreren gleich wirksamen Mitteln ist das mildeste zu wählen.",
+    "Eine Abwägung der Rechtsgüter wie beim Notstand findet grundsätzlich nicht statt.",
+    "Zulässig ist nur eine Verteidigung, die vorher mit dem Vorgesetzten abgesprochen wurde."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Der Verteidiger darf das Mittel wählen, das den Angriff sicher beendet. Stehen mehrere gleich wirksame Mittel zur Verfügung, muss er das mildeste wählen. Anders als beim Notstand wird grundsätzlich nicht abgewogen, welches Rechtsgut wertvoller ist.",
+   "ref": "§ 227 BGB"
+  },
+  {
+   "id": "A3-023",
+   "type": "single",
+   "q": "Ein freilaufender Hund, dessen Halter nicht in der Nähe ist, greift einen Sicherheitsmitarbeiter an. Der Mitarbeiter wehrt ihn mit einem Tritt ab, der Hund wird verletzt. Welche Vorschrift rechtfertigt die Abwehr?",
+   "options": [
+    "§ 228 BGB (Defensivnotstand)",
+    "§ 904 BGB (Aggressivnotstand)",
+    "§ 229 BGB (Selbsthilfe)",
+    "§ 965 BGB (Fundsachen)"
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Die Gefahr geht vom Hund selbst aus. Tiere werden rechtlich wie Sachen behandelt (§ 90a BGB). Deshalb gilt der Defensivnotstand nach § 228 BGB, wenn die Abwehr erforderlich und nicht unverhältnismäßig ist.",
+   "ref": "§§ 228, 90a BGB"
+  },
+  {
+   "id": "A3-024",
+   "type": "multi",
+   "q": "Welche Aussagen zum Defensivnotstand nach § 228 BGB sind richtig?",
+   "options": [
+    "Er gilt nur für Gefahren, die von Grundstücken ausgehen.",
+    "Die Gefahr muss von der Sache ausgehen, die beschädigt oder zerstört wird.",
+    "Der Schaden an der Sache darf nicht außer Verhältnis zur Gefahr stehen.",
+    "Der Handelnde muss in jedem Fall Schadensersatz leisten."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "§ 228 BGB erlaubt die Beschädigung einer Sache, von der die Gefahr ausgeht, wenn dies erforderlich und nicht unverhältnismäßig ist. Schadensersatz schuldet nur, wer die Gefahr selbst verschuldet hat.",
+   "ref": "§ 228 BGB"
+  },
+  {
+   "id": "A3-025",
+   "type": "single",
+   "q": "Im Lager bricht ein Feuer aus. Der eigene Feuerlöscher ist leer. Ein Sicherheitsmitarbeiter schlägt die Scheibe eines fremden, verschlossenen Fahrzeugs ein, um den darin liegenden Feuerlöscher zu benutzen. Welche Vorschrift rechtfertigt das?",
+   "options": [
+    "§ 228 BGB (Defensivnotstand)",
+    "§ 859 BGB (Besitzwehr)",
+    "§ 904 BGB (Aggressivnotstand)",
+    "§ 227 BGB (Notwehr)"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Das Fahrzeug ist an der Gefahr unbeteiligt. Der Eingriff in eine unbeteiligte Sache zur Abwendung einer viel größeren Gefahr ist nach § 904 BGB erlaubt.",
+   "ref": "§ 904 BGB"
+  },
+  {
+   "id": "A3-026",
+   "type": "single",
+   "q": "Wer im Aggressivnotstand nach § 904 BGB eine fremde Sache beschädigt hat, handelt rechtmäßig. Welche Folge hat das für den Eigentümer der Sache?",
+   "options": [
+    "Er muss den Schaden selbst tragen.",
+    "Er kann Ersatz des ihm entstandenen Schadens verlangen.",
+    "Er muss dem Handelnden einen Finderlohn zahlen.",
+    "Er kann nur Strafanzeige erstatten."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Nach § 904 Satz 2 BGB kann der Eigentümer Ersatz des ihm entstehenden Schadens verlangen, obwohl der Eingriff erlaubt war.",
+   "ref": "§ 904 BGB"
+  },
+  {
+   "id": "A3-027",
+   "type": "multi",
+   "q": "Welche Aussagen zum Unterschied zwischen § 228 BGB und § 904 BGB sind richtig?",
+   "options": [
+    "Beide Vorschriften setzen einen Angriff durch einen Menschen voraus.",
+    "§ 904 BGB erlaubt auch die Verletzung unbeteiligter Menschen.",
+    "Bei § 228 BGB geht die Gefahr von der Sache aus, die beschädigt wird.",
+    "Bei § 904 BGB muss der drohende Schaden gegenüber dem Schaden an der fremden Sache unverhältnismäßig groß sein."
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "explain": "Beim Defensivnotstand stammt die Gefahr von der Sache selbst. Beim Aggressivnotstand wird eine unbeteiligte Sache genutzt; dafür muss der drohende Schaden deutlich größer sein. Beide Vorschriften betreffen nur Sachen.",
+   "ref": "§§ 228, 904 BGB"
+  },
+  {
+   "id": "A3-028",
+   "type": "multi",
+   "q": "Welche Voraussetzungen gehören zur Selbsthilfe nach § 229 BGB?",
+   "options": [
+    "Wenn der Anspruch höher als 1.000 Euro ist",
+    "Wenn obrigkeitliche Hilfe nicht rechtzeitig zu erlangen ist",
+    "Wenn ohne sofortiges Eingreifen die Gefahr besteht, dass die Verwirklichung des Anspruchs vereitelt oder wesentlich erschwert wird",
+    "Wenn der Gläubiger keinen Anwalt hat"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Selbsthilfe ist nur erlaubt, wenn staatliche Hilfe (z. B. Polizei, Gericht) nicht rechtzeitig erreichbar ist und sonst die Durchsetzung des Anspruchs vereitelt oder wesentlich erschwert würde.",
+   "ref": "§ 229 BGB"
+  },
+  {
+   "id": "A3-029",
+   "type": "single",
+   "q": "Ein Gast will eine Diskothek verlassen, ohne seine Getränkerechnung zu bezahlen. Er nennt seinen Namen nicht und will weglaufen. Die Polizei ist nicht rechtzeitig erreichbar. Was darf der Sicherheitsmitarbeiter im Auftrag des Betreibers nach dem BGB tun?",
+   "options": [
+    "Nichts, weil es nur um Geld geht",
+    "Den Gast bestrafen, damit er nicht wiederkommt",
+    "Den Gast im Rahmen der Selbsthilfe festhalten, bis seine Identität geklärt werden kann",
+    "Den Gast bis zum nächsten Morgen einschließen"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Ist der Verpflichtete der Flucht verdächtig und staatliche Hilfe nicht rechtzeitig zu erlangen, erlaubt § 229 BGB die Festnahme zur Sicherung des Anspruchs. Sie darf nicht weiter gehen als erforderlich (§ 230 BGB).",
+   "ref": "§§ 229, 230 BGB"
+  },
+  {
+   "id": "A3-030",
+   "type": "single",
+   "q": "Welche Grenze gilt nach § 230 Abs. 1 BGB für die Selbsthilfe?",
+   "options": [
+    "Sie darf höchstens 30 Minuten dauern.",
+    "Sie ist nur gegenüber Minderjährigen erlaubt.",
+    "Sie darf nur mit Hilfsmitteln wie Handfesseln erfolgen.",
+    "Sie darf nicht weiter gehen, als zur Abwendung der Gefahr erforderlich ist."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "§ 230 Abs. 1 BGB begrenzt die Selbsthilfe auf das Erforderliche.",
+   "ref": "§ 230 Abs. 1 BGB"
+  },
+  {
+   "id": "A3-031",
+   "type": "single",
+   "q": "Was schreibt § 230 Abs. 3 BGB nach einer Festnahme im Rahmen der Selbsthilfe vor, wenn der Festgenommene nicht wieder freigelassen wird?",
+   "options": [
+    "Beim Amtsgericht ist der persönliche Sicherheitsarrest zu beantragen, und der Festgenommene ist unverzüglich dem Gericht vorzuführen.",
+    "Der Festgenommene darf bis zur Zahlung festgehalten werden.",
+    "Der Festgenommene muss innerhalb einer Woche schriftlich angehört werden.",
+    "Es ist nichts weiter zu veranlassen."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Nach § 230 Abs. 3 BGB ist, sofern der Festgenommene nicht wieder freigelassen wird, beim Amtsgericht des Bezirks der persönliche Sicherheitsarrest zu beantragen; der Festgenommene ist unverzüglich dem Gericht vorzuführen. In der Praxis wird sofort die Polizei verständigt, die den Fall übernimmt.",
+   "ref": "§ 230 Abs. 3 BGB"
+  },
+  {
+   "id": "A3-032",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter hält einen Kunden fest, weil er irrtümlich glaubt, dieser wolle ohne Bezahlung gehen. Der Irrtum war für ihn nicht vorhersehbar. Was gilt nach § 231 BGB?",
+   "options": [
+    "Er haftet nicht, weil er ohne Verschulden gehandelt hat.",
+    "Er ist dem Kunden zum Schadensersatz verpflichtet, auch wenn der Irrtum nicht auf Fahrlässigkeit beruht.",
+    "Nur der Kunde muss Schadensersatz leisten.",
+    "Es gibt keine Folgen, weil er im Auftrag gehandelt hat."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Wer in der irrigen Annahme handelt, zur Selbsthilfe berechtigt zu sein, muss den Schaden ersetzen, auch ohne Verschulden. Die Selbsthilfe verlangt daher besondere Sorgfalt.",
+   "ref": "§ 231 BGB"
+  },
+  {
+   "id": "A3-033",
+   "type": "multi",
+   "q": "Welche Handlungen können nach § 229 BGB im Rahmen der Selbsthilfe erlaubt sein?",
+   "options": [
+    "Die Wegnahme einer Sache",
+    "Eine Ohrfeige als Strafe für den Schuldner",
+    "Die Festnahme des Verpflichteten, der der Flucht verdächtig ist",
+    "Das Verhängen eines Bußgeldes"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "§ 229 BGB nennt die Wegnahme, Zerstörung oder Beschädigung einer Sache, die Festnahme des fluchtverdächtigen Verpflichteten und die Beseitigung seines Widerstands. Strafen sind nie erlaubt.",
+   "ref": "§ 229 BGB"
+  },
+  {
+   "id": "A3-034",
+   "type": "single",
+   "q": "Welches der folgenden Rechtsgüter ist in § 823 Abs. 1 BGB NICHT ausdrücklich geschützt?",
+   "options": [
+    "Die Gesundheit",
+    "Die Freiheit",
+    "Das Eigentum",
+    "Das Vermögen als solches"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "§ 823 Abs. 1 BGB schützt Leben, Körper, Gesundheit, Freiheit, Eigentum und sonstige Rechte. Das bloße Vermögen gehört nicht dazu.",
+   "ref": "§ 823 Abs. 1 BGB"
+  },
+  {
+   "id": "A3-035",
+   "type": "multi",
+   "q": "Welche Voraussetzungen gehören zum Schadensersatzanspruch nach § 823 Abs. 1 BGB?",
+   "options": [
+    "Der Geschädigte muss zuerst Strafanzeige erstatten.",
+    "Der Schädiger muss vorsätzlich oder fahrlässig gehandelt haben.",
+    "Der Schaden muss mindestens 500 Euro betragen.",
+    "Die Verletzung des Rechtsguts muss widerrechtlich sein."
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "§ 823 Abs. 1 BGB verlangt eine widerrechtliche und schuldhafte (vorsätzliche oder fahrlässige) Verletzung eines geschützten Rechtsguts. Eine Mindesthöhe oder Strafanzeige ist nicht nötig.",
+   "ref": "§ 823 Abs. 1 BGB"
+  },
+  {
+   "id": "A3-036",
+   "type": "multi",
+   "q": "Ein Sicherheitsmitarbeiter beschädigt beim Umparken eines Dienstwagens aus Unachtsamkeit das Auto eines Besuchers. Nach welchen Vorschriften kommt eine Haftung in Betracht?",
+   "options": [
+    "§ 904 BGB (Aggressivnotstand)",
+    "§ 831 BGB für den Arbeitgeber (Haftung für Verrichtungsgehilfen)",
+    "§ 823 Abs. 1 BGB für den Mitarbeiter persönlich",
+    "§ 965 BGB (Fundsachen)"
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Wer fahrlässig fremdes Eigentum widerrechtlich verletzt, haftet nach § 823 Abs. 1 BGB. Daneben kann der Arbeitgeber nach § 831 BGB haften, wenn er sich nicht entlasten kann.",
+   "ref": "§§ 823 Abs. 1, 831 BGB"
+  },
+  {
+   "id": "A3-037",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter verletzt einen Angreifer in gerechtfertigter Notwehr. Muss er dem Angreifer nach § 823 BGB Schadensersatz leisten?",
+   "options": [
+    "Ja, jede Verletzung führt zum Schadensersatz.",
+    "Nein, eine durch Notwehr gebotene Handlung ist nicht widerrechtlich.",
+    "Ja, aber nur die Hälfte des Schadens.",
+    "Nur, wenn der Angreifer jünger als 18 Jahre ist."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "§ 227 Abs. 1 BGB stellt klar, dass eine durch Notwehr gebotene Handlung nicht widerrechtlich ist. Ohne Widerrechtlichkeit gibt es keinen Anspruch aus § 823 BGB.",
+   "ref": "§§ 227, 823 BGB"
+  },
+  {
+   "id": "A3-038",
+   "type": "single",
+   "q": "Wer haftet nach § 831 BGB für einen Schaden, den ein angestellter Sicherheitsmitarbeiter in Ausführung seiner Tätigkeit einem Dritten widerrechtlich zufügt?",
+   "options": [
+    "Nur der Kunde, in dessen Objekt der Schaden entstand",
+    "Nur die Berufsgenossenschaft",
+    "Niemand, weil der Mitarbeiter nur Weisungen ausgeführt hat",
+    "Der Arbeitgeber als Geschäftsherr, wenn er sich nicht entlasten kann"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Wer einen anderen zu einer Verrichtung bestellt, haftet für Schäden, die dieser in Ausführung der Verrichtung widerrechtlich zufügt. Er kann sich aber durch den Nachweis sorgfältiger Auswahl und Leitung entlasten.",
+   "ref": "§ 831 BGB"
+  },
+  {
+   "id": "A3-039",
+   "type": "multi",
+   "q": "Womit kann sich ein Bewachungsunternehmen nach § 831 Abs. 1 Satz 2 BGB von der Haftung für seinen Mitarbeiter entlasten?",
+   "options": [
+    "Mit dem Nachweis, dass es den Mitarbeiter sorgfältig ausgewählt hat",
+    "Mit dem Nachweis, dass der Mitarbeiter eine private Haftpflichtversicherung hat",
+    "Mit dem Nachweis, dass es bei der Leitung der Tätigkeit die erforderliche Sorgfalt beachtet hat",
+    "Mit dem Nachweis, dass der Schaden unter 1.000 Euro liegt"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "Die Ersatzpflicht tritt nicht ein, wenn der Geschäftsherr bei der Auswahl und, soweit er die Ausführung zu leiten hat, bei der Leitung die im Verkehr erforderliche Sorgfalt beachtet hat (Entlastungsbeweis).",
+   "ref": "§ 831 Abs. 1 Satz 2 BGB"
+  },
+  {
+   "id": "A3-040",
+   "type": "single",
+   "q": "Wer ist typischerweise ein Verrichtungsgehilfe im Sinne von § 831 BGB?",
+   "options": [
+    "Ein selbstständiger Handwerker, der frei über seine Arbeit entscheidet",
+    "Ein Kunde, der das Objekt besucht",
+    "Ein angestellter Sicherheitsmitarbeiter, der nach Weisungen seines Arbeitgebers tätig ist",
+    "Ein Polizeibeamter bei einer Kontrolle"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Verrichtungsgehilfe ist, wer weisungsabhängig für einen anderen tätig ist. Das trifft auf angestellte Sicherheitsmitarbeiter zu.",
+   "ref": "§ 831 BGB"
+  },
+  {
+   "id": "A3-041",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter beschädigt nach Feierabend auf einer privaten Feier das Auto eines Bekannten. Haftet sein Arbeitgeber dafür nach § 831 BGB?",
+   "options": [
+    "Ja, der Arbeitgeber haftet immer für seine Mitarbeiter.",
+    "Nein, der Schaden entstand nicht in Ausführung der Verrichtung.",
+    "Ja, wenn der Mitarbeiter Dienstkleidung getragen hat.",
+    "Nur, wenn der Schaden höher als 500 Euro ist."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "§ 831 BGB erfasst nur Schäden, die der Gehilfe in Ausführung der übertragenen Tätigkeit verursacht. Für private Handlungen haftet der Mitarbeiter allein.",
+   "ref": "§ 831 BGB"
+  },
+  {
+   "id": "A3-042",
+   "type": "single",
+   "q": "Was ist Schmerzensgeld im Sinne von § 253 Abs. 2 BGB?",
+   "options": [
+    "Eine Geldstrafe, die an den Staat gezahlt wird",
+    "Eine billige Entschädigung in Geld für einen Schaden, der kein Vermögensschaden ist",
+    "Der Ersatz von Reparaturkosten an einem Fahrzeug",
+    "Der Lohn, den ein verletzter Arbeitnehmer weiter erhält"
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Schmerzensgeld gleicht immaterielle Schäden aus, zum Beispiel Schmerzen oder seelische Belastungen nach einer Verletzung.",
+   "ref": "§ 253 Abs. 2 BGB"
+  },
+  {
+   "id": "A3-043",
+   "type": "multi",
+   "q": "Bei welchen Rechtsgutverletzungen kann nach § 253 Abs. 2 BGB Schmerzensgeld verlangt werden?",
+   "options": [
+    "Bei einer Verletzung des Körpers oder der Gesundheit",
+    "Bei der Beschädigung eines Autos",
+    "Bei einer Verletzung der Freiheit",
+    "Bei einer verspäteten Lieferung"
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "explain": "§ 253 Abs. 2 BGB nennt die Verletzung des Körpers, der Gesundheit, der Freiheit und der sexuellen Selbstbestimmung. Reine Sachschäden begründen kein Schmerzensgeld.",
+   "ref": "§ 253 Abs. 2 BGB"
+  },
+  {
+   "id": "A3-044",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter hält eine Person ohne rechtlichen Grund zwei Stunden in einem Raum fest. Welche zivilrechtlichen Folgen kommen in Betracht?",
+   "options": [
+    "Keine, weil er im Auftrag seines Arbeitgebers gehandelt hat",
+    "Nur ein Hausverbot für den Mitarbeiter",
+    "Schadensersatz nach § 823 Abs. 1 BGB wegen Verletzung der Freiheit und Schmerzensgeld nach § 253 Abs. 2 BGB",
+    "Nur ein Anspruch auf Entschuldigung"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Die Freiheit ist in § 823 Abs. 1 BGB geschützt. Bei einer widerrechtlichen Freiheitsentziehung kann auch Schmerzensgeld verlangt werden. Strafrechtlich kommt zusätzlich Freiheitsberaubung (§ 239 StGB) in Betracht.",
+   "ref": "§§ 823, 253 Abs. 2 BGB"
+  },
+  {
+   "id": "A3-045",
+   "type": "single",
+   "q": "Was ist nach § 249 Abs. 1 BGB der Grundsatz beim Schadensersatz?",
+   "options": [
+    "Der Schädiger muss immer den doppelten Wert zahlen.",
+    "Der Geschädigte erhält stets nur einen Gutschein.",
+    "Es ist der Zustand herzustellen, der ohne das schädigende Ereignis bestehen würde.",
+    "Der Schaden wird zwischen beiden Parteien geteilt."
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Nach § 249 Abs. 1 BGB gilt die Naturalrestitution: Der frühere Zustand ist wiederherzustellen. Bei Sachschäden kann stattdessen (§ 249 Abs. 2 BGB) der dafür nötige Geldbetrag verlangt werden.",
+   "ref": "§ 249 BGB"
+  },
+  {
+   "id": "A3-046",
+   "type": "multi",
+   "q": "Ein fünfjähriges Kind zerkratzt auf einem bewachten Parkplatz absichtlich ein Auto. Welche Aussagen sind nach dem BGB richtig?",
+   "options": [
+    "Das Kind haftet voll, weil es absichtlich gehandelt hat.",
+    "Das Kind ist für den Schaden nicht verantwortlich, weil es noch nicht sieben Jahre alt ist.",
+    "Eine Haftung der Eltern wegen Verletzung der Aufsichtspflicht kann in Betracht kommen.",
+    "Das Kind haftet, wenn es den Schaden zugibt."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Wer nicht das siebente Lebensjahr vollendet hat, ist für einen Schaden, den er einem anderen zufügt, nicht verantwortlich (§ 828 Abs. 1 BGB). Eine Haftung der Aufsichtspflichtigen nach § 832 BGB ist möglich.",
+   "ref": "§§ 828, 832 BGB"
+  },
+  {
+   "id": "A3-047",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter findet auf dem privaten Heimweg auf dem Gehweg eine Geldbörse mit 80 Euro, aber ohne Ausweis oder Hinweis auf den Eigentümer. Er nimmt sie an sich. Was muss er tun?",
+   "options": [
+    "Er darf das Geld behalten, weil der Eigentümer unbekannt ist.",
+    "Er muss die Geldbörse sofort wieder auf den Boden legen.",
+    "Er muss den Fund nur melden, wenn der Wert über 100 Euro liegt.",
+    "Er muss den Fund unverzüglich der zuständigen Behörde (z. B. Fundbüro) anzeigen."
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Ist der Empfangsberechtigte unbekannt, muss der Finder den Fund unverzüglich der zuständigen Behörde anzeigen (§ 965 Abs. 2 BGB). Die Bagatellgrenze von 10 Euro ist hier überschritten.",
+   "ref": "§ 965 BGB"
+  },
+  {
+   "id": "A3-048",
+   "type": "single",
+   "q": "Bis zu welchem Wert einer Fundsache ist die Anzeige bei der zuständigen Behörde nach § 965 Abs. 2 BGB nicht erforderlich?",
+   "options": [
+    "Bis 5 Euro",
+    "Bis 10 Euro",
+    "Bis 50 Euro",
+    "Bis 100 Euro"
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Ist die Sache nicht mehr als 10 Euro wert, bedarf es der Anzeige bei der Behörde nicht.",
+   "ref": "§ 965 Abs. 2 BGB"
+  },
+  {
+   "id": "A3-049",
+   "type": "single",
+   "q": "Eine Fundsache hat einen Wert von 300 Euro. Wie hoch ist der gesetzliche Finderlohn?",
+   "options": [
+    "15 Euro",
+    "9 Euro",
+    "30 Euro",
+    "Es gibt keinen gesetzlichen Finderlohn."
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "Der Finderlohn beträgt von dem Wert der Sache bis 500 Euro 5 Prozent, vom Mehrwert 3 Prozent (§ 971 BGB). 5 Prozent von 300 Euro sind 15 Euro.",
+   "ref": "§ 971 BGB"
+  },
+  {
+   "id": "A3-050",
+   "type": "single",
+   "q": "Wann erwirbt ein Finder in der Regel das Eigentum an einer Fundsache, die er bei der Behörde angezeigt hat?",
+   "options": [
+    "Sofort mit dem Fund",
+    "Nach zwei Wochen",
+    "Nach drei Jahren",
+    "Mit Ablauf von sechs Monaten nach der Anzeige, wenn sich kein Empfangsberechtigter gemeldet hat"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Nach § 973 BGB erwirbt der Finder mit Ablauf von sechs Monaten nach der Anzeige bei der Behörde das Eigentum, wenn kein Empfangsberechtigter bekannt geworden ist oder sein Recht angemeldet hat.",
+   "ref": "§ 973 BGB"
+  },
+  {
+   "id": "A3-051",
+   "type": "multi",
+   "q": "Welche Pflichten hat ein Finder nach dem BGB?",
+   "options": [
+    "Er darf die Sache bis zur Rückgabe privat benutzen.",
+    "Er muss den Fund unverzüglich anzeigen.",
+    "Er muss die Sache verwahren.",
+    "Er muss die Sache sofort verkaufen und den Erlös aufbewahren."
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "explain": "Der Finder hat eine Anzeigepflicht (§ 965 BGB) und eine Verwahrungspflicht (§ 966 BGB). Eine Versteigerung ist nur in Ausnahmefällen, etwa bei drohendem Verderb, vorgesehen.",
+   "ref": "§§ 965, 966 BGB"
+  },
+  {
+   "id": "A3-052",
+   "type": "single",
+   "q": "Ein Fahrgast findet in einem Linienbus ein Smartphone. Was ist nach § 978 BGB vorgeschrieben?",
+   "options": [
+    "Er darf es behalten, wenn sich der Eigentümer nicht innerhalb eines Tages meldet.",
+    "Er muss es unverzüglich beim Verkehrsunternehmen bzw. dessen Personal abliefern.",
+    "Er muss es zur nächsten Polizeidienststelle bringen und dort sechs Monate warten.",
+    "Er muss es dem nächsten Fahrgast übergeben."
+   ],
+   "correct": [
+    1
+   ],
+   "explain": "Wer eine Sache in den Geschäftsräumen oder Beförderungsmitteln einer Behörde oder einer dem öffentlichen Verkehr dienenden Verkehrsanstalt findet, muss sie unverzüglich dort abliefern. Einen Finderlohn gibt es hier nur, wenn die Sache mindestens 50 Euro wert ist, und zwar nur in halber Höhe (§ 978 Abs. 2 BGB).",
+   "ref": "§ 978 BGB"
+  },
+  {
+   "id": "A3-053",
+   "type": "multi",
+   "q": "Woraus kann sich das Hausrecht ergeben?",
+   "options": [
+    "Aus dem Gewaltmonopol des Staates",
+    "Aus dem Eigentum an einem Grundstück oder Gebäude",
+    "Aus dem Bewacherregister",
+    "Aus dem Besitz, zum Beispiel als Mieter"
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Das Hausrecht folgt aus dem Eigentum (§§ 903, 1004 BGB) oder dem Besitz (§§ 858 ff. BGB). Der Inhaber bestimmt, wer die Räume betreten darf.",
+   "ref": "§§ 903, 1004, 858 ff. BGB"
+  },
+  {
+   "id": "A3-054",
+   "type": "multi",
+   "q": "Wer kann das Hausrecht ausüben?",
+   "options": [
+    "Jeder Passant, der eine Störung bemerkt",
+    "Der Mieter einer Wohnung",
+    "Der Vermieter in der vermieteten Wohnung jederzeit auch gegen den Willen des Mieters",
+    "Ein vom Hausrechtsinhaber beauftragter Sicherheitsdienst im Rahmen des Auftrags"
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Der Mieter hat als Besitzer das Hausrecht in seiner Wohnung, auch gegenüber dem Vermieter. Der Hausrechtsinhaber kann die Ausübung des Hausrechts auf einen Sicherheitsdienst übertragen.",
+   "ref": "§§ 858 ff., 903, 1004 BGB"
+  },
+  {
+   "id": "A3-055",
+   "type": "single",
+   "q": "Was kann ein Eigentümer nach § 1004 BGB verlangen, wenn sein Eigentum gestört wird?",
+   "options": [
+    "Die Beseitigung der Beeinträchtigung und bei Wiederholungsgefahr Unterlassung",
+    "Nur eine Geldstrafe für den Störer",
+    "Die sofortige Inhaftierung des Störers",
+    "Nur eine Entschuldigung"
+   ],
+   "correct": [
+    0
+   ],
+   "explain": "§ 1004 BGB gibt dem Eigentümer einen Beseitigungsanspruch und, wenn weitere Beeinträchtigungen drohen, einen Unterlassungsanspruch. Darauf beruht zum Beispiel ein Hausverbot.",
+   "ref": "§ 1004 BGB"
+  },
+  {
+   "id": "A3-056",
+   "type": "single",
+   "q": "Ein Sicherheitsmitarbeiter fordert in einem Einkaufszentrum eine Person, die Kunden belästigt, im Auftrag des Betreibers auf, das Gebäude zu verlassen. Auf welcher Grundlage handelt er?",
+   "options": [
+    "Auf Grundlage polizeilicher Befugnisse",
+    "Auf Grundlage des Strafantrags",
+    "Auf Grundlage des ihm vom Betreiber übertragenen Hausrechts",
+    "Auf Grundlage der Selbsthilfe nach § 229 BGB"
+   ],
+   "correct": [
+    2
+   ],
+   "explain": "Der Betreiber hat als Eigentümer oder Besitzer das Hausrecht und kann dessen Ausübung dem Sicherheitsdienst übertragen. Sicherheitsmitarbeiter haben keine polizeilichen Befugnisse.",
+   "ref": "§§ 903, 1004, 859 BGB"
+  },
+  {
+   "id": "A3-057",
+   "type": "single",
+   "q": "Welcher Vertragstyp liegt bei einem Bewachungsvertrag in der Regel vor?",
+   "options": [
+    "Kaufvertrag",
+    "Werkvertrag",
+    "Mietvertrag",
+    "Dienstvertrag"
+   ],
+   "correct": [
+    3
+   ],
+   "explain": "Beim Bewachungsvertrag wird in der Regel die Bewachungstätigkeit geschuldet, nicht ein bestimmter Erfolg. Daher ist er grundsätzlich ein Dienstvertrag (§ 611 BGB).",
+   "ref": "§ 611 BGB"
+  },
+  {
+   "id": "A3-058",
+   "type": "multi",
+   "q": "Welche Aussagen zum Bewachungsvertrag als Dienstvertrag sind richtig?",
+   "options": [
+    "Das Bewachungsunternehmen garantiert, dass im Objekt niemals ein Schaden entsteht.",
+    "Das Bewachungsunternehmen schuldet die vereinbarte Bewachungstätigkeit.",
+    "Das Bewachungsunternehmen wird Eigentümer des bewachten Objekts.",
+    "Der Auftraggeber schuldet die vereinbarte Vergütung."
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Beim Dienstvertrag wird die Tätigkeit geschuldet, nicht der Erfolg (anders beim Werkvertrag, § 631 BGB). Der Auftraggeber schuldet die Vergütung.",
+   "ref": "§§ 611, 631 BGB"
+  },
+  {
+   "id": "A3-059",
+   "type": "multi",
+   "q": "Welche Aussagen zu den Vertragsbeziehungen im Bewachungsgewerbe sind richtig?",
+   "options": [
+    "Der Sicherheitsmitarbeiter schließt im Regelfall selbst einen Vertrag mit dem Kunden.",
+    "Der Bewachungsvertrag wird zwischen dem Bewachungsunternehmen und dem Auftraggeber geschlossen.",
+    "Die Polizei ist immer Vertragspartner des Bewachungsvertrags.",
+    "Der Sicherheitsmitarbeiter steht in einem Arbeitsvertrag mit dem Bewachungsunternehmen."
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Vertragspartner des Kunden ist das Bewachungsunternehmen. Der Mitarbeiter ist beim Unternehmen angestellt (Arbeitsvertrag, § 611a BGB) und wird in dessen Auftrag beim Kunden tätig.",
+   "ref": "§§ 611, 611a BGB"
+  },
+  {
+   "id": "A3-060",
+   "type": "multi",
+   "q": "Welche Aussagen zum Vertragsschluss nach dem BGB sind richtig?",
+   "options": [
+    "Ein Vertrag ist immer nur mit notarieller Beurkundung wirksam.",
+    "Ein Vertrag kommt durch zwei übereinstimmende Willenserklärungen zustande: Angebot und Annahme.",
+    "Ein Vertrag wird erst durch die Anmeldung beim Gewerbeamt wirksam.",
+    "Viele Verträge können auch mündlich wirksam geschlossen werden."
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "explain": "Ein Vertrag entsteht durch Angebot und Annahme (§§ 145 ff. BGB). Viele Verträge sind formfrei, also auch mündlich wirksam.",
+   "ref": "§§ 145 ff. BGB"
+  }
+ ]
 }
