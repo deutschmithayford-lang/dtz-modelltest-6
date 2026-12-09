@@ -8,7 +8,7 @@ YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 8 Minuten
 
 **Sprechertext:**
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany e.V. In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
 
 ## Szene 2: Grundlagen der Kommunikation
 
@@ -96,13 +96,13 @@ Du bist das Aushängeschild deiner Firma und des Auftraggebers. Gepflegte, volls
 
 **Sprechertext:**
 
-Fassen wir zusammen. Eine Nachricht hat vier Seiten: Sachinhalt, Selbstkundgabe, Beziehung und Appell. Aktives Zuhören und Ich-Botschaften verhindern Streit. Glasl beschreibt neun Eskalationsstufen. Greif früh ein, halte Abstand, sprich ruhig und lass dein Gegenüber das Gesicht wahren. Unter Stress steigt der Puls und es kommt zum Tunnelblick. Bei Gruppen gilt: nie allein hinein, Rückzugsweg frei. Hilflosen Menschen musst du helfen. Diskriminierung ist verboten, auch beim Einlass. Und vor allem: Deine eigene Sicherheit hat Vorrang. Teste dein Wissen jetzt mit den Übungsfragen zu diesem Sachgebiet.
+Fassen wir zusammen. Eine Nachricht hat vier Seiten: Sachinhalt, Selbstkundgabe, Beziehung und Appell. Aktives Zuhören und Ich-Botschaften helfen, Streit zu vermeiden. Glasl beschreibt neun Eskalationsstufen. Greif früh ein, halte Abstand, sprich ruhig und lass dein Gegenüber das Gesicht wahren. Unter Stress steigt der Puls und es kommt zum Tunnelblick. Bei Gruppen gilt: nie allein hinein, Rückzugsweg frei. Hilflosen Menschen musst du helfen. Diskriminierung ist verboten, auch beim Einlass. Und vor allem: Deine eigene Sicherheit hat Vorrang. Teste dein Wissen jetzt mit den Übungsfragen zu diesem Sachgebiet.
 
 ---
 
 ## Gesamter Sprechertext (für ElevenLabs)
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany e.V. In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
 
 Bei jeder Kommunikation gibt es einen Sender und einen Empfänger. Der Sender verschlüsselt seine Gedanken, der Empfänger entschlüsselt sie. Durch Rückmeldung merkt der Sender, ob er richtig verstanden wurde. Wir kommunizieren mit Worten, aber auch ohne Worte: mit Mimik, Gestik, Körperhaltung und Abstand. Paul Watzlawick sagt: Man kann nicht nicht kommunizieren. Ein Beispiel: Du stehst am Eingang mit verschränkten Armen und schaust weg. Auch ohne ein Wort wirkst du abweisend. Prüfungstipp: Mimik, Gestik und Körperhaltung gehören zur nonverbalen Kommunikation, die Wortwahl nicht.
 
@@ -124,4 +124,4 @@ Interkulturelle Kompetenz bedeutet, mit Menschen anderer Kulturen respektvoll un
 
 Du bist das Aushängeschild deiner Firma und des Auftraggebers. Gepflegte, vollständige Dienstkleidung und ein höflicher, sachlicher Ton schaffen Vertrauen. Das kann Konflikte schon im Vorfeld verhindern. Private Telefonate oder Rauchen am Posten wirken unprofessionell. Deine Kunden sind nicht nur der Auftraggeber, sondern auch Besucher, Beschäftigte und Gäste im Objekt. Ein Beispiel: Ein Besucher beschwert sich laut über die Wartezeit. Du hörst zu, zeigst Verständnis, informierst sachlich und bietest wenn möglich eine Lösung an. Prüfungstipp: Kundenorientierung heißt zuhören und helfen, nicht auf Vorschriften verweisen und sich abwenden.
 
-Fassen wir zusammen. Eine Nachricht hat vier Seiten: Sachinhalt, Selbstkundgabe, Beziehung und Appell. Aktives Zuhören und Ich-Botschaften verhindern Streit. Glasl beschreibt neun Eskalationsstufen. Greif früh ein, halte Abstand, sprich ruhig und lass dein Gegenüber das Gesicht wahren. Unter Stress steigt der Puls und es kommt zum Tunnelblick. Bei Gruppen gilt: nie allein hinein, Rückzugsweg frei. Hilflosen Menschen musst du helfen. Diskriminierung ist verboten, auch beim Einlass. Und vor allem: Deine eigene Sicherheit hat Vorrang. Teste dein Wissen jetzt mit den Übungsfragen zu diesem Sachgebiet.
+Fassen wir zusammen. Eine Nachricht hat vier Seiten: Sachinhalt, Selbstkundgabe, Beziehung und Appell. Aktives Zuhören und Ich-Botschaften helfen, Streit zu vermeiden. Glasl beschreibt neun Eskalationsstufen. Greif früh ein, halte Abstand, sprich ruhig und lass dein Gegenüber das Gesicht wahren. Unter Stress steigt der Puls und es kommt zum Tunnelblick. Bei Gruppen gilt: nie allein hinein, Rückzugsweg frei. Hilflosen Menschen musst du helfen. Diskriminierung ist verboten, auch beim Einlass. Und vor allem: Deine eigene Sicherheit hat Vorrang. Teste dein Wissen jetzt mit den Übungsfragen zu diesem Sachgebiet.
