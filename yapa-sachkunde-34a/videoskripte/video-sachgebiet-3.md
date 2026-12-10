@@ -1,6 +1,6 @@
 # Sachgebiet 3: Bürgerliches Gesetzbuch einfach erklärt
 
-YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 9 Minuten
+YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 8 Minuten
 
 ## Szene 1: Begrüßung und Überblick
 
@@ -8,7 +8,7 @@ YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 9 Minuten
 
 **Sprechertext:**
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das Bürgerliche Gesetzbuch. Es regelt die Rechte zwischen Privatpersonen. Für dich als Sicherheitsmitarbeiter ist es sehr wichtig. Denn du hast keine Rechte wie die Polizei. Du hast die gleichen Rechte wie jeder andere Mensch. Diese Rechte nennt man auch Jedermannsrechte. Wir sprechen über Besitz und Eigentum, Notwehr, Notstand, Selbsthilfe, Schadensersatz, Fundsachen und das Hausrecht. Los geht's.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um das Bürgerliche Gesetzbuch. Es regelt die Rechte zwischen Privatpersonen. Für dich als Sicherheitsmitarbeiter ist es sehr wichtig. Denn du hast keine Rechte wie die Polizei. Du hast die gleichen Rechte wie jeder andere Mensch. Diese Rechte nennt man auch Jedermannsrechte. Wir sprechen über Besitz und Eigentum, Notwehr, Notstand, Selbsthilfe, Schadensersatz, Fundsachen und das Hausrecht. Los geht's.
 
 ## Szene 2: Rechtsfähigkeit und Geschäftsfähigkeit
 
@@ -102,7 +102,7 @@ Fassen wir zusammen. Mit sieben Jahren wird man beschränkt geschäftsfähig, mi
 
 ## Gesamter Sprechertext (für ElevenLabs)
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das Bürgerliche Gesetzbuch. Es regelt die Rechte zwischen Privatpersonen. Für dich als Sicherheitsmitarbeiter ist es sehr wichtig. Denn du hast keine Rechte wie die Polizei. Du hast die gleichen Rechte wie jeder andere Mensch. Diese Rechte nennt man auch Jedermannsrechte. Wir sprechen über Besitz und Eigentum, Notwehr, Notstand, Selbsthilfe, Schadensersatz, Fundsachen und das Hausrecht. Los geht's.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um das Bürgerliche Gesetzbuch. Es regelt die Rechte zwischen Privatpersonen. Für dich als Sicherheitsmitarbeiter ist es sehr wichtig. Denn du hast keine Rechte wie die Polizei. Du hast die gleichen Rechte wie jeder andere Mensch. Diese Rechte nennt man auch Jedermannsrechte. Wir sprechen über Besitz und Eigentum, Notwehr, Notstand, Selbsthilfe, Schadensersatz, Fundsachen und das Hausrecht. Los geht's.
 
 Rechtsfähig bist du ab der Vollendung der Geburt. Das heißt: Du kannst Rechte und Pflichten haben. Geschäftsfähigkeit bedeutet: Du kannst selbst wirksam Verträge schließen. Kinder unter sieben Jahren sind geschäftsunfähig. Von sieben bis unter achtzehn Jahren ist man beschränkt geschäftsfähig. Dann braucht man meistens die Zustimmung der Eltern. Kauft ein Jugendlicher aber etwas und bezahlt es sofort mit seinem Taschengeld, ist der Vertrag wirksam. Das ist der Taschengeldparagraf. Mit achtzehn Jahren ist man volljährig und voll geschäftsfähig. Ein Beispiel: Ein sechsjähriges Kind kann im Kiosk keinen wirksamen Kaufvertrag schließen. Prüfungstipp: Merke dir die Altersgrenzen sieben und achtzehn. Und: Kinder unter sieben Jahren haften auch nicht selbst für Schäden.
 

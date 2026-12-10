@@ -15,7 +15,7 @@ Lern- und Prüfungstrainer von YAPA Germany e.V. für die IHK-Sachkundeprüfung 
   - Lerntext und Fachbegriffe
   - Lernkarten
   - Übungsmodus mit Sofort-Feedback, Erklärung und Rechtsgrundlage
-- **Videoerklärungen**: ein Videoskript pro Sachgebiet mit Szenen, Bild/Einblendung und Sprechertext für ElevenLabs. Kopierbar, vorlesbar und druckbar.
+- **Videoerklärungen**: ein Lernvideo (MP4, Full HD, deutsche Sprecherstimme, Untertitel) pro Sachgebiet im Ordner `videos/`, dazu das komplette Videoskript mit Szenen, Bild/Einblendung und Sprechertext. Kopierbar, vorlesbar und druckbar.
 - **50 Modelltests**:
   - je 40 Fragen aus allen Sachgebieten
   - 60 Minuten Zeitlimit
@@ -35,8 +35,20 @@ Lern- und Prüfungstrainer von YAPA Germany e.V. für die IHK-Sachkundeprüfung 
 ## Veröffentlichen (Netlify)
 `dist/yapa-sachkunde-34a-netlify.zip` entpacken und den Ordner auf https://app.netlify.com/drop ziehen. Die App funktioniert auch offline, wenn man die `index.html` direkt öffnet.
 
-## Videos einbinden
-In `app.js` bei `VIDEO_URLS` den Link eintragen (YouTube, Vimeo oder MP4), zum Beispiel `3: "https://youtu.be/XXXX"`. Danach neu packen.
+## Videos
+Die Videos `videos/sachgebiet-1.mp4` … `-7.mp4` (mit Untertiteln `.vtt`) entstehen automatisch aus `data/video1.json` … `video7.json`:
+
+```
+pip install piper-tts            # freie Sprachausgabe
+# Stimme de_DE-thorsten-high (.onnx + .onnx.json) von huggingface.co/rhasspy/piper-voices laden
+python3 video-tool/make_videos.py PFAD/de_DE-thorsten-high.onnx        # alle 7
+python3 video-tool/make_videos.py PFAD/de_DE-thorsten-high.onnx 4      # nur Sachgebiet 4
+```
+
+Benötigt ffmpeg, Node.js und Playwright (Folien werden mit `video-tool/render_slides.cjs` gerendert).
+Pro Satz entsteht eine Folie in den YAPA-Farben; Ton: Piper-Stimme „Thorsten“ (frei nutzbar).
+
+Eigene Videos (z. B. mit ElevenLabs oder einer echten Sprecherin) statt der Piper-Videos: in `app.js` bei `VIDEO_URLS` einen YouTube-, Vimeo- oder MP4-Link eintragen, zum Beispiel `3: "https://youtu.be/XXXX"`. Danach neu packen.
 
 ## Glossar bearbeiten
 Deutsche Begriffe, leichtes Deutsch und Suchwörter stehen in `data/glossar.json`, die Übersetzungen in `data/glossar_en.json`, `glossar_fr.json`, `glossar_tr.json`, `glossar_ar.json`, `glossar_fa.json`, `glossar_es.json`, `glossar_ps.json` und `glossar_bg.json`. `python3 build.py` prüft, dass jeder Begriff in jeder Sprache übersetzt ist und in der richtigen Schrift steht.

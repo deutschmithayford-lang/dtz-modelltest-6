@@ -8,7 +8,7 @@ YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 8 Minuten
 
 **Sprechertext:**
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um die Unfallverhütungsvorschrift Wach- und Sicherungsdienste. Ihr offizieller Name ist Vorschrift 23 der Deutschen Gesetzlichen Unfallversicherung. Diese Vorschrift soll dich bei der Arbeit vor Unfällen und Gesundheitsgefahren schützen. Wir schauen uns an, welche Pflichten dein Arbeitgeber hat und welche Pflichten du hast. Außerdem geht es um Hunde, Schusswaffen, Alarmierung, Schutzausrüstung, Unfälle und Erste Hilfe.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um die Unfallverhütungsvorschrift Wach- und Sicherungsdienste. Ihr offizieller Name ist Vorschrift 23 der Deutschen Gesetzlichen Unfallversicherung. Diese Vorschrift soll dich bei der Arbeit vor Unfällen und Gesundheitsgefahren schützen. Wir schauen uns an, welche Pflichten dein Arbeitgeber hat und welche Pflichten du hast. Außerdem geht es um Hunde, Schusswaffen, Alarmierung, Schutzausrüstung, Unfälle und Erste Hilfe.
 
 ## Szene 2: Unfallversicherung und Geltungsbereich
 
@@ -94,7 +94,7 @@ Fassen wir zusammen. Zuständig ist die Verwaltungs-Berufsgenossenschaft, die Be
 
 ## Gesamter Sprechertext (für ElevenLabs)
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um die Unfallverhütungsvorschrift Wach- und Sicherungsdienste. Ihr offizieller Name ist Vorschrift 23 der Deutschen Gesetzlichen Unfallversicherung. Diese Vorschrift soll dich bei der Arbeit vor Unfällen und Gesundheitsgefahren schützen. Wir schauen uns an, welche Pflichten dein Arbeitgeber hat und welche Pflichten du hast. Außerdem geht es um Hunde, Schusswaffen, Alarmierung, Schutzausrüstung, Unfälle und Erste Hilfe.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um die Unfallverhütungsvorschrift Wach- und Sicherungsdienste. Ihr offizieller Name ist Vorschrift 23 der Deutschen Gesetzlichen Unfallversicherung. Diese Vorschrift soll dich bei der Arbeit vor Unfällen und Gesundheitsgefahren schützen. Wir schauen uns an, welche Pflichten dein Arbeitgeber hat und welche Pflichten du hast. Außerdem geht es um Hunde, Schusswaffen, Alarmierung, Schutzausrüstung, Unfälle und Erste Hilfe.
 
 Unfallverhütungsvorschriften werden von den Trägern der gesetzlichen Unfallversicherung erlassen. Für Bewachungsunternehmen ist die Verwaltungs-Berufsgenossenschaft zuständig. Die Beiträge zahlt allein der Arbeitgeber, nicht du. Die Vorschrift für Wach- und Sicherungsdienste gilt für den Unternehmer und für die versicherten Beschäftigten. Dazu kommen allgemeine Regeln aus der Vorschrift 1 „Grundsätze der Prävention“ und aus dem Arbeitsschutzgesetz. Ein Beispiel: Du arbeitest als Objektschützer in einem Bürogebäude. Auch für dich gelten diese Regeln, egal ob Tag- oder Nachtschicht. Prüfungstipp: Merke dir den Namen Verwaltungs-Berufsgenossenschaft. Und denk daran: Die Unfallverhütungsvorschrift verpflichtet beide Seiten, den Unternehmer und dich.
 

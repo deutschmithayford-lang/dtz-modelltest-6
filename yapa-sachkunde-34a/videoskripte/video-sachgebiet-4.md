@@ -8,7 +8,7 @@ YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 9 Minuten
 
 **Sprechertext:**
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um Sachgebiet vier: Straf- und Strafverfahrensrecht einschließlich Umgang mit Waffen. Du lernst, wann eine Tat strafbar ist, wann du dich wehren darfst und welche Straftaten im Sicherheitsdienst oft vorkommen.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um Sachgebiet vier: Straf- und Strafverfahrensrecht einschließlich Umgang mit Waffen. Du lernst, wann eine Tat strafbar ist, wann du dich wehren darfst und welche Straftaten im Sicherheitsdienst oft vorkommen.
 
 ## Szene 2: Keine Strafe ohne Gesetz, Verbrechen und Vergehen
 
@@ -110,7 +110,7 @@ Fassen wir zusammen. Ein Verbrechen hat eine Mindeststrafe von einem Jahr Freihe
 
 ## Gesamter Sprechertext (für ElevenLabs)
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um Sachgebiet vier: Straf- und Strafverfahrensrecht einschließlich Umgang mit Waffen. Du lernst, wann eine Tat strafbar ist, wann du dich wehren darfst und welche Straftaten im Sicherheitsdienst oft vorkommen.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um Sachgebiet vier: Straf- und Strafverfahrensrecht einschließlich Umgang mit Waffen. Du lernst, wann eine Tat strafbar ist, wann du dich wehren darfst und welche Straftaten im Sicherheitsdienst oft vorkommen.
 
 Der wichtigste Grundsatz lautet: Keine Strafe ohne Gesetz. Eine Tat kann nur bestraft werden, wenn sie schon vor der Tat gesetzlich unter Strafe stand. Ein Verbrechen ist eine Tat, die mindestens mit einem Jahr Freiheitsstrafe bedroht ist. Beispiele sind Raub und räuberischer Diebstahl. Alle Taten mit einer geringeren Mindeststrafe sind Vergehen, zum Beispiel Diebstahl oder Hausfriedensbruch. Prüfungstipp: Entscheidend ist immer die Mindeststrafe, nicht die Höchststrafe. Deshalb ist auch die gefährliche Körperverletzung ein Vergehen.
 

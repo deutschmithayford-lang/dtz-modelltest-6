@@ -1,6 +1,6 @@
 # Sachgebiet 7: Grundzüge der Sicherheitstechnik einfach erklärt
 
-YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 8 Minuten
+YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 7 Minuten
 
 ## Szene 1: Begrüßung und Überblick
 
@@ -8,7 +8,7 @@ YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 8 Minuten
 
 **Sprechertext:**
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um die Grundzüge der Sicherheitstechnik. Du lernst den Unterschied zwischen mechanischer und elektronischer Sicherung kennen. Wir sprechen über Gefahrenmeldeanlagen und die wichtigsten Melder. Danach geht es um Videotechnik, Zutrittskontrolle und Schließanlagen. Zum Schluss lernst du die Brandklassen, den richtigen Umgang mit Feuerlöschern, die Regeln für Fluchtwege und wie du einen Notruf richtig absetzt.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um die Grundzüge der Sicherheitstechnik. Du lernst den Unterschied zwischen mechanischer und elektronischer Sicherung kennen. Wir sprechen über Gefahrenmeldeanlagen und die wichtigsten Melder. Danach geht es um Videotechnik, Zutrittskontrolle und Schließanlagen. Zum Schluss lernst du die Brandklassen, den richtigen Umgang mit Feuerlöschern, die Regeln für Fluchtwege und wie du einen Notruf richtig absetzt.
 
 ## Szene 2: Mechanische und elektronische Sicherung
 
@@ -94,7 +94,7 @@ Fassen wir zusammen. Mechanische Sicherungen halten Täter auf, elektronische An
 
 ## Gesamter Sprechertext (für ElevenLabs)
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um die Grundzüge der Sicherheitstechnik. Du lernst den Unterschied zwischen mechanischer und elektronischer Sicherung kennen. Wir sprechen über Gefahrenmeldeanlagen und die wichtigsten Melder. Danach geht es um Videotechnik, Zutrittskontrolle und Schließanlagen. Zum Schluss lernst du die Brandklassen, den richtigen Umgang mit Feuerlöschern, die Regeln für Fluchtwege und wie du einen Notruf richtig absetzt.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um die Grundzüge der Sicherheitstechnik. Du lernst den Unterschied zwischen mechanischer und elektronischer Sicherung kennen. Wir sprechen über Gefahrenmeldeanlagen und die wichtigsten Melder. Danach geht es um Videotechnik, Zutrittskontrolle und Schließanlagen. Zum Schluss lernst du die Brandklassen, den richtigen Umgang mit Feuerlöschern, die Regeln für Fluchtwege und wie du einen Notruf richtig absetzt.
 
 Mechanische Sicherungen sind zum Beispiel einbruchhemmende Türen, Fenster, Gitter und gute Schlösser. Sie leisten Widerstand und kosten den Täter Zeit. Elektronische Anlagen wie eine Einbruchmeldeanlage halten niemanden auf. Sie erkennen eine Gefahr und melden sie. Beide ergänzen sich. Die Mechanik verschafft Zeit, und die Elektronik sorgt dafür, dass in dieser Zeit Hilfe kommt. Ein Beispiel: Ein Täter versucht, ein Lagertor aufzubrechen. Das stabile Tor hält ihn auf, und der Melder alarmiert schon beim ersten Versuch. Prüfungstipp: Ein Bewegungsmelder oder eine Kamera gehört zur elektronischen, nicht zur mechanischen Sicherung.
 

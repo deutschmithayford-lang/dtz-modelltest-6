@@ -22,7 +22,8 @@
   };
   // Links zu den fertigen Erklärvideos hier eintragen (YouTube-, Vimeo- oder MP4-Link).
   // Leer = In der App wird das Videoskript angezeigt.
-  var VIDEO_URLS = { 1: "", 2: "", 3: "", 4: "", 5: "", 6: "", 7: "" };
+  // Eigene Lernvideos (Ordner videos/). Ein YouTube- oder Vimeo-Link hier ersetzt das lokale Video.
+  var VIDEO_URLS = { 1: "videos/sachgebiet-1.mp4", 2: "videos/sachgebiet-2.mp4", 3: "videos/sachgebiet-3.mp4", 4: "videos/sachgebiet-4.mp4", 5: "videos/sachgebiet-5.mp4", 6: "videos/sachgebiet-6.mp4", 7: "videos/sachgebiet-7.mp4" };
   var KEYS = ["A", "B", "C", "D"];
   var STORE_KEY = "yapa34a:v1";
 
@@ -186,7 +187,9 @@
     if (m) return '<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '" title="Erklärvideo" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>';
     m = url.match(/vimeo\.com\/(\d+)/);
     if (m) return '<div class="video"><iframe src="https://player.vimeo.com/video/' + m[1] + '" title="Erklärvideo" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>';
-    return '<div class="video"><video src="' + esc(url) + '" controls preload="metadata"></video></div>';
+    var track = /\.mp4$/i.test(url) ? '<track kind="subtitles" srclang="de" label="Deutsch" src="' + esc(url.replace(/\.mp4$/i, ".vtt")) + '" default>' : "";
+    return '<div class="video"><video src="' + esc(url) + '" controls preload="metadata" playsinline>' + track + '</video></div>' +
+      '<div class="notice small no-print" id="vidmissing" hidden>Das Video konnte nicht geladen werden. Unten findest du das komplette Skript mit Sprechertext.</div>';
   }
 
   // Eigener Bestätigungsdialog (confirm() ist in eingebetteten Ansichten oft gesperrt)
@@ -296,11 +299,13 @@
       (url ? embed(url) : '<div class="notice small no-print" style="margin-bottom:14px">Das Video zu diesem Sachgebiet ist in Vorbereitung. Hier findest du schon das komplette Skript: Szenen, Einblendungen und Sprechertext. Du kannst es auch zum Lernen lesen.</div>') +
       '<div class="row no-print" style="margin:12px 0"><button class="btn" id="copy">Sprechertext kopieren (ElevenLabs)</button><button class="btn ghost" id="speak">▶ Vorlesen</button><button class="btn ghost" onclick="window.print()">Skript drucken</button><span class="small muted" id="copymsg"></span></div>' +
       '<div class="card">' + v.scenes.map(function (sc) {
-        return '<div class="review-item"><div class="meta"><span class="pill or">Szene ' + sc.nr + "</span> <strong>" + esc(sc.title) + "</strong></div>" +
+        return '<div class="review-item"><div class="meta"><span class="pill or">Teil ' + sc.nr + "</span> <strong>" + esc(sc.title) + "</strong></div>" +
           '<div class="small muted" style="margin:4px 0 8px"><strong>Bild / Einblendung:</strong> ' + esc(sc.visual) + "</div>" + paras(sc.narration) + "</div>";
       }).join("") + "</div>" +
       '<div class="row no-print" style="margin-top:14px"><a class="btn orange" href="#ueben-' + n + '">Jetzt üben</a><a class="btn ghost" href="#lernen-' + n + '">Trainingsseite</a></div>';
     view(html, "lernen");
+    var vid = document.querySelector(".video video");
+    if (vid) vid.addEventListener("error", function (e) { if (e.target !== vid && e.target.tagName !== "SOURCE") return; vid.parentNode.hidden = true; document.getElementById("vidmissing").hidden = false; }, true);
     on("#copy", "click", function () {
       var msg = document.getElementById("copymsg");
       (navigator.clipboard ? navigator.clipboard.writeText(full) : Promise.reject()).then(function () { msg.textContent = "Kopiert!"; }, function () { msg.textContent = "Kopieren nicht möglich – bitte Text markieren."; });

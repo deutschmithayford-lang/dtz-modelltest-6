@@ -1,13 +1,13 @@
 {
   "area": 7,
   "title": "Sachgebiet 7: Grundzüge der Sicherheitstechnik einfach erklärt",
-  "duration_min": 8,
+  "duration_min": 7,
   "scenes": [
     {
       "nr": 1,
       "title": "Begrüßung und Überblick",
       "visual": "YAPA-Logo, Titel 'Sachgebiet 7: Grundzüge der Sicherheitstechnik'. Themenliste: Mechanik und Elektronik, Gefahrenmeldeanlagen, Melder, Video, Zutrittskontrolle, Brandklassen, Feuerlöscher, Fluchtwege, Notruf.",
-      "narration": "Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um die Grundzüge der Sicherheitstechnik. Du lernst den Unterschied zwischen mechanischer und elektronischer Sicherung kennen. Wir sprechen über Gefahrenmeldeanlagen und die wichtigsten Melder. Danach geht es um Videotechnik, Zutrittskontrolle und Schließanlagen. Zum Schluss lernst du die Brandklassen, den richtigen Umgang mit Feuerlöschern, die Regeln für Fluchtwege und wie du einen Notruf richtig absetzt."
+      "narration": "Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um die Grundzüge der Sicherheitstechnik. Du lernst den Unterschied zwischen mechanischer und elektronischer Sicherung kennen. Wir sprechen über Gefahrenmeldeanlagen und die wichtigsten Melder. Danach geht es um Videotechnik, Zutrittskontrolle und Schließanlagen. Zum Schluss lernst du die Brandklassen, den richtigen Umgang mit Feuerlöschern, die Regeln für Fluchtwege und wie du einen Notruf richtig absetzt."
     },
     {
       "nr": 2,

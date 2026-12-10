@@ -8,7 +8,7 @@ YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 9 Minuten
 
 **Sprechertext:**
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das erste Sachgebiet: Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht. Du lernst, welche Grundrechte wichtig sind und warum nur der Staat Gewalt anwenden darf. Du erfährst, was die Polizei darf und was du als Sicherheitsmitarbeiter darfst. Danach schauen wir uns die Gewerbeordnung und die Bewachungsverordnung an. Zum Schluss geht es um Ordnungswidrigkeiten, Straftaten und das Hausrecht in öffentlichen Gebäuden. Los geht's.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um das erste Sachgebiet: Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht. Du lernst, welche Grundrechte wichtig sind und warum nur der Staat Gewalt anwenden darf. Du erfährst, was die Polizei darf und was du als Sicherheitsmitarbeiter darfst. Danach schauen wir uns die Gewerbeordnung und die Bewachungsverordnung an. Zum Schluss geht es um Ordnungswidrigkeiten, Straftaten und das Hausrecht in öffentlichen Gebäuden. Los geht's.
 
 ## Szene 2: Grundgesetz und Grundrechte
 
@@ -102,7 +102,7 @@ Fassen wir zusammen. Nur der Staat hat das Gewaltmonopol. Du hast als Sicherheit
 
 ## Gesamter Sprechertext (für ElevenLabs)
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das erste Sachgebiet: Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht. Du lernst, welche Grundrechte wichtig sind und warum nur der Staat Gewalt anwenden darf. Du erfährst, was die Polizei darf und was du als Sicherheitsmitarbeiter darfst. Danach schauen wir uns die Gewerbeordnung und die Bewachungsverordnung an. Zum Schluss geht es um Ordnungswidrigkeiten, Straftaten und das Hausrecht in öffentlichen Gebäuden. Los geht's.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um das erste Sachgebiet: Recht der öffentlichen Sicherheit und Ordnung einschließlich Gewerberecht. Du lernst, welche Grundrechte wichtig sind und warum nur der Staat Gewalt anwenden darf. Du erfährst, was die Polizei darf und was du als Sicherheitsmitarbeiter darfst. Danach schauen wir uns die Gewerbeordnung und die Bewachungsverordnung an. Zum Schluss geht es um Ordnungswidrigkeiten, Straftaten und das Hausrecht in öffentlichen Gebäuden. Los geht's.
 
 Das Grundgesetz ist unsere Verfassung. Am Anfang stehen die Grundrechte. Artikel 1 sagt: Die Würde des Menschen ist unantastbar. Artikel 2 schützt unter anderem das Leben, die körperliche Unversehrtheit und die Freiheit der Person. Artikel 13 schützt die Wohnung. Grundrechte sind vor allem Abwehrrechte der Bürger gegen den Staat. Ein Beispiel aus dem Dienst: Du bewachst eine Wohnanlage für den Vermieter. Aus einer Wohnung kommt laute Musik. Du darfst die Wohnung trotzdem nicht ohne Zustimmung des Mieters betreten. Das Hausrecht an der Wohnung hat der Mieter. Prüfungstipp: Merke dir die Nummern. Artikel 1 Menschenwürde, Artikel 2 Freiheit und Leben, Artikel 13 Wohnung.
 

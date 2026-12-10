@@ -8,7 +8,7 @@ YAPA Germany e.V. · YAPA Sachkunde-Trainer § 34a GewO · ca. 8 Minuten
 
 **Sprechertext:**
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
 
 ## Szene 2: Grundlagen der Kommunikation
 
@@ -102,7 +102,7 @@ Fassen wir zusammen. Eine Nachricht hat vier Seiten: Sachinhalt, Selbstkundgabe,
 
 ## Gesamter Sprechertext (für ElevenLabs)
 
-Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
+Willkommen beim YAPA Sachkunde-Trainer von YAPA Germany. In diesem Video geht es um das Sachgebiet Umgang mit Menschen. Du lernst, wie Kommunikation funktioniert, wie Konflikte entstehen und wie du sie entschärfen kannst. Außerdem sprechen wir über Stress, Panik, Gruppen, besondere Personengruppen und interkulturelle Kompetenz. Am Ende geht es um dein Auftreten im Dienst. Eine Regel gilt dabei immer: Deine eigene Sicherheit hat Vorrang.
 
 Bei jeder Kommunikation gibt es einen Sender und einen Empfänger. Der Sender verschlüsselt seine Gedanken, der Empfänger entschlüsselt sie. Durch Rückmeldung merkt der Sender, ob er richtig verstanden wurde. Wir kommunizieren mit Worten, aber auch ohne Worte: mit Mimik, Gestik, Körperhaltung und Abstand. Paul Watzlawick sagt: Man kann nicht nicht kommunizieren. Ein Beispiel: Du stehst am Eingang mit verschränkten Armen und schaust weg. Auch ohne ein Wort wirkst du abweisend. Prüfungstipp: Mimik, Gestik und Körperhaltung gehören zur nonverbalen Kommunikation, die Wortwahl nicht.
 
